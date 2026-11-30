@@ -11,3 +11,4 @@ videos/build/
 __pycache__/
 *.pyc
 .pytest_cache/
+videos/lessons/build/
