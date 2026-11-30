@@ -4,31 +4,31 @@ Fraud AI: 99% accurate
 …and 11 of every 12 alerts it sends are wrong.
 
 2
-00:00:04,700 --> 00:00:10,700
+00:00:04,700 --> 00:00:09,100
 Take 1,000,000 card transactions.
 1 dot = 1,000 transactions
 
 3
-00:00:11,100 --> 00:00:15,300
+00:00:09,500 --> 00:00:13,700
 Only 1,000 are fraud. That's 0.1%.
 
 4
-00:00:15,700 --> 00:00:19,700
+00:00:14,100 --> 00:00:17,300
 The model catches 900 of them: 90% recall.
 
 5
-00:00:20,100 --> 00:00:26,700
+00:00:17,700 --> 00:00:24,300
 But it also flags 1% of the honest ones. That's 9,990 false alarms.
 
 6
-00:00:27,100 --> 00:00:31,000
-10,890 alerts go out. Only 900 are real fraud.
+00:00:24,700 --> 00:00:28,600
+10,890 alerts go out. Only 900 are real: about 1 in 12.
 
 7
-00:00:31,200 --> 00:00:34,200
+00:00:28,800 --> 00:00:31,800
 99% accuracy · 8% precision: alerts that are real
 
 8
-00:00:34,600 --> 00:00:40,800
+00:00:32,200 --> 00:00:38,400
 For rare events, accuracy is the wrong headline.
 Ask for precision and recall, and which error hurts more.

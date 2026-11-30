@@ -32,8 +32,8 @@ const quality = opt("quality") || "standard";
 
 const W = 1080, H = 1350;
 // Scene starts (seconds). Hook lands inside the first 3 seconds.
-const T = { s1: 0, s2: 4.6, s3: 11, s4: 15.6, s5: 20, s6: 27, s7: 34.5 };
-const D = 41;
+const T = { s1: 0, s2: 4.6, s3: 9.4, s4: 14.0, s5: 17.6, s6: 24.6, s7: 32.1 };
+const D = 38.6;
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const rgb = (hex) => { const n = parseInt(hex.slice(1), 16); return `${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}`; };
@@ -109,9 +109,9 @@ function composition(v, lang) {
       #stage { position: absolute; inset: 0; }
       .bg-grid { position: absolute; inset: -60px; background-image: radial-gradient(rgba(255,255,255,0.06) 1.5px, transparent 1.5px); background-size: 44px 44px; }
       .bg-glow { position: absolute; width: 1200px; height: 1200px; ${rtl ? "left: -520px" : "left: 420px"}; top: -560px; border-radius: 50%; background: radial-gradient(circle, rgba(var(--c-rgb), 0.18) 0%, rgba(var(--c-rgb), 0) 62%); }
-      .brand { position: absolute; ${rtl ? "right" : "left"}: 72px; top: 64px; display: flex; align-items: center; gap: 14px; font-family: "JetBrains Mono", monospace; font-size: 20px; letter-spacing: 0.12em; color: var(--muted); direction: ltr; }
+      .brand { position: absolute; ${rtl ? "right" : "left"}: 72px; top: 56px; display: flex; align-items: center; gap: 14px; font-family: "JetBrains Mono", monospace; font-size: 24px; letter-spacing: 0.12em; color: var(--muted); direction: ltr; }
       .brand-dot { width: 12px; height: 12px; border-radius: 3px; background: var(--c); display: block; }
-      .tag { position: absolute; ${rtl ? "left" : "right"}: 72px; top: 54px; padding: 8px 18px; border-radius: 999px; border: 2px solid var(--line); background: rgba(19,21,25,0.8); font-size: ${rtl ? 22 : 20}px; font-weight: 600; color: var(--muted); }
+      .tag { position: absolute; ${rtl ? "right" : "left"}: 72px; top: 100px; padding: 8px 18px; border-radius: 999px; border: 2px solid var(--line); background: rgba(19,21,25,0.8); font-size: ${rtl ? 28 : 26}px; font-weight: 600; color: var(--muted); }
       .rail { position: absolute; left: 72px; right: 72px; bottom: 64px; height: 4px; background: var(--line); border-radius: 2px; }
       .rail-fill { position: absolute; ${rtl ? "right" : "left"}: 0; top: 0; bottom: 0; width: 100%; background: var(--c); border-radius: 2px; transform-origin: ${rtl ? "100%" : "0"} 50%; display: block; }
       .scene { position: absolute; left: 72px; right: 72px; opacity: 0; }
@@ -131,29 +131,29 @@ function composition(v, lang) {
       .ring { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; border: 5px solid var(--bad); display: block; opacity: 0; }
       .ring-false { width: 40px; height: 40px; margin: -20px 0 0 -20px; border: 4px solid var(--warn); }
       #caughtRing { border-color: var(--good); width: 80px; height: 80px; margin: -40px 0 0 -40px; }
-      .legend { position: absolute; left: 72px; right: 72px; top: ${520 + GRID_H + 26}px; text-align: center; font-size: ${rtl ? 30 : 28}px; color: var(--muted); font-weight: 600; opacity: 0; }
+      .legend { position: absolute; left: 72px; right: 72px; top: ${520 + GRID_H + 26}px; text-align: center; font-size: ${rtl ? 38 : 36}px; color: var(--muted); font-weight: 600; opacity: 0; }
       /* 6 - alerts */
-      #cards { position: absolute; left: 112px; top: 480px; width: 856px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      #cards { position: absolute; left: 72px; top: 480px; width: 936px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
       .card { height: 112px; border-radius: 18px; border: 3px solid var(--bad); background: rgba(255,107,94,0.1); display: flex; align-items: center; gap: 16px; padding: 0 20px; opacity: 0; }
       .card-icon { width: 44px; height: 44px; flex: none; border-radius: 50%; background: var(--bad); color: #131519; font-family: "Inter", sans-serif; font-weight: 800; font-size: 30px; display: flex; align-items: center; justify-content: center; }
       .card-t { position: relative; flex: 1; height: 40px; }
-      .ct { position: absolute; inset: 0; font-size: ${rtl ? 30 : 28}px; font-weight: 600; line-height: 40px; white-space: nowrap; }
+      .ct { position: absolute; inset: 0; font-size: ${rtl ? 34 : 32}px; font-weight: 600; line-height: 40px; white-space: nowrap; }
       .ct-b { opacity: 0; }
-      .stats { position: absolute; left: 112px; right: 112px; top: 1040px; display: flex; gap: 24px; }
+      .stats { position: absolute; left: 72px; right: 72px; top: 1040px; display: flex; gap: 24px; }
       .stat { flex: 1; padding: 18px 26px; border-radius: 18px; opacity: 0; }
       .stat-v { font-family: "Inter", sans-serif; font-size: 84px; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
-      .stat-l { margin-top: 8px; font-size: ${rtl ? 26 : 25}px; font-weight: 600; color: var(--muted); }
+      .stat-l { margin-top: 8px; font-size: ${rtl ? 32 : 30}px; font-weight: 600; color: var(--muted); }
       .stat.a { border: 3px solid var(--good); color: var(--good); }
       .stat.b { border: 3px solid var(--bad); color: var(--bad); }
       /* 7 - end card */
-      #s7 { top: 250px; text-align: center; }
+      #s7 { top: 330px; text-align: center; }
       .s7a { font-size: ${rtl ? 66 : 70}px; font-weight: 800; line-height: ${rtl ? 1.35 : 1.1}; letter-spacing: ${rtl ? 0 : "-0.03em"}; text-wrap: balance; }
       .s7b { margin-top: 40px; font-size: ${rtl ? 44 : 42}px; font-weight: 600; line-height: 1.3; color: var(--c); text-wrap: balance; }
-      .end-meta { margin-top: 90px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
-      .chip { padding: 12px 26px; border-radius: 999px; border: 2px solid rgba(var(--c-rgb), 0.6); background: rgba(var(--c-rgb), 0.12); color: var(--c); font-size: ${rtl ? 30 : 28}px; font-weight: 600; opacity: 0; }
-      .free { font-size: ${rtl ? 28 : 26}px; color: var(--ink); opacity: 0; }
-      .url { font-family: "JetBrains Mono", monospace; font-size: 26px; padding: 14px 26px; border-radius: 14px; background: var(--panel); border: 2px solid var(--line); direction: ltr; opacity: 0; }
-      .draft { margin-top: 10px; font-size: ${rtl ? 24 : 22}px; color: var(--muted); opacity: 0; }
+      .end-meta { margin-top: 110px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+      .chip { padding: 12px 26px; border-radius: 999px; border: 2px solid rgba(var(--c-rgb), 0.6); background: rgba(var(--c-rgb), 0.12); color: var(--c); font-size: ${rtl ? 34 : 32}px; font-weight: 600; opacity: 0; }
+      .free { font-size: ${rtl ? 32 : 30}px; color: var(--ink); opacity: 0; }
+      .url { font-family: "JetBrains Mono", monospace; font-size: 26px; white-space: nowrap; padding: 14px 26px; border-radius: 14px; background: var(--panel); border: 2px solid var(--line); direction: ltr; opacity: 0; }
+      .draft { margin-top: 10px; font-size: ${rtl ? 30 : 28}px; color: var(--muted); opacity: 0; }
     </style>
   </head>
   <body>
@@ -174,7 +174,7 @@ function composition(v, lang) {
         <div id="grid">${dots}${ring(v.fraudDot, "fraudRing", "")}${ring(v.fraudDot, "caughtRing", "")}${falseRings}</div>
         <div class="legend" id="legend">${esc(c.legend)}</div>
 
-        <section class="scene" id="s6" style="top:0;bottom:0">
+        <section class="scene" id="s6" style="top:0;bottom:0;left:0;right:0">
           <div id="cards">${cards}
           </div>
           <div class="stats">
@@ -213,7 +213,7 @@ function composition(v, lang) {
       tl.fromTo("#s1label", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: inn }, 0.05);
       tl.fromTo("#s1stamp", { opacity: 0, scale: 1.9 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, 0.15);
       tl.fromTo("#s1line .w", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: inn, stagger: 0.12 }, 1.2);
-      tl.to("#s1stamp", { opacity: 0.35, duration: 0.5 }, 2.9);
+      tl.to("#s1stamp", { opacity: 0.35, duration: 0.5 }, 3.4);
       tl.to("#s1", { opacity: 0, y: -30, duration: 0.4, ease: out }, T.s2 - 0.45);
 
       // Headlines 2-6: each in at its scene start, out just before the next
@@ -287,13 +287,13 @@ function srt(v, lang) {
   const c = v[lang];
   const ts = (s) => { const ms = Math.round(s * 1000); const p = (n, w = 2) => String(n).padStart(w, "0"); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };
   const cues = [
-    [0.2, T.s2 - 0.3, `${c.s1label}: ${c.s1stamp}${c.s1gloss ? " " + c.s1gloss : ""}\n${c.s1line}`],
+    [0.2, T.s2 - 0.3, `${c.s1label}: ${c.s1stampSrt || c.s1stamp}\n${c.s1line}`],
     [T.s2 + 0.1, T.s3 - 0.3, `${c.s2}\n${c.legend}`],
     [T.s3 + 0.1, T.s4 - 0.3, c.s3],
     [T.s4 + 0.1, T.s5 - 0.3, c.s4],
     [T.s5 + 0.1, T.s6 - 0.3, c.s5],
     [T.s6 + 0.1, T.s6 + 4.0, c.s6],
-    [T.s6 + 4.2, T.s7 - 0.3, `${c.stat1v} ${c.stat1l} · ${c.stat2v} ${c.stat2l}`],
+    [T.s6 + 4.2, T.s7 - 0.3, lang === "ar" ? `${c.stat1l} ${c.stat1v} · ${c.stat2l} ${c.stat2v}` : `${c.stat1v} ${c.stat1l} · ${c.stat2v} ${c.stat2l}`],
     [T.s7 + 0.1, D - 0.2, `${c.s7a}\n${c.s7b}`],
   ];
   return cues.map(([a, b, t], i) => `${i + 1}\n${ts(a)} --> ${ts(b)}\n${t}\n`).join("\n");
