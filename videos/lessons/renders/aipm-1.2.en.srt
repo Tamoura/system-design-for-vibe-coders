@@ -64,5 +64,5 @@ Never flag anything?
 For rare events, accuracy is the wrong headline.
 
 16
-00:00:38,200 --> 00:00:41,400
+00:00:38,200 --> 00:00:42,400
 Ask: of its alerts, how many are real? That's precision.

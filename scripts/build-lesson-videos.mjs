@@ -31,7 +31,7 @@ const doRender = args.includes("--render");
 const quality = opt("quality") || "standard";
 
 const W = 1080, H = 1350;
-const D = 41.6;
+const D = 42.6;
 // Script v2: the customer's phone first, the proud number second, the dots as the proof.
 // Headline beats: [key in the lesson JSON, start, end] (seconds).
 const HEADS = [
@@ -155,21 +155,24 @@ function composition(v, lang) {
       .card.grey .card-icon { background: #7d838e; }
       .card.grey .ct-a { opacity: 0; } .card.grey .ct-b { opacity: 1; }
       /* the two numbers */
-      .stats { position: absolute; left: 72px; right: 72px; top: 560px; display: flex; gap: 28px; }
+      .stats { position: absolute; left: 72px; right: 72px; top: 560px; display: flex; gap: 28px; align-items: stretch; }
       .stat { flex: 1; padding: 36px 34px 34px; border-radius: 24px; background: #15171c; opacity: 0; }
       .stat-v { font-family: "Inter", sans-serif; font-size: 150px; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
       .stat-l { margin-top: 16px; font-size: ${rtl ? 36 : 34}px; line-height: 1.3; font-weight: 600; color: var(--ink); }
       .stat.a { border: 4px solid var(--good); } .stat.a .stat-v { color: var(--good); }
       .stat.b { border: 4px solid var(--bad); } .stat.b .stat-v { color: var(--bad); }
       /* end card */
-      #s7 { position: absolute; left: 72px; right: 72px; top: 300px; text-align: center; opacity: 0; }
+      /* The last frame is the whole lesson: the rule, the two numbers, the question, then the course. */
+      #s7 { position: absolute; left: 72px; right: 72px; top: 0; bottom: 0; text-align: center; opacity: 0; }
+      #s7a { position: absolute; left: 0; right: 0; top: 200px; }
+      #s7b { position: absolute; left: 0; right: 0; top: 880px; }
       .s7a { font-size: ${rtl ? 66 : 70}px; font-weight: 800; line-height: ${rtl ? 1.35 : 1.1}; letter-spacing: ${rtl ? 0 : "-0.03em"}; text-wrap: balance; }
-      .s7b { margin-top: 44px; font-size: ${rtl ? 46 : 46}px; font-weight: 600; line-height: 1.3; color: var(--c); text-wrap: balance; opacity: 0; }
-      .end-meta { margin-top: 100px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+      .s7b { font-size: ${rtl ? 44 : 44}px; font-weight: 600; line-height: 1.3; color: var(--c); text-wrap: balance; opacity: 0; }
+      .end-meta { position: absolute; left: 0; right: 0; top: 1040px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
       .chip { padding: 12px 26px; border-radius: 999px; border: 2px solid rgba(var(--c-rgb), 0.6); background: rgba(var(--c-rgb), 0.12); color: var(--c); font-size: ${rtl ? 34 : 32}px; font-weight: 600; opacity: 0; }
       .free { font-size: ${rtl ? 32 : 30}px; color: var(--ink); opacity: 0; }
       .url { font-family: "JetBrains Mono", monospace; font-size: 26px; white-space: nowrap; padding: 14px 26px; border-radius: 14px; background: var(--panel); border: 2px solid var(--line); direction: ltr; opacity: 0; }
-      .draft { margin-top: 10px; font-size: ${rtl ? 30 : 28}px; color: var(--muted); opacity: 0; }
+      .draft { font-size: ${rtl ? 28 : 26}px; color: var(--muted); opacity: 0; }
     </style>
   </head>
   <body>
@@ -205,9 +208,8 @@ function composition(v, lang) {
           <div class="s7b" id="s7b">${esc(c.s7b)}</div>
           <div class="end-meta">
             <span class="chip" id="s7chip">${iso(c.course)}</span>
-            <span class="free" id="s7free">${esc(c.free)}</span>
             <span class="url" id="s7url">${esc(v.url)}</span>
-            <span class="draft" id="s7draft">${esc(c.draft)}</span>
+            <span class="draft" id="s7draft">${esc(c.free)} · ${esc(c.draft)}</span>
           </div>
         </section>
 
@@ -300,9 +302,11 @@ function composition(v, lang) {
       // 13-14 - the rule, the question to ask, and where to learn it
       tl.set("#s7", { opacity: 1 }, T.end);
       tl.fromTo("#s7a .w", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: inn, stagger: 0.08 }, T.end + 0.15);
+      // the two numbers come back and stay to the last frame
+      tl.fromTo("#st1", { opacity: 0, y: -60 }, { opacity: 1, y: -95, duration: 0.4, ease: inn, immediateRender: false }, T.end + 1.1);
+      tl.fromTo("#st2", { opacity: 0, y: -60 }, { opacity: 1, y: -95, duration: 0.4, ease: inn, immediateRender: false }, T.end + 1.3);
       tl.fromTo("#s7b", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: inn }, T.ask);
       tl.fromTo("#s7chip", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, T.ask + 0.5);
-      tl.fromTo("#s7free", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.ask + 0.75);
       tl.fromTo("#s7url", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35 }, T.ask + 0.95);
       tl.fromTo("#s7draft", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.ask + 1.15);
 
