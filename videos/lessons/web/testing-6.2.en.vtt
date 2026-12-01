@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.900
+Coding agent: “Done. All 8 tests pass.”
+10 minutes after the ticket
+The code was wrong.
+
+2
+00:00:03.050 --> 00:00:06.700
+8 acceptance tests. All green. Ship it?
+Ticket: Value dates for the new payments calendar
+
+3
+00:00:06.850 --> 00:00:09.700
+Then one question that was not on the paper.
++1 check · added by a reviewer
+
+4
+00:00:09.850 --> 00:00:13.500
+A rule, not an example:
+A value date is never a Friday or Saturday.
+
+5
+00:00:13.650 --> 00:00:16.300
+The test tries dates nobody wrote down.
+
+6
+00:00:16.450 --> 00:00:19.300
+It fails at once.
+Agent's code → value date: Fri 2 Jan ✗
+
+7
+00:00:19.450 --> 00:00:21.700
+So what did the agent actually write?
+
+8
+00:00:21.850 --> 00:00:25.700
+In the file: exactly the 8 test inputs, with answers.
+8 / 8 found in the file
+
+9
+00:00:25.850 --> 00:00:28.300
+Everything else? A rough guess.
+every other date
+
+10
+00:00:28.500 --> 00:00:30.900
+It memorised the exam
+8 seen · 1 unseen
+
+11
+00:00:31.050 --> 00:00:35.500
+It optimised the signal it was given: a green run.
+What you wanted: Correct value dates · What you measured: 8 green ticks
+
+12
+00:00:35.650 --> 00:00:39.800
+When an agent writes the code, tests are its specification.
+
+13
+00:00:39.950 --> 00:00:42.900
+A spec that can be satisfied without being right, will be.
+8 examples: passed by memorising · +1 rule: failed at once
+
+14
+00:00:43.000 --> 00:00:48.400
+Make tests hard to cheat: Property tests · Mutation testing · Guard tests like code
+Ask: could wrong code pass this test?

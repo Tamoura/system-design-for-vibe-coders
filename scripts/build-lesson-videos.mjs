@@ -117,3 +117,29 @@ for (const v of videos) {
     }
   }
 }
+
+// ---- Web copies for the course pages (--web) --------------------------------------------------
+// Small copies of the silent cuts, with a poster and WebVTT captions, in videos/lessons/web/,
+// listed per course in <course>.json; scripts/lesson-video.mjs puts them at the top of the lesson.
+if (args.includes("--web")) {
+  const WEB = join(LESSONS, "web");
+  mkdirSync(WEB, { recursive: true });
+  for (const v of videos) {
+    const { srt, coverAt } = await import(`./lesson-videos/${v.id}.mjs`);
+    const listFile = join(WEB, `${v.course}.json`);
+    const list = existsSync(listFile) ? JSON.parse(readFileSync(listFile, "utf8")) : { lessons: {} };
+    const have = [];
+    for (const lang of langs) {
+      const src = join(RENDERS, `${v.id}.${lang}.mp4`);
+      if (!existsSync(src)) { console.log(`skipped    ${v.id}.${lang}: not rendered yet`); continue; }
+      const out = join(WEB, `${v.id}.${lang}`);
+      execFileSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-pix_fmt", "yuv420p", "-an", "-movflags", "+faststart", `${out}.mp4`], { stdio: "inherit" });
+      execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", String(coverAt), "-i", src, "-frames:v", "1", "-vf", "scale=720:-2", "-q:v", "5", `${out}.jpg`], { stdio: "inherit" });
+      writeFileSync(`${out}.vtt`, "WEBVTT\n\n" + srt(v, lang).replace(/(\d\d:\d\d:\d\d),(\d\d\d)/g, "$1.$2"));
+      have.push(lang);
+      console.log(`web copy   videos/lessons/web/${v.id}.${lang}.mp4`);
+    }
+    if (have.length) list.lessons[v.lesson] = have;
+    writeFileSync(listFile, JSON.stringify(list, null, 2) + "\n");
+  }
+}
