@@ -35,7 +35,7 @@ Not published. Every translator follows this.
 | personal data / masking | البيانات الشخصية (personal data) / الإخفاء (masking) |
 | staging / intermediate / mart(s) | التهيئة (staging) / الوسيطة (intermediate) / متجر البيانات، متاجر البيانات (mart, marts); the dbt mart layer is طبقة المتاجر. IFRS 9 "staging" is a different term: التصنيف المرحلي |
 | decision cue | إشارة القرار |
-| accuracy / precision / recall | الصحة الإجمالية (accuracy) / الدقة (precision) / الشمول (recall); recall@k is الشمول عند k (recall@k). Never الدقة for accuracy, never الاستدعاء for recall |
+| accuracy / precision / recall | الصحة الإجمالية (accuracy) / الدقة (precision) / الاستدعاء (recall), glossed «الاستدعاء (recall)» at first use per lesson; recall@k is «الاستدعاء عند k (recall@k)». الاستدعاء is required for the recall metric: never الشمول (nor الاسترجاع, تذكّر or الاكتمال) for recall, and never الدقة for accuracy. A function or tool call stays استدعاء (استدعاء الأداة / استدعاء الدالة); where the recall metric sits in the same paragraph, table or list as tool or function calls, write «معدل الاستدعاء (recall)» there so the two senses cannot blur. الشمول in its non-metric senses (inclusion, as in التنوع والشمول; comprehensiveness; coverage of scope; financial inclusion) stays الشمول |
 | false positive / false negative | النتيجة الإيجابية الكاذبة (الإيجابيات الكاذبة) / النتيجة السلبية الكاذبة (السلبيات الكاذبة); "false alarm" stays إنذار كاذب |
 | offline / online evaluation | التقييم خارج الإنتاج / التقييم في الإنتاج (the feature store's offline/online stores stay المخزن غير المتصل / المتصل) |
 | timeout / deadline | المهلة (انتهاء المهلة) / الموعد النهائي |

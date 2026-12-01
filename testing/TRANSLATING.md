@@ -59,7 +59,7 @@ Not published. Every translator follows this.
 | metamorphic testing | الاختبار التحويلي (metamorphic testing) |
 | fairness / bias | العدالة (fairness) / التحيّز (bias) |
 | drift | الانجراف (drift) |
-| accuracy / precision / recall | الصحة الإجمالية (accuracy) / الدقة (precision) / الشمول (recall); recall@k → الشمول عند k (recall@k). Never الاستدعاء for recall: استدعاء is only a call (tool, API or function call) |
+| accuracy / precision / recall | الصحة الإجمالية (accuracy) / الدقة (precision) / الاستدعاء (recall); recall@k → الاستدعاء عند k (recall@k). الاستدعاء for the recall metric is required: gloss it «الاستدعاء (recall)» at first use per lesson, and never use الشمول, الاسترجاع, التذكّر or الاكتمال for recall (الشمول keeps only its non-metric senses: inclusion, comprehensiveness, coverage of scope). A tool or function call stays استدعاء (استدعاء الأداة / استدعاء الدالة); wherever the recall metric sits in the same paragraph, table or list as tool or function calls, write «معدل الاستدعاء (recall)» so the two senses cannot blur |
 | timeout / deadline | المهلة، انتهاء المهلة (timeout) / الموعد النهائي (deadline) |
 | backoff / exponential backoff | التأخير الأسي (backoff) / إعادة المحاولة بتأخير أسي (exponential backoff); never تراجع أسي |
 | rollback | التراجع (rollback); verb: تراجَع عن الإصدار |

@@ -12,7 +12,7 @@ Not published. Every Arabic writer follows this.
 - "DPO" is always written with the Arabic word for protection: «مسؤول حماية البيانات (DPO)».
 
 ## Fixed terms
-Use the library term table everywhere (accuracy الصحة الإجمالية, precision الدقة, recall الشمول, tool call استدعاء الأداة, deadline الموعد النهائي, timeout المهلة, middleware البرمجية الوسيطة, proxy الخادم الوسيط, backoff التأخير الأسي, rollback التراجع, capstone المشروع الختامي, vendor المورّد, provider المزوّد, TTL مدة البقاء, postmortem مراجعة ما بعد الحادثة, pilot التجربة التشغيلية, false positive النتيجة الإيجابية الكاذبة). Course terms:
+Use the library term table everywhere (accuracy الصحة الإجمالية, precision الدقة, recall الاستدعاء (required for the recall metric; gloss «الاستدعاء (recall)» at first use per lesson, recall@k «الاستدعاء عند k (recall@k)»; where the metric sits in the same paragraph, table or list as tool or function calls write «معدل الاستدعاء (recall)» so the two senses cannot blur; الشمول in non-metric senses such as inclusion, التنوع والشمول or coverage of scope stays as it is), tool call استدعاء الأداة (function call استدعاء الدالة), deadline الموعد النهائي, timeout المهلة, middleware البرمجية الوسيطة, proxy الخادم الوسيط, backoff التأخير الأسي, rollback التراجع, capstone المشروع الختامي, vendor المورّد, provider المزوّد, TTL مدة البقاء, postmortem مراجعة ما بعد الحادثة, pilot التجربة التشغيلية, false positive النتيجة الإيجابية الكاذبة). Course terms:
 
 | English | Arabic |
 |---|---|

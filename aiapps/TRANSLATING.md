@@ -37,7 +37,7 @@ Not published. Every translator follows this.
 | multi-agent / supervisor / worker / hand-off | تعدد الوكلاء (multi-agent) / المشرف (supervisor) / العامل (worker) / التسليم بين الوكلاء (hand-off) |
 | evaluation / eval set / grader | التقييم (evaluation) / مجموعة التقييم (eval set) / المقيِّم (grader) |
 | offline evaluation / online evaluation | التقييم خارج الإنتاج / التقييم في الإنتاج; an eval run on the lab mock is التقييم على المحاكي (never التقييم دون اتصال) |
-| accuracy / precision / recall | الصحة الإجمالية (accuracy) / الدقة (precision) / الشمول (recall); recall@k → الشمول عند k (recall@k). استدعاء is used only for calls |
+| accuracy / precision / recall | الصحة الإجمالية (accuracy) / الدقة (precision) / الاستدعاء (recall), glossed «الاستدعاء (recall)» at first use per lesson; recall@k → «الاستدعاء عند k (recall@k)». الاستدعاء is now required for the recall metric; do not use الشمول, الاسترجاع (which means retrieval), تذكّر or الاكتمال for it. A tool or function call stays استدعاء (استدعاء الأداة / استدعاء الدالة); where the recall metric appears in the same paragraph, table or list as tool or function calls, write «معدل الاستدعاء (recall)» there so the two senses cannot blur. الشمول keeps its non-metric senses (inclusion, comprehensiveness, coverage of scope) |
 | mean reciprocal rank (MRR) / reciprocal rank fusion (RRF) | متوسط مقلوب الرتبة (MRR) / دمج مقلوب الرتب (RRF) |
 | false positive / false negative | النتيجة الإيجابية الكاذبة (الإيجابيات الكاذبة) / النتيجة السلبية الكاذبة (السلبيات الكاذبة) |
 | LLM-as-judge / trajectory | النموذج اللغوي حَكَمًا (LLM-as-judge) / مسار التنفيذ (trajectory) |

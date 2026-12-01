@@ -37,7 +37,7 @@ Not published. Every translator follows this.
 | cliff (vesting) | فترة الانتظار الأولية (cliff) |
 | deadline / timeout | الموعد النهائي / المهلة (expiry: انتهاء المهلة); never المهلة for a deadline |
 | rollback / backoff | التراجع / التأخير الأسي (exponential backoff: إعادة المحاولة بتأخير أسي) |
-| accuracy / precision / recall | الصحة الإجمالية / الدقة / الشمول (recall); استدعاء is only for calls (استدعاء الأداة = tool call) |
+| accuracy / precision / recall | الصحة الإجمالية / الدقة / الاستدعاء (recall). الاستدعاء is now required for the recall metric (never الشمول, الاسترجاع, التذكّر or الاكتمال); gloss «الاستدعاء (recall)» at first use per lesson; recall@k is «الاستدعاء عند k (recall@k)». A function/tool call stays استدعاء (استدعاء الأداة = tool call, استدعاء الدالة = function call). Where the recall metric sits in the same paragraph, table or list as tool/function calls, write «معدل الاستدعاء (recall)» there so the two senses cannot blur. الشمول stays only in its non-metric senses (inclusion, as in التنوع والشمول; comprehensiveness; scope coverage) |
 | false positive / false negative | النتيجة الإيجابية الكاذبة (plural الإيجابيات الكاذبة) / النتيجة السلبية الكاذبة (plural السلبيات الكاذبة) |
 | organization (tenant) / enterprise | المنظمة / المؤسسات (عملاء المؤسسات، خطة المؤسسات) |
 | middleware / proxy / reverse proxy | البرمجية الوسيطة / الخادم الوسيط / الخادم الوسيط العكسي; never bare الوسيط or الوكيل |

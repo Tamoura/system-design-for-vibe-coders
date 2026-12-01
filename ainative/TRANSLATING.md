@@ -78,8 +78,8 @@ Use these forms; the words in the last column are not used for these meanings.
 
 | English | Arabic | Avoid |
 |---|---|---|
-| accuracy / precision / recall | الصحة الإجمالية / الدقة / الشمول (recall@k: الشمول عند k) | الدقة for accuracy; الضبط; الاستدعاء for recall |
-| tool call | استدعاء الأداة (plural: استدعاءات الأدوات) | الاستدعاء alone as a metric |
+| accuracy / precision / recall | الصحة الإجمالية / الدقة / الاستدعاء (required for recall; gloss «الاستدعاء (recall)» at first use per lesson; recall@k: «الاستدعاء عند k (recall@k)»). Where recall sits in the same paragraph, table or list as tool/function calls, write «معدل الاستدعاء (recall)» | الدقة for accuracy; الضبط; الشمول, الاسترجاع, الاكتمال or bare Recall for recall (الشمول stays only in non-metric senses: inclusion, comprehensiveness, scope coverage) |
+| tool call / function call | استدعاء الأداة / استدعاء الدالة (plural: استدعاءات الأدوات) | bare الاستدعاء for the recall metric next to tool calls (use معدل الاستدعاء there) |
 | organization (tenant) / enterprise | المنظمة / المؤسسات | المؤسسة for organization |
 | deadline / timeout | الموعد النهائي / المهلة (انتهاء المهلة) | المهلة for deadline; أجل |
 | middleware / proxy / reverse proxy | البرمجية الوسيطة / الخادم الوسيط / الخادم الوسيط العكسي | bare الوسيط; الوكيل for proxy |

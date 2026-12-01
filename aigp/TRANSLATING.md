@@ -71,7 +71,7 @@ Not published. Every translator follows this.
 | creditworthiness (assessment) | (تقييم) الجدارة الائتمانية |
 | notified body | الهيئة المُخطَرة |
 | accuracy (share of all predictions that are right) | الصحة الإجمالية (data accuracy, GDPR principle: صحة البيانات) |
-| precision / recall | الدقة / الشمول (gloss الشمول (recall) on first use; never الاستدعاء, which means a call) |
+| precision / recall / recall@k | الدقة / الاستدعاء / الاستدعاء عند k (required library-wide: gloss «الاستدعاء (recall)» and «الاستدعاء عند k (recall@k)» on first use per lesson; never الشمول for the metric. A function or tool call stays استدعاء (استدعاء الأداة / استدعاء الدالة); where the recall metric sits in the same paragraph, table or list as tool or function calls, write «معدل الاستدعاء (recall)» so the two senses cannot blur. الشمول keeps its non-metric senses: inclusion (التنوع والشمول), comprehensiveness, scope coverage) |
 | false positive / false negative | النتيجة الإيجابية الكاذبة / النتيجة السلبية الكاذبة (plural: الإيجابيات / السلبيات الكاذبة) |
 | population stability index (PSI) | مؤشر استقرار المجتمع (PSI) |
 | covariate shift | تحوّل المتغيرات المصاحبة |

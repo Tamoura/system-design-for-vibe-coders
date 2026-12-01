@@ -29,10 +29,10 @@ Not published. Every translator follows this.
 | golden set | المجموعة المرجعية (golden set) |
 | error analysis | تحليل الأخطاء |
 | accuracy (the metric) | الصحة الإجمالية (never الدقة, never bare الصحة) |
-| precision / recall | الدقة (precision) / الشمول (recall); recall@k = الشمول عند k |
+| precision / recall | الدقة (precision) / الاستدعاء (recall), required (الشمول for recall is retired; keep الشمول only for its non-metric senses such as inclusion or comprehensiveness); gloss «الاستدعاء (recall)» at first use per lesson; recall@k = «الاستدعاء عند k (recall@k)». Where the recall metric sits in the same paragraph, table or list as tool or function calls, write «معدل الاستدعاء (recall)» so the two senses cannot blur. accuracy stays الصحة الإجمالية |
 | false positive / false negative | النتيجة الإيجابية الكاذبة / النتيجة السلبية الكاذبة (plural: الإيجابيات الكاذبة / السلبيات الكاذبة) |
 | false alarm | إنذار كاذب (only where the English says false alarm) |
-| tool call / API call | استدعاء الأداة / استدعاء الواجهة (استدعاء is used only for calls) |
+| tool call / API call / function call | استدعاء الأداة / استدعاء الواجهة / استدعاء الدالة (a call stays استدعاء; the recall metric is also الاستدعاء, so beside calls write it معدل الاستدعاء (recall)) |
 | offline evaluation / online evaluation | التقييم خارج الإنتاج / التقييم في الإنتاج |
 | pilot | التجربة التشغيلية |
 | vendor / provider | المورّد / المزوّد; vendor lock-in = الارتباط بمورّد واحد |
