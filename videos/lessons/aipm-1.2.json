@@ -91,5 +91,26 @@
     "course": "إدارة منتجات الذكاء الاصطناعي · الدرس 1.2",
     "free": "دورة مجانية · بالعربية والإنجليزية",
     "draft": "مسودّة أعدّها الذكاء الاصطناعي، ولم يراجعها خبير بعد"
+  },
+  "vo": {
+    "voice": "af_heart",
+    "en": [
+      "A fraud alert. Was this you?",
+      "Yes. It was you. False alarm.",
+      "Again. And again.",
+      "More than eleven in every twelve are false.",
+      "The twelfth is real fraud. By now, people ignore alerts.",
+      "And the model sending them? Ninety-nine percent accurate.",
+      "Both are true. Here's how. Take a million card transactions.",
+      "Only one thousand are fraud.",
+      "The model catches nine hundred of them.",
+      "But it also flags one percent of honest ones: almost ten thousand false alarms.",
+      "Nearly eleven thousand alerts go out. Only nine hundred are real.",
+      "Same model, two numbers. Customers only feel the eight percent.",
+      "A model that never flags anything? Ninety-nine point nine percent accurate. It catches nothing.",
+      "For rare events, accuracy is the wrong headline.",
+      "Ask instead: of its alerts, how many are real? That's precision."
+    ],
+    "speed": 1.08
   }
 }

@@ -347,3 +347,6 @@ export function srt(v, lang) {
 
 // Cover: the agent's message with its eight ticks.
 export const coverAt = 2.2;
+
+// Voice-over segments: the narration in the JSON has one line per segment (seconds, silent cut).
+export const SEGMENTS = [0, 3, 6.8, 9.8, 13.6, 16.4, 19.4, 21.8, 25.8, 28.4, 31, 35.6, 39.9, 42.9, 48.6];

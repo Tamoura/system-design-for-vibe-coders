@@ -293,3 +293,6 @@ export function srt(v, lang) {
 
 // Cover: the hook, the alert and its question.
 export const coverAt = 1.8;
+
+// Voice-over segments: the narration in the JSON has one line per segment (seconds, silent cut).
+export const SEGMENTS = [0, 2.4, 4.6, 6.4, 8.4, 11.4, 14.2, 17.6, 20.2, 22.8, 26.6, 29.2, 32.4, 35.8, 38.2, 42.6];

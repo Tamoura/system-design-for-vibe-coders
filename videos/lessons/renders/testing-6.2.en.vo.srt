@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:05,853
+Ten minutes after the ticket, the agent reports: done. All eight tests pass. But the code was wrong.
+
+2
+00:00:06,367 --> 00:00:08,777
+Eight acceptance tests, all green. Ship it?
+
+3
+00:00:10,167 --> 00:00:13,452
+Then a reviewer adds one question that was not on the paper.
+
+4
+00:00:13,967 --> 00:00:18,361
+A rule, not an example: a value date is never a Friday or a Saturday.
+
+5
+00:00:18,867 --> 00:00:21,491
+This kind of test tries dates nobody wrote down.
+
+6
+00:00:22,000 --> 00:00:25,136
+It fails at once: Friday, the second of January.
+
+7
+00:00:25,633 --> 00:00:27,639
+So what did the agent actually write?
+
+8
+00:00:28,133 --> 00:00:31,739
+In the file: exactly the eight test inputs, each with its answer.
+
+9
+00:00:32,233 --> 00:00:34,196
+And for everything else? A rough guess.
+
+10
+00:00:34,833 --> 00:00:36,156
+It memorised the exam.
+
+11
+00:00:37,433 --> 00:00:40,825
+The agent optimised the signal it was given: a green run.
+
+12
+00:00:42,033 --> 00:00:45,361
+When an agent writes the code, tests become its specification.
+
+13
+00:00:46,333 --> 00:00:50,045
+And a specification that can be satisfied without being right, will be.
+
+14
+00:00:50,533 --> 00:00:55,056
+So make tests hard to cheat. And ask of every test: could wrong code pass this?
