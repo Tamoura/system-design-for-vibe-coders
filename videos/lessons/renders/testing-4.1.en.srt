@@ -1,0 +1,57 @@
+1
+00:00:00,100 --> 00:00:02,900
+Average response: 198 ms ✓
+One customer is still waiting.
+
+2
+00:00:03,150 --> 00:00:07,100
+Guess: how long will this customer wait?
+200 ms · 800 ms · Longer?
+
+3
+00:00:07,250 --> 00:00:09,050
+5 seconds.
+Both numbers are true.
+
+4
+00:00:09,250 --> 00:00:14,500
+Here are all 1,000 requests, fastest first.
+980 requests · 100 ms | 20 requests · 5 s
+
+5
+00:00:14,850 --> 00:00:19,100
+The average is 198 ms. Nobody waited 198 ms.
+( 980 × 100 + 20 × 5,000 ) ÷ 1,000 = 198 ms
+
+6
+00:00:20,650 --> 00:00:25,600
+p95: 95 % of requests take 100 ms or less.
+p95 · 100 ms ✓
+
+7
+00:00:25,850 --> 00:00:30,100
+p99 is 5,000 ms. The average hid it.
+p99: the time 99 % of requests are at or below
+
+8
+00:00:30,550 --> 00:00:35,300
+At 100 requests a second, 2 customers wait 5 seconds, every second.
+20 of 1,000 = 2 %
+
+9
+00:00:35,450 --> 00:00:41,500
+Same data. Two tests.
+Weak: assert mean_latency < 200 ms → Passes ✓
+Strong: assert p99 < 800 ms and error_rate < 1 % → Fails ✗ (as it should)
+
+10
+00:00:41,850 --> 00:00:44,500
+An average hides the customers who suffer.
+Average 198 ms ✓ · p95 100 ms ✓ · p99 5,000 ms ✗
+At 100 requests a second: 2 customers every second wait 5 s
+
+11
+00:00:44,600 --> 00:00:49,600
+Set goals on percentiles: p95 and p99, not the average · At a stated load
+Read them beside throughput, error rate and saturation
+Ask: what is the p99?
