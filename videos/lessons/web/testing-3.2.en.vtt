@@ -1,0 +1,76 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.400
+She sent 250. Her account lost 500.
+
+2
+00:00:02.400 --> 00:00:03.500
+She sent 250. Her account lost 500.
+API tests: all green ✓
+
+3
+00:00:03.650 --> 00:00:07.100
+The screen was slow. Alice tapped Send twice.
+Alice's balance: 12,000 → 11,500 (−500)
+
+4
+00:00:07.250 --> 00:00:10.500
+Green tests. Double the money gone. Both true.
+Nada · API tests: All green ✓
+Alice · sent 250 · lost 500 QAR
+
+5
+00:00:10.650 --> 00:00:14.700
+Each request is valid. Each key is unique.
+Request 1 · 250 QAR · key A · ✓ valid
+Request 2 · 250 QAR · key B · ✓ valid
+Idempotency key · simplified
+
+6
+00:00:14.850 --> 00:00:18.300
+So the server, correctly, records two transfers.
+250 + 250 = 500 QAR
+
+7
+00:00:18.450 --> 00:00:21.700
+Nothing at the API is wrong. The defect is in the page.
+Server: correct · API tests: correct · The page: defect here
+
+8
+00:00:21.850 --> 00:00:25.300
+The page makes a new key on every click.
+A ≠ B · Button never disabled
+
+9
+00:00:25.450 --> 00:00:29.100
+One browser test double-clicks, like an impatient customer.
+Browser test: one click sends exactly one transfer
+Counts the requests the page sends
+
+10
+00:00:29.250 --> 00:00:32.300
+Expected: 1 request. Received: 2.
+✗ one click sends exactly one transfer
+Requests the page sent
+
+11
+00:00:32.450 --> 00:00:35.500
+Only a test that clicks like a human sees it.
+J2 · One click sends one transfer · red: open defect
+
+12
+00:00:35.650 --> 00:00:39.300
+End-to-end tests are the slowest. Keep a few. Keep this one.
+
+13
+00:00:39.450 --> 00:00:42.400
+Green API tests cannot see what the page does.
+2 taps → 2 new keys → 2 transfers
+Sent 250 · Lost 500 QAR · Balance 12,000 → 11,500
+
+14
+00:00:42.500 --> 00:00:48.800
+✗ Browser test · Expected: 1 request · Received: 2 · API tests: all green ✓
+Remedy: One browser test that double-clicks and counts requests. Keep it among your few critical journeys.
+Ask: which test clicks like a customer?
