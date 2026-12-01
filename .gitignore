@@ -15,3 +15,5 @@ __pycache__/
 # Logs written by the SecAI starter lab when it runs
 secai/lab/logs/
 videos/lessons/build/
+# Full-quality lesson video masters: regenerate with scripts/build-lesson-videos.mjs (web copies are committed)
+videos/lessons/renders/
