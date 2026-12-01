@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.100
+Status report
+AI judge: 70% agreement with human reviewers
+It passed every bad answer.
+
+2
+00:00:05.250 --> 00:00:09.700
+Before signing off, the engineer labels 20 answers.
+14 good · 6 bad
+
+3
+00:00:09.850 --> 00:00:13.500
+The judge stamps PASS on all 20.
+PASS 20 · FAIL 0
+
+4
+00:00:13.650 --> 00:00:17.500
+How often does it agree with the engineer?
+14 / 20 match
+70% agreement
+
+5
+00:00:17.650 --> 00:00:21.700
+Now look at the 6 bad answers.
+Bad answers caught: 0 / 6
+
+6
+00:00:21.850 --> 00:00:27.300
+So how much of that 70% is skill?
+Agreement · 70%
+By chance · 70%: because 70% of answers are good
+
+7
+00:00:27.450 --> 00:00:32.100
+Cohen's kappa subtracts the luck.
+kappa 0.00
+It adds nothing beyond chance.
+
+8
+00:00:32.250 --> 00:00:37.100
+A second judge disagrees on 3 of 20.
+Second judge · 85% agreement · kappa 0.63
+
+9
+00:00:37.250 --> 00:00:40.900
+70% and 85% look close.
+0.00 and 0.63 do not.
+
+10
+00:00:41.050 --> 00:00:43.900
+Agreement is not skill.
+Always-pass judge · 70% agreement · kappa 0.00
+Second judge · 85% agreement · kappa 0.63
+many teams want above about 0.6
+
+11
+00:00:44.000 --> 00:00:49.400
+Before you trust a judge: Label 30 to 100 answers yourself · Compute kappa
+Ask: what would an always-pass judge score?

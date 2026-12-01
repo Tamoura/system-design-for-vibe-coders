@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.550
+Pull request: 14 passed
+
+2
+00:00:00.600 --> 00:00:03.100
+Known bug · ON
+Bug on. Still 14 green.
+
+3
+00:00:03.250 --> 00:00:06.700
+Rewind. Her first pull request looked perfect.
+14 unit tests ✓
+Every new line covered ✓
+
+4
+00:00:06.850 --> 00:00:11.100
+One known bug goes on in the sample system.
+Known bug · ON
+Day's total exactly 50,000.00 → wrongly rejected
+
+5
+00:00:11.250 --> 00:00:13.700
+A colleague reruns. All 14 pass.
+14 / 14 ✓
+
+6
+00:00:13.850 --> 00:00:19.700
+Where does each test actually go?
+14 tests · Transfer desk · Mock: stands in for the real service
+ready-made answer
+
+7
+00:00:19.850 --> 00:00:24.100
+The limit rule never runs. The bug stays hidden.
+Real service · Limit rule · bug
+
+8
+00:00:24.250 --> 00:00:28.300
+What the 14 tests check:
+✓ The desk made its calls
+– The rule holds: never checked
+
+9
+00:00:28.450 --> 00:00:33.500
+Now one test runs the real service.
+25,000.00 · 24,000.00 · 1,000.00
+Expected: accepted · Got: rejected ✗
+
+10
+00:00:33.650 --> 00:00:38.900
+Bug on. Which test turns red?
+Over-mocked test / Real-rules test
+Clean sample: ✓ passes / ✓ passes
+Bug on: ✓ passes / ✗ fails
+cannot fail / can fail
+
+11
+00:00:39.050 --> 00:00:42.300
+Asked: “Which bug would each test catch?”
+She names none.
+Decoration
+
+12
+00:00:42.450 --> 00:00:45.900
+Mock away the rule: green test, broken system.
+14 of 14 passed with the bug on
+
+13
+00:00:46.000 --> 00:00:49.600
+Remedy: Real objects or fakes for rules; mocks only at the edges (Edges: network, SMS) · Break it to trust it: show the test failing once
+Ask: which bug would this test catch?
