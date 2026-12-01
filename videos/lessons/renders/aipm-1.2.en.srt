@@ -1,34 +1,68 @@
 1
-00:00:00,200 --> 00:00:04,300
-Fraud AI: 99% accurate
-…and 11 of every 12 alerts it sends are wrong.
+00:00:00,350 --> 00:00:02,300
+Fraud AI · Fraud alert
+“Was this you?”
 
 2
-00:00:04,700 --> 00:00:09,100
-Take 1,000,000 card transactions.
-1 dot = 1,000 transactions
+00:00:02,450 --> 00:00:04,500
+Yes. It was you. False alarm.
 
 3
-00:00:09,500 --> 00:00:13,700
-Only 1,000 are fraud. That's 0.1%.
+00:00:04,650 --> 00:00:06,300
+Again. And again.
 
 4
-00:00:14,100 --> 00:00:17,300
-The model catches 900 of them: 90% recall.
+00:00:06,450 --> 00:00:08,300
+More than 11 in 12 are false.
 
 5
-00:00:17,700 --> 00:00:24,300
-But it also flags 1% of the honest ones. That's 9,990 false alarms.
+00:00:08,450 --> 00:00:11,300
+The 12th is real fraud. By now, people ignore alerts.
 
 6
-00:00:24,700 --> 00:00:28,600
-10,890 alerts go out. Only 900 are real: about 1 in 12.
+00:00:11,450 --> 00:00:14,100
+The model sending them?
+99% accurate
 
 7
-00:00:28,800 --> 00:00:31,800
-99% accuracy · 8% precision: alerts that are real
+00:00:14,250 --> 00:00:15,500
+Both are true. Here's how:
 
 8
-00:00:32,200 --> 00:00:38,400
+00:00:15,650 --> 00:00:17,500
+1,000,000 card transactions.
+1 dot = 1,000 transactions
+
+9
+00:00:17,650 --> 00:00:20,100
+Only 1,000 are fraud. That's 0.1%.
+
+10
+00:00:20,250 --> 00:00:22,700
+The model catches 900 of them: 90% recall.
+
+11
+00:00:22,850 --> 00:00:26,500
+It also flags 1% of honest ones: 9,990 false alarms.
+
+12
+00:00:26,650 --> 00:00:29,100
+10,890 alerts sent. Only 900 are real.
+
+13
+00:00:29,250 --> 00:00:32,300
+Same model, two numbers. Customers only feel the 8%.
+99% accuracy · 8% precision: alerts that are real
+
+14
+00:00:32,450 --> 00:00:35,700
+Never flag anything?
+99.9% accurate. Catches nothing.
+
+15
+00:00:35,900 --> 00:00:38,100
 For rare events, accuracy is the wrong headline.
-Ask for precision and recall, and which error hurts more.
+
+16
+00:00:38,200 --> 00:00:41,400
+Ask: of its alerts, how many are real? That's precision.
