@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.700
+Bug report: Transfers broken??
+Closed · cannot reproduce · 4 min
+Closed in 4 minutes. The bug was real.
+
+2
+00:00:04.850 --> 00:00:09.500
+Nada's whole report:
+Fee is wrong, please fix ASAP
+Screenshot: home screen
+Amount: ? · Kind: ? · Expected fee: ?
+
+3
+00:00:09.650 --> 00:00:13.900
+The developers tried a transfer. The fee was right.
+1,000 · domestic · Fee: correct
+Closed · cannot reproduce
+
+4
+00:00:14.050 --> 00:00:17.700
+Two weeks later, finance notices some international fees a cent short.
+-0.01
+
+5
+00:00:17.850 --> 00:00:21.500
+So where was the bug?
+Domestic / International · Their check: 1,000
+Schematic
+
+6
+00:00:21.650 --> 00:00:26.900
+407 of 25,000 whole amounts are one cent low.
+First: 2,870.00 · Domestic · unaffected · None too high
+Schematic
+
+7
+00:00:27.050 --> 00:00:31.700
+One exact example: 3,090.00 · international
+Expected · per the fee policy 10.82
+Actual 10.81 · 1 cent short
+
+8
+00:00:31.900 --> 00:00:35.300
+An honest result. The wrong conclusion.
+Nobody was careless.
+
+9
+00:00:35.450 --> 00:00:40.500
+Same bug. Two reports.
+Transfers broken??: Closed in 4 minutes
+10-minute rewrite: Amount: 3,090.00 · Kind: international · Expected 10.82 · Actual 10.81 · One command reproduces it · Fixed that afternoon
+
+10
+00:00:40.650 --> 00:00:43.500
+A bug report is a product. Its user is the developer.
+Tried: 1,000, domestic · Noticed 2 weeks later
+407 of 25,000 whole international amounts a cent low · first at 2,870.00
+
+11
+00:00:43.600 --> 00:00:48.800
+Put in every report: 1 Exact input · 2 Expected vs actual · 3 One command to reproduce
+Ask: could a developer reproduce this from the report alone?

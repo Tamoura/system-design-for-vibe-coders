@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.900
+The retry test was green.
+The account was debited twice.
+Retry test ✓ · Test account: −250.00 QAR · 201 / −250.00 QAR · 201
+
+2
+00:00:04.050 --> 00:00:06.900
+Nada has one hour to test a bank's transfer API.
+
+3
+00:00:07.050 --> 00:00:11.400
+Same request, same key, sent twice. How many transfers?
+POST /transfers · Idempotency-Key: same
+
+4
+00:00:11.550 --> 00:00:13.300
+One after the other: one transfer.
+201 · new transfer · 200 · same transfer
+
+5
+00:00:13.300 --> 00:00:15.900
+One after the other: one transfer.
+201 · new transfer · 200 · same transfer
+−250.00 QAR · 100,000.00 → 99,750.00 QAR · Retry test ✓
+
+6
+00:00:16.050 --> 00:00:18.400
+And if both arrive at the same moment?
+
+7
+00:00:18.550 --> 00:00:23.900
+Both look. Neither has recorded the key yet.
+Look for key · Transfer · Record key
+Not recorded yet · the gap
+
+8
+00:00:24.050 --> 00:00:28.900
+Both are treated as new. Two transfers.
+201 / 201 · Test account: −250.00 QAR / −250.00 QAR
+Expected: 99,750.00 · Actual: 99,500.00 QAR
+
+9
+00:00:29.050 --> 00:00:33.900
+At normal timing: at most 1 of 900 trials.
+The race hides: one lucky pair stays green.
+
+10
+00:00:34.050 --> 00:00:36.100
+Force the overlap. Repeat 100 times. Check the balance.
+
+11
+00:00:36.100 --> 00:00:38.400
+Force the overlap. Repeat 100 times. Check the balance.
+attempt 6: [201, 201]
+this run · the failing attempt varies
+
+12
+00:00:38.550 --> 00:00:41.900
+The real fix: a unique constraint on (user, key).
+Process (lock) · Process · Process
+Database: unique (user, key)
+
+13
+00:00:42.050 --> 00:00:45.900
+A retry test in sequence cannot see a race.
+In sequence: 201 + 200 · 1 transfer · 99,750.00
+At once: 201 + 201 · 2 transfers · 99,500.00
+Normal timing: at most 1 of 900 trials
+
+14
+00:00:46.000 --> 00:00:49.800
+Test: both at once · repeat · check the balance
+Fix: unique constraint on (user, key). A lock covers one process.
+Ask: what if both arrive at the same moment?

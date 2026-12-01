@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.500
+10 tests. All green.
+Approved in 6 minutes.
+A wrong fee would still pass.
+
+2
+00:00:05.150 --> 00:00:10.100
+Her second week. A coding agent's pull request.
+International-transfer fee · +10 tests
+Pipeline: green · Coverage: every new line ran · Approved · 6 min
+
+3
+00:00:10.800 --> 00:00:15.100
+Head of Quality Engineering: “Would they have failed if the fee were wrong?”
+She does not know.
+
+4
+00:00:15.450 --> 00:00:19.100
+So they switch a fee bug on.
+Fee bug: 10 of 10 pass · Caught: 0
+
+5
+00:00:19.250 --> 00:00:22.500
+Then the other four transfer bugs.
+One at a time: 10 of 10 pass · Caught: 0 of 5
+
+6
+00:00:22.650 --> 00:00:25.300
+Every tick still green.
+0 of 5 · bugs caught
+
+7
+00:00:25.450 --> 00:00:29.300
+Why? Nine of the ten check only this.
+assert result is not None
+assert isinstance(result, Decimal)
+assert result >= 0
+
+8
+00:00:29.450 --> 00:00:32.700
+A wrong fee passes all three.
+
+9
+00:00:32.850 --> 00:00:35.300
+No check asks: is the amount right?
+
+10
+00:00:35.450 --> 00:00:38.500
+Coverage counted lines run, not things checked.
+Fee code run: ✓ ✓ ✓ · Value checked: – – –
+
+11
+00:00:38.650 --> 00:00:41.500
+A test that cannot fail is not evidence.
+It is decoration.
+
+12
+00:00:41.600 --> 00:00:44.500
+A test that cannot fail is not evidence. It is decoration.
+10 tests · all green · 5 known bugs · one at a time · 0 bugs caught
+Type and sign. Never the value.
+
+13
+00:00:44.600 --> 00:00:49.400
+Remedy: Switch a known bug on. See if the suite turns red.
+Ask: could this test fail?
