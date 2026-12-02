@@ -40,6 +40,8 @@ Not published. Every Arabic writer follows this.
 | typical (customer, task) | معتاد: عميل معتاد، مهمة معتادة (not «نموذجي», which reads as "model") |
 | template | القالب (not «النموذج», which is kept for an AI model) |
 | sample (invoice, records) | عيّنة: عيّنة فاتورة |
+| accuracy / precision / recall (ML and search metrics) | الصحة الإجمالية (accuracy) / الدقة (precision) / الاستدعاء (recall). **الاستدعاء for recall is required** (library rule); never الشمول, الاسترجاع, التذكّر or الاكتمال for the metric. Gloss «الاستدعاء (recall)» at first use per lesson; recall@k is «الاستدعاء عند k (recall@k)» |
+| recall near tool or function calls | A tool or function call stays استدعاء (استدعاء الأداة / استدعاء الدالة). When the recall metric appears in the same paragraph, table or list as tool/function calls, write «معدل الاستدعاء (recall)» there so the two senses cannot blur. الشمول in any non-metric sense (inclusion, comprehensiveness, scope coverage) stays as it is; الاسترجاع for retrieval (RAG) also stays |
 
 ## Structure the build depends on (do not break)
 - Module heading: `# الوحدة N — العنوان` (N unchanged). Lesson heading: `# N.M — العنوان` (numbers unchanged).

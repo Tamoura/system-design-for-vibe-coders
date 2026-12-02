@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="saas-source" content="d5ea82893cc1f59e">
+<meta name="saas-source" content="3bb39d5502dac2b4">
 <meta name="description" content="لبنات بناء SaaS: المكوّنات التي تشترك فيها كل تطبيقات SaaS، من المبتدئ إلى المتقدم، مع أفضل المستودعات مفتوحة المصدر لتعلّم كل مكوّن.">
 <title>SaaS Building Blocks — لبنات بناء SaaS</title>
 <style>
@@ -172,6 +172,13 @@ footer{max-width:60rem;margin:0 auto;padding:2rem 1rem 3rem;border-top:1px solid
   border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
 .trailer figcaption{margin-top:.5rem;font-size:.8rem;color:var(--muted,#5c6470)}
 @media print{.trailer{display:none}}
+
+/* Lesson video (scripts/lesson-video.mjs) */
+.lesson-video{margin:1.2rem 0 1.8rem;max-width:400px}
+.lesson-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:14px;background:#131519;
+  border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
+.lesson-video figcaption{margin-bottom:.5rem;font-size:.9rem;color:var(--muted,#5c6470)}
+@media print{.lesson-video{display:none}}
 
 </style>
 </head>
@@ -1120,6 +1127,7 @@ git diff main module-3-solution
 <p class="crumb"><a href="#/map">الوحدة 0 — التوجيه: كل SaaS هو التطبيق نفسه</a></p>
 <h1><span class="num">0.1</span> الـ 80% التي لا يبيعها أحد: تشريح كل SaaS</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> تصنيف مكوّنات Beacon الخمسة والعشرين تقريبًا إلى «الإصدار الأول» أو «لاحقًا» مع سبب لكل منها، واتخاذ قرار البناء أو الشراء أو الاستضافة الذاتية لخمسة منها مع تسمية منتج أو مستودع محدد. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 35 دقيقةً · 🟡 60 دقيقةً · 🔴 95 دقيقةً (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -1578,6 +1586,7 @@ git diff main module-3-solution
 <p class="crumb"><a href="#/map">الوحدة 0 — التوجيه: كل SaaS هو التطبيق نفسه</a></p>
 <h1><span class="num">0.2</span> كيف تقرأ قاعدة كود مفتوحة المصدر ضخمة دون أن تغرق</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> رسم خريطة لخمسة عشر مكوّنًا على الأقل في مستودع مفتوح المصدر لا تعرفه مثل openstatus، مع ذكر ملف أو عبارة بحث دليلًا على كل منها، وتتبّع طلب واحد من نموذج الواجهة حتى الإدراج في قاعدة البيانات بروابط ثابتة. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 55 دقيقةً · 🟡 100 دقيقة · 🔴 160 دقيقةً (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -1933,6 +1942,7 @@ git log --oneline -S &quot;maxMonitors&quot; -- .
 <p class="crumb"><a href="#/map">الوحدة 0 — التوجيه: كل SaaS هو التطبيق نفسه</a></p>
 <h1><span class="num">0.3</span> الرف المرجعي: قواعد كود SaaS ومجموعات البداية التي ندرسها</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> تشغيل مستودع SaaS مرجعي من الرف على جهازك، وملء صفه في مصفوفة المكوّنات بدليل لكل خانة، والحكم على ما إذا كان يحق لـ Beacon نسخ جزء محدد من الكود وفق ترخيصه. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 75 دقيقةً · 🟡 125 دقيقةً · 🔴 3 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -2593,6 +2603,7 @@ git log --oneline -S &quot;maxMonitors&quot; -- .
 <p class="crumb"><a href="#/map">الوحدة 1 — الهوية والوصول</a></p>
 <h1><span class="num">1.1</span> المصادقة: إثبات هوية الشخص</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> إضافة تسجيل الدخول بالبريد وكلمة المرور إلى Beacon مع تجزئة كلمات المرور وجلسة على الخادم، ثم الدخول عبر GitHub مع PKCE، وإعادة تعيين كلمة مرور تردّ بالطريقة نفسها على البريد المعروف وغير المعروف. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 110 دقائق · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -2947,6 +2958,7 @@ export async function validateSession(token: string) {
 <p class="crumb"><a href="#/map">الوحدة 1 — الهوية والوصول</a></p>
 <h1><span class="num">1.2</span> المستخدمون والمنظمات والدعوات: هيكل تعدد المستأجرين</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span> · <span class="prereq">اقرأ قبله: <a href="#/1.1">1.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> نقل ملكية المراقِبات في Beacon إلى المنظمة، وبناء دعوات مجزّأة تنتهي صلاحيتها ولا يمكن إعادة استخدامها، وإثبات أن غير العضو يحصل على 404 عند فتح صفحات منظمة أخرى. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 120 دقيقةً · 🟡 4 ساعات · 🔴 8 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -3258,6 +3270,7 @@ export async function validateSession(token: string) {
 <p class="crumb"><a href="#/map">الوحدة 1 — الهوية والوصول</a></p>
 <h1><span class="num">1.3</span> التفويض: الأدوار والصلاحيات وسؤال &quot;هل يستطيع هذا المستخدم فعل هذا؟&quot;</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/1.1">1.1</a>، <a href="#/1.2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> كتابة فحص <code>requirePermission()</code> لأدوار المالك والمسؤول والعضو والمشاهد، وإثبات بـ <code>curl</code> أن المشاهد يحصل على 403 عند حذف مراقِب، وأن جسم الطلب لا يستطيع تغيير المنظمة أو الدور. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -3633,6 +3646,7 @@ type status_page
 <p class="crumb"><a href="#/map">الوحدة 1 — الهوية والوصول</a></p>
 <h1><span class="num">1.4</span> هوية المؤسسات: SSO وSAML وOIDC وSCIM</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/1.1">1.1</a>، <a href="#/1.2">1.2</a>، <a href="#/1.3">1.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> ربط منظمة في Beacon بمزوّد هوية محلي ليدخل المستخدم عبر SSO دون كلمة مرور في Beacon، وإثبات أن استجابة SAML المعدّلة أو المنتهية تُرفض. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 150 دقيقةً · 🟡 5 ساعات · 🔴 8 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -3973,6 +3987,7 @@ export async function patchScimUser(org: Org, scimId: string, body: ScimPatch) {
 <p class="crumb"><a href="#/map">الوحدة 2 — البيانات</a></p>
 <h1><span class="num">2.1</span> طبقة البيانات: Postgres وأدوات ORM <bdi>(ORMs)</bdi> والترحيلات <bdi>(migrations)</bdi> وبيانات البذر</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> كتابة مخطط Beacon وترحيله وسكربت بذر متساوي الأثر، بحيث يعيد أمر واحد بناء قاعدة البيانات من نسخة جديدة، واستخدام <code>EXPLAIN ANALYZE</code> لإزالة مشكلة N+1 والحصول على مسح بالفهرس في استعلام لوحة التحكم. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 75 دقيقةً · 🟡 165 دقيقةً · 🔴 5 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -4317,6 +4332,7 @@ WHERE m.organization_id = $1;
 <p class="crumb"><a href="#/map">الوحدة 2 — البيانات</a></p>
 <h1><span class="num">2.2</span> رفع الملفات وتخزين الكائنات <bdi>(object storage)</bdi></h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span> · <span class="prereq">اقرأ قبله: <a href="#/2.1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> بناء رفع بروابط موقّعة مسبقًا لا تمر فيه بايتات الملف بخادم تطبيقك، وتقديم الملفات الخاصة عبر فحص عضوية يعيد 404 لمستخدمي منظمة أخرى. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -4615,6 +4631,7 @@ export async function signLogoUpload(orgId: string, fileId: string, type: string
 <p class="crumb"><a href="#/map">الوحدة 2 — البيانات</a></p>
 <h1><span class="num">2.3</span> البحث: من `LIKE '%x%'` إلى محرك بحث</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/2.1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> إضافة بحث تقريبي عن المراقِبات محصور في المستأجر باستخدام <code>pg_trgm</code>، وإظهار استخدام الفهرس بـ <code>EXPLAIN ANALYZE</code>، وإثبات باختبار أن أي مستخدم لا يتلقى نتائج منظمة أخرى. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 70 دقيقةً · 🟡 3 ساعات · 🔴 5 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -4634,7 +4651,7 @@ export async function signLogoUpload(orgId: string, fileId: string, type: string
 </section>
 <section class="sec sec-how"><h2>📐 كيف يعمل</h2>
 <h3>🟢 الأساسيات</h3>
-<p>بعض المصطلحات أولًا. <strong>الشمول <bdi>(recall)</bdi></strong> يعني هل تظهر النتائج الصحيحة أصلًا؛ و<strong>الملاءمة</strong> أو الترتيب تعني هل تظهر بالترتيب الصحيح. <strong>المُقطِّع</strong> يقسم النص إلى مصطلحات (&quot;api-eu-west&quot; تصبح <code>api</code> و<code>eu</code> و<code>west</code>). <strong>التجذيع</strong> يردّ الكلمات إلى جذرها، فتطابق &quot;failing&quot; الكلمة &quot;failed&quot;. <strong>الفهرس المقلوب <bdi>(Inverted Index)</bdi></strong> يربط كل مصطلح بقائمة الصفوف التي تحتويه، وهذا ما يجعل البحث سريعًا: بدلًا من قراءة كل صف، تبحث عن المصطلح.</p>
+<p>بعض المصطلحات أولًا. <strong>الاستدعاء <bdi>(recall)</bdi></strong> يعني هل تظهر النتائج الصحيحة أصلًا؛ و<strong>الملاءمة</strong> أو الترتيب تعني هل تظهر بالترتيب الصحيح. <strong>المُقطِّع</strong> يقسم النص إلى مصطلحات (&quot;api-eu-west&quot; تصبح <code>api</code> و<code>eu</code> و<code>west</code>). <strong>التجذيع</strong> يردّ الكلمات إلى جذرها، فتطابق &quot;failing&quot; الكلمة &quot;failed&quot;. <strong>الفهرس المقلوب <bdi>(Inverted Index)</bdi></strong> يربط كل مصطلح بقائمة الصفوف التي تحتويه، وهذا ما يجعل البحث سريعًا: بدلًا من قراءة كل صف، تبحث عن المصطلح.</p>
 <p>هذا هو السلّم الذي تصعده أغلب منتجات SaaS:</p>
 <div class="diagram" dir="ltr"><svg id="sd59" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 1288.859375px;" viewBox="0 0 1288.859375 118" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#sd59{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:16px;fill:#000000;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#sd59 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#sd59 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#sd59 .error-icon{fill:#552222;}#sd59 .error-text{fill:#552222;stroke:#552222;}#sd59 .edge-thickness-normal{stroke-width:1px;}#sd59 .edge-thickness-thick{stroke-width:3.5px;}#sd59 .edge-pattern-solid{stroke-dasharray:0;}#sd59 .edge-thickness-invisible{stroke-width:0;fill:none;}#sd59 .edge-pattern-dashed{stroke-dasharray:3;}#sd59 .edge-pattern-dotted{stroke-dasharray:2;}#sd59 .marker{fill:#666;stroke:#666;}#sd59 .marker.cross{stroke:#666;}#sd59 svg{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:16px;}#sd59 p{margin:0;}#sd59 .label{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#000000;}#sd59 .cluster-label text{fill:#333;}#sd59 .cluster-label span{color:#333;}#sd59 .cluster-label span p{background-color:transparent;}#sd59 .label text,#sd59 span{fill:#000000;color:#000000;}#sd59 .node rect,#sd59 .node circle,#sd59 .node ellipse,#sd59 .node polygon,#sd59 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#sd59 .rough-node .label text,#sd59 .node .label text,#sd59 .image-shape .label,#sd59 .icon-shape .label{text-anchor:middle;}#sd59 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#sd59 .rough-node .label,#sd59 .node .label,#sd59 .image-shape .label,#sd59 .icon-shape .label{text-align:center;}#sd59 .node.clickable{cursor:pointer;}#sd59 .root .anchor path{fill:#666!important;stroke-width:0;stroke:#666;}#sd59 .arrowheadPath{fill:#333333;}#sd59 .edgePath .path{stroke:#666;stroke-width:1px;}#sd59 .flowchart-link{stroke:#666;fill:none;}#sd59 .edgeLabel{background-color:white;text-align:center;}#sd59 .edgeLabel p{background-color:white;}#sd59 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#sd59 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#sd59 .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#sd59 .cluster text{fill:#333;}#sd59 .cluster span{color:#333;}#sd59 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#sd59 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#sd59 rect.text{fill:none;stroke-width:0;}#sd59 .icon-shape,#sd59 .image-shape{background-color:white;text-align:center;}#sd59 .icon-shape p,#sd59 .image-shape p{background-color:white;padding:2px;}#sd59 .icon-shape .label rect,#sd59 .image-shape .label rect{opacity:0.5;background-color:white;fill:white;}#sd59 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#sd59 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#sd59 .node .neo-node{stroke:#999;}#sd59 [data-look="neo"].node rect,#sd59 [data-look="neo"].cluster rect,#sd59 [data-look="neo"].node polygon{stroke:url(#sd59-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#sd59 [data-look="neo"].swimlane.cluster rect{filter:none;}#sd59 [data-look="neo"].node path{stroke:url(#sd59-gradient);stroke-width:1px;}#sd59 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#sd59 [data-look="neo"].node .neo-line path{stroke:#999;filter:none;}#sd59 [data-look="neo"].node circle{stroke:url(#sd59-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#sd59 [data-look="neo"].node circle .state-start{fill:#000000;}#sd59 [data-look="neo"].icon-shape .icon{fill:url(#sd59-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#sd59 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#sd59-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#sd59 :root{--mermaid-font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;}</style><g><marker id="sd59_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="sd59_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="sd59_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="sd59_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="sd59_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="sd59_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="sd59_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="sd59_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="sd59_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="sd59_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="sd59_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="sd59_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edgePaths"><path d="M1075.859,59L1071.693,59C1067.526,59,1059.193,59,1051.526,59C1043.859,59,1036.859,59,1033.359,59L1029.859,59" id="sd59-L_A_B_0" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_B_0" data-points="W3sieCI6MTA3NS44NTkzNzUsInkiOjU5fSx7IngiOjEwNTAuODU5Mzc1LCJ5Ijo1OX0seyJ4IjoxMDI1Ljg1OTM3NSwieSI6NTl9XQ==" data-look="classic" marker-end="url(#sd59_flowchart-v2-pointEnd)"></path><path d="M857.234,59L853.068,59C848.901,59,840.568,59,832.901,59C825.234,59,818.234,59,814.734,59L811.234,59" id="sd59-L_B_C_0" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_B_C_0" data-points="W3sieCI6ODU3LjIzNDM3NSwieSI6NTl9LHsieCI6ODMyLjIzNDM3NSwieSI6NTl9LHsieCI6ODA3LjIzNDM3NSwieSI6NTl9XQ==" data-look="classic" marker-end="url(#sd59_flowchart-v2-pointEnd)"></path><path d="M547.234,59L543.068,59C538.901,59,530.568,59,522.901,59C515.234,59,508.234,59,504.734,59L501.234,59" id="sd59-L_C_D_0" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_C_D_0" data-points="W3sieCI6NTQ3LjIzNDM3NSwieSI6NTl9LHsieCI6NTIyLjIzNDM3NSwieSI6NTl9LHsieCI6NDk3LjIzNDM3NSwieSI6NTl9XQ==" data-look="classic" marker-end="url(#sd59_flowchart-v2-pointEnd)"></path><path d="M237.234,59L233.068,59C228.901,59,220.568,59,212.901,59C205.234,59,198.234,59,194.734,59L191.234,59" id="sd59-L_D_E_0" class=" edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_D_E_0" data-points="W3sieCI6MjM3LjIzNDM3NSwieSI6NTl9LHsieCI6MjEyLjIzNDM3NSwieSI6NTl9LHsieCI6MTg3LjIzNDM3NSwieSI6NTl9XQ==" data-look="classic" marker-end="url(#sd59_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel"><g class="label" data-id="L_A_B_0" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" data-id="L_B_C_0" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" data-id="L_C_D_0" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g><g class="edgeLabel"><g class="label" data-id="L_D_E_0" transform="translate(0, 0)"><foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" class="labelBkg" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="edgeLabel "></span></div></foreignObject></g></g></g><g class="nodes"><g class="node default  " id="sd59-flowchart-A-0" data-look="classic" transform="translate(1178.359375, 59)"><rect class="basic label-container" style="" x="-102.5" y="-39" width="205" height="78"></rect><g class="label" style="" transform="translate(-72.5, -24)"><rect></rect><foreignObject width="145" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>ILIKE<br/>مسح للنصوص الجزئية</p></span></div></foreignObject></g></g><g class="node default  " id="sd59-flowchart-B-1" data-look="classic" transform="translate(941.546875, 59)"><rect class="basic label-container" style="" x="-84.3125" y="-39" width="168.625" height="78"></rect><g class="label" style="" transform="translate(-54.3125, -24)"><rect></rect><foreignObject width="108.625" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>pg_trgm<br/>تقريبي ومفهرس</p></span></div></foreignObject></g></g><g class="node default  " id="sd59-flowchart-C-3" data-look="classic" transform="translate(677.234375, 59)"><rect class="basic label-container" style="" x="-130" y="-51" width="260" height="102"></rect><g class="label" style="" transform="translate(-100, -36)"><rect></rect><foreignObject width="200" height="72"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel "><p>البحث النصي الكامل في Postgres<br/>tsvector والترتيب</p></span></div></foreignObject></g></g><g class="node default  " id="sd59-flowchart-D-5" data-look="classic" transform="translate(367.234375, 59)"><rect class="basic label-container" style="" x="-130" y="-51" width="260" height="102"></rect><g class="label" style="" transform="translate(-100, -36)"><rect></rect><foreignObject width="200" height="72"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel "><p>محرك بحث<br/>Meilisearch وTypesense وOpenSearch</p></span></div></foreignObject></g></g><g class="node default  " id="sd59-flowchart-E-7" data-look="classic" transform="translate(97.6171875, 59)"><rect class="basic label-container" style="" x="-89.6171875" y="-39" width="179.234375" height="78"></rect><g class="label" style="" transform="translate(-59.6171875, -24)"><rect></rect><foreignObject width="119.234375" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel "><p>هجين<br/>كلمات مع متجهات</p></span></div></foreignObject></g></g></g></g></g><defs><filter id="sd59-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="sd59-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="sd59-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="hsl(0, 0%, 83.3333333333%)" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(0, 0%, 88.9215686275%)" stop-opacity="1"></stop></linearGradient></svg></div><p><strong>الدرجة 1: <code>ILIKE</code>.</strong> مطابقة لنص جزئي دون تمييز حالة الأحرف. لا يستطيع أي فهرس B-tree <bdi>(B-tree index)</bdi> عادي مساعدة نمط يبدأ بحرف بدل <bdi>(Wildcard)</bdi>، لذلك يحدث مسح. هذا مقبول للجداول الصغيرة إذا صُفّيت حسب <code>organization_id</code> أولًا (يضيّق Postgres النطاق إلى 50 مراقِبًا لمنظمة واحدة، ثم يمسحها). احتفظ دائمًا بمرشّح المستأجر هذا.</p>
 <p><strong>الدرجة 2: <code>pg_trgm</code>.</strong> إضافة مرفقة مع Postgres تقسم النص إلى ثلاثيات حروف، أي قطع من ثلاثة أحرف: &quot;check&quot; تحتوي <code>che</code> و<code>hec</code> و<code>eck</code>، إضافة إلى ثلاثيات مبطّنة لأطراف الكلمة. مع فهرس GIN <bdi>(GIN index)</bdi> أو GiST على هذه الثلاثيات، يصبح <code>ILIKE &#39;%checkout%&#39;</code> مدعومًا بالفهرس، ويجد عامل التشابه <code>%</code> الأخطاء القريبة مثل &quot;chekout&quot;. هذه أفضل درجة في السلّم من حيث القيمة مقابل الجهد للأسماء والمعرّفات النصية وعناوين البريد والروابط.</p>
@@ -4903,6 +4920,7 @@ CREATE INDEX incident_update_search_idx ON incident_update USING gin (search);
 <p class="crumb"><a href="#/map">الوحدة 2 — البيانات</a></p>
 <h1><span class="num">2.4</span> تعمّق في تعدد المستأجرين: العزل والجيران المزعجون <bdi>(noisy neighbours)</bdi> وإقامة البيانات <bdi>(data residency)</bdi></h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a>، <a href="#/1.3">1.3</a>، <a href="#/2.1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> تمرير كل استعلام على بيانات المستأجر عبر دالة مساعدة محصورة، وإضافة أمان مستوى الصف في Postgres خط دفاع ثانيًا، وكتابة اختبار عابر للمستأجرين يحصل على 404 لكل مورد يخص منظمة أخرى. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 120 دقيقةً · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -5198,6 +5216,7 @@ COMMIT;
 <p class="crumb"><a href="#/map">الوحدة 3 — المال</a></p>
 <h1><span class="num">3.1</span> الاشتراكات والمدفوعات: صفحة الدفع، والويب هوك <bdi>(webhook)</bdi>، وبوابة العميل</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a>، <a href="#/2.1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> ربط Stripe Checkout وبوابة العميل ومعالج ويب هوك يتحقق من التوقيع ويمنع التكرار في Beacon، وإثبات أن إرسال الحدث نفسه مرتين يحدّث صف الاشتراك مرة واحدة. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -5611,6 +5630,7 @@ export async function POST(req: Request) {
 <p class="crumb"><a href="#/map">الوحدة 3 — المال</a></p>
 <h1><span class="num">3.2</span> الخطط والحدود والاستحقاقات: تحويل التسعير إلى كود</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/3.1">3.1</a>، <a href="#/1.3">1.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> تحويل تسعير Free وPro وBusiness إلى وحدة استحقاقات واحدة، وفرض حدود المراقِبات بخطأ منظَّم <code>limit_exceeded</code>، وخفض خطة منظمة دون حذف أي من بياناتها. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -5964,6 +5984,7 @@ export function getEntitlements(org: Org): Entitlements {
 <p class="crumb"><a href="#/map">الوحدة 3 — المال</a></p>
 <h1><span class="num">3.3</span> الفوترة حسب الاستخدام وقياسه</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/3.1">3.1</a>، <a href="#/3.2">3.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> تسجيل حدث استخدام واحد متساوي الأثر لكل رسالة SMS، وإبلاغ عدادات Stripe بالاستخدام الزائد من مهمة تعيد المحاولة، وإثبات أن إعادة تشغيل المهمة لا تغيّر الفاتورة. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -6339,6 +6360,7 @@ await db.usageEvent.upsert({
 <p class="crumb"><a href="#/map">الوحدة 4 — التواصل</a></p>
 <h1><span class="num">4.1</span> بريد معاملاتي يصل فعلًا</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span> · <span class="prereq">اقرأ قبله: <a href="#/1.1">1.1</a>، <a href="#/1.2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> إرسال رسائل التحقق والدعوة والحوادث عبر دالة <code>sendEmail()</code> واحدة، وتوثيق نطاق الإرسال بـ SPF وDKIM وDMARC، والتوقف عن الإرسال إلى العناوين التي ارتدّت أو اشتكت. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 80 دقيقةً · 🟡 3 ساعات · 🔴 5 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -6683,6 +6705,7 @@ export async function sendInvite(job: { to: string; orgName: string; url: string
 <p class="crumb"><a href="#/map">الوحدة 4 — التواصل</a></p>
 <h1><span class="num">4.2</span> الإشعارات: داخل التطبيق، والدفع، وSlack، وSMS — والتفضيلات</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/4.1">4.1</a>، <a href="#/1.2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> بناء صندوق إشعارات داخل التطبيق وموجِّه قنوات بتفضيلات لكل مستخدم، وإثبات أن الحادثة تُنشئ إشعارًا واحدًا بالضبط لكل عضو مستحق حتى لو استُدعيت <code>notify()</code> مرتين. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -7027,6 +7050,7 @@ export async function sendInvite(job: { to: string; orgName: string; url: string
 <p class="crumb"><a href="#/map">الوحدة 4 — التواصل</a></p>
 <h1><span class="num">4.3</span> التحديث الفوري والتعاون: من WebSockets إلى CRDTs</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/4.2">4.2</a>، <a href="#/2.4">2.4</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> استبدال الاستطلاع الدوري في لوحة التحكم بأحداث يرسلها الخادم وتُوزَّع عبر Redis، وإثبات أن المراقِب يتحول إلى الأحمر في لوحة مفتوحة خلال ثانية تقريبًا حتى لو نُشر الحدث على نسخة أخرى من التطبيق. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 8 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -7402,6 +7426,7 @@ export async function GET(req: Request, { params }: { params: { orgId: string } 
 <p class="crumb"><a href="#/map">الوحدة 5 — العمل في الخلفية والتكاملات</a></p>
 <h1><span class="num">5.1</span> المهام الخلفية والطوابير والمهام المجدولة</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/2.1">2.1</a>، <a href="#/4.1">4.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> نقل إشعارات الحوادث إلى مهمة خلفية بإعادة محاولة وتباعد متزايد ووجهة للرسائل الميتة، وإثبات أن تشغيل المهمة نفسها مرتين يرسل لكل مشترك رسالة واحدة بالضبط. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -7737,6 +7762,7 @@ RETURNING m.id, m.org_id, m.region;
 <p class="crumb"><a href="#/map">الوحدة 5 — العمل في الخلفية والتكاملات</a></p>
 <h1><span class="num">5.2</span> الواجهة البرمجية العامة: مفاتيح API والإصدارات وتحديد المعدل <bdi>(rate limiting)</bdi></h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a>، <a href="#/1.3">1.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> إطلاق نقاط وصول عامة للمراقِبات خلف مفاتيح API مجزّأة قابلة للإلغاء تملكها المنظمة مع ترقيم بالمؤشر، وإضافة حدود معدل حسب الخطة تردّ بـ 429 مع <code>Retry-After</code>. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -8072,6 +8098,7 @@ export async function verifyApiKey(presented: string) {
 <p class="crumb"><a href="#/map">الوحدة 5 — العمل في الخلفية والتكاملات</a></p>
 <h1><span class="num">5.3</span> الويب هوك الصادر وتكاملات الأطراف الثالثة</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/5.1">5.1</a>، <a href="#/5.2">5.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> إرسال ويب هوك موقّع وفق مواصفة Standard Webhooks بمهلة وإعادة محاولة، ورفض وجهات مثل <code>127.0.0.1</code> و<code>169.254.169.254</code>، وإعطاء العملاء سجلًا لكل محاولة تسليم. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 110 دقائق · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -8364,6 +8391,7 @@ export function signStandardWebhook(secret: string, id: string, body: string) {
 <p class="crumb"><a href="#/map">الوحدة 5 — العمل في الخلفية والتكاملات</a></p>
 <h1><span class="num">5.4</span> محركات سير العمل والتنفيذ المتين</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/5.1">5.1</a>، <a href="#/5.3">5.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> نقل توزيع الإشعارات إلى سير عمل متين بخطوات مسمّاة، وإيقاف العامل في منتصف التشغيل وإثبات أنه يستأنف دون إعادة الإرسال، وبناء تصعيد يتوقف عند الإقرار. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -8710,6 +8738,7 @@ export function signStandardWebhook(secret: string, id: string, body: string) {
 <p class="crumb"><a href="#/map">الوحدة 6 — المنتج والنمو</a></p>
 <h1><span class="num">6.1</span> هيكل التطبيق: موقع التسويق والتهيئة ولوحة التحكم والإعدادات</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 مبتدئ</span> · <span class="prereq">اقرأ قبله: <a href="#/1.1">1.1</a>، <a href="#/1.2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> بناء هيكل تطبيق محصور في المنظمة بشريط جانبي ومبدّل منظمات وحالة فارغة وإعدادات مقسّمة، وإثبات أن العضو يحصل على 403 من الخادم عند استدعاء نقطة وصول خاصة بالمسؤولين مباشرة (في تمرين 🟡). <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -9079,6 +9108,7 @@ https:// {
 <p class="crumb"><a href="#/map">الوحدة 6 — المنتج والنمو</a></p>
 <h1><span class="num">6.2</span> التحليلات: تحليلات المنتج والويب وخط الأحداث</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a>، <a href="#/6.1">6.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> كتابة خطة تتبّع من 8 إلى 12 حدثًا بصيغة object_action دون بيانات شخصية، وإرسال الأحداث الأساسية من الخادم إلى PostHog، وبناء قمع تفعيل مقسّم حسب المنظمة. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 60 دقيقةً · 🟡 170 دقيقةً · 🔴 5 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -9380,6 +9410,7 @@ https:// {
 <p class="crumb"><a href="#/map">الوحدة 6 — المنتج والنمو</a></p>
 <h1><span class="num">6.3</span> أعلام الميزات والتجارب</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/3.2">3.2</a>، <a href="#/6.2">6.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> بناء علم ميزة بنشر تدريجي بالنسبة المئوية مع استثناءات لكل منظمة، وإثبات باختبار من 1,000 استدعاء أن المنظمة نفسها تحصل دائمًا على الإجابة نفسها، وإضافة مفتاح إيقاف يستطيع المناوب قلبه. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 60 دقيقةً · 🟡 170 دقيقةً · 🔴 5 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -9657,6 +9688,7 @@ return scheduleWithOldEngine(monitor);
 <p class="crumb"><a href="#/map">الوحدة 7 — تشغيل الـ SaaS</a></p>
 <h1><span class="num">7.1</span> لوحة الإدارة: أدوات الدعم وانتحال الهوية <bdi>(impersonation)</bdi></h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a>، <a href="#/1.3">1.3</a>، <a href="#/3.2">3.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> بناء منطقة إدارة للموظفين فقط فيها بحث عن العملاء وإجراءات دعم تتطلب سببًا وتكتب حدث تدقيق، وإثبات أن حساب العميل يحصل على 404 في كل مسار إداري. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 3 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -10038,6 +10070,7 @@ export function guardImpersonation(req: Req, session: Session) {
 <p class="crumb"><a href="#/map">الوحدة 7 — تشغيل الـ SaaS</a></p>
 <h1><span class="num">7.2</span> المراقبة الشاملة: السجلات والأخطاء والمقاييس والتتبعات <bdi>(traces)</bdi></h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/5.1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> استبدال <code>console.log</code> بسجلات JSON تحمل معرّف الطلب ومعرّف المنظمة في كل سطر، وتتبّع أثر واحد من طلب API مرورًا بمهمة في الطابور حتى أول فحص. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -10386,6 +10419,7 @@ log().warn({ monitorId, status }, &quot;check.failed&quot;);
 <p class="crumb"><a href="#/map">الوحدة 7 — تشغيل الـ SaaS</a></p>
 <h1><span class="num">7.3</span> سجلات التدقيق وموجز النشاط</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 متوسط</span> · <span class="prereq">اقرأ قبله: <a href="#/1.2">1.2</a>، <a href="#/1.3">1.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> تسجيل أحداث التدقيق في المعاملة نفسها التي يتم فيها كل تغيير، وبناء صفحة سجل تدقيق للمالكين والمسؤولين مع مرشحات وتصدير CSV، وإثبات أن التغيير الفاشل لا يترك حدثًا. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 80 دقيقةً · 🟡 4 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -10728,6 +10762,7 @@ END $$ LANGUAGE plpgsql;
 <p class="crumb"><a href="#/map">الوحدة 7 — تشغيل الـ SaaS</a></p>
 <h1><span class="num">7.4</span> النشر والبيئات وSaaS القابل للاستضافة الذاتية</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/2.1">2.1</a>، <a href="#/5.1">5.1</a>، <a href="#/7.2">7.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> كتابة Dockerfile متعدد المراحل وملف compose يشغّلان Beacon من نسخة جديدة، وبناء خط CI/CD يرقّي الصورة نفسها الموسومة بـ SHA من بيئة الاختبار إلى الإنتاج. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 5 ساعات · 🔴 8 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -11082,6 +11117,7 @@ export async function loadLicense(token?: string) {
 <p class="crumb"><a href="#/map">الوحدة 8 — الثقة وحدود التقنية الجديدة</a></p>
 <h1><span class="num">8.1</span> الأمان والامتثال: الأسرار، التشفير، SOC 2، GDPR</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/1.3">1.3</a>، <a href="#/2.4">2.4</a>، <a href="#/5.2">5.2</a>، <a href="#/7.3">7.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> فحص تاريخ Beacon كاملًا بـ gitleaks ومنع إيداع يحتوي مفتاحًا مزيفًا، وبناء جلب آمن من SSRF يرفض المراقِبات الموجّهة إلى عناوين البيانات الوصفية أو الحلقة المحلية أو العناوين الخاصة. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 90 دقيقةً · 🟡 3 ساعات · 🔴 6 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -11413,6 +11449,7 @@ Preferred-Languages: en
 <p class="crumb"><a href="#/map">الوحدة 8 — الثقة وحدود التقنية الجديدة</a></p>
 <h1><span class="num">8.2</span> ميزات الذكاء الاصطناعي بوصفها مكوّنًا في SaaS</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/2.4">2.4</a>، <a href="#/3.3">3.3</a>، <a href="#/5.1">5.1</a>، <a href="#/8.1">8.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> بناء ملخص حوادث بالذكاء الاصطناعي يُتحقق منه بمخطط ويُحفظ مسودة قابلة للتحرير، وتسجيل الرموز والتكلفة لكل منظمة في كل استدعاء للنموذج، وتشغيل تقييم في CI يتضمن حالة حقن تعليمات. <em>مدة الدراسة: قراءة نحو 20 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 100 دقيقة · 🟡 4 ساعات · 🔴 7 ساعات (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>
@@ -11725,6 +11762,7 @@ export async function summarizeIncident(orgId: string, incidentId: string) {
 <p class="crumb"><a href="#/map">الوحدة 9 — المشروع الختامي</a></p>
 <h1><span class="num">9.1</span> اجمع Beacon: المعمارية المرجعية، وقرار البناء أو الشراء، وخطة 90 يومًا</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 متقدم</span> · <span class="prereq">اقرأ قبله: <a href="#/0.1">0.1</a>، <a href="#/1.2">1.2</a>، <a href="#/3.1">3.1</a>، <a href="#/5.1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>بعد هذا الدرس تستطيع</strong> رسم معمارية Beacon كاملة مع اختيار محدد لكل مكوّن، وكتابة خمسة سجلات قرارات معمارية <bdi>(ADRs)</bdi> يحدد كل منها إشارة قابلة للقياس لإعادة النظر، وتتبّع إجراء واحد للعميل عبر كل مكوّن يمر به. <em>مدة الدراسة: قراءة نحو 15 دقيقةً؛ والعمل التطبيقي حسب المسار: 🟢 3 ساعات · 🟡 8 ساعات · 🔴 18 ساعةً (تقدير).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ الدرس في دقيقة</h2>

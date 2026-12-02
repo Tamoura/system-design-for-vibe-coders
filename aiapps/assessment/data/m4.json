@@ -128,7 +128,7 @@
       "lesson": "4.2",
       "text": {
         "en": "I have run compare.py on the ten labelled questions and recorded recall at 3 and MRR for vector, BM25 and hybrid search in NOTES.md, without editing the questions or MIN_SIM to improve the numbers.",
-        "ar": "لقد شغّلتُ `compare.py` على الأسئلة العشرة الموسومة، ودوّنتُ الشمول عند 3 (recall at 3) وMRR للبحث المتجهي (vector search) وBM25 والبحث الهجين (hybrid search) في `NOTES.md`، من دون تعديل الأسئلة أو `MIN_SIM` لتحسين الأرقام."
+        "ar": "لقد شغّلتُ `compare.py` على الأسئلة العشرة الموسومة، ودوّنتُ الاستدعاء عند 3 (recall at 3) وMRR للبحث المتجهي (vector search) وBM25 والبحث الهجين (hybrid search) في `NOTES.md`، من دون تعديل الأسئلة أو `MIN_SIM` لتحسين الأرقام."
       }
     }
   ]

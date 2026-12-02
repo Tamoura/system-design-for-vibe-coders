@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:00.050 --> 00:00:04.100
+The name on the receipt is wrong.
+Hessa's Arabic receipt: Seas Trading 7
+She paid: 7 Seas Trading
+
+2
+00:00:04.500 --> 00:00:08.900
+Translation · approved ✓
+Accessibility scan · 0 violations ✓ (automated · English and Arabic)
+Both were green. Neither found it.
+
+3
+00:00:09.150 --> 00:00:13.100
+Amal looked for 10 minutes. She found it.
+10 min · a person, looking
+Receipt · wrong name order ✗
+
+4
+00:00:13.350 --> 00:00:16.700
+Nothing was mistranslated. No scan rule was broken.
+Bidirectional text
+
+5
+00:00:16.950 --> 00:00:20.900
+Test sentence: تم التحويل إلى … اليوم (Transferred to … today)
+Arabic runs right to left. Digits and Latin words don't.
+
+6
+00:00:21.150 --> 00:00:23.500
+Where will the 7 land?
+
+7
+00:00:23.750 --> 00:00:27.900
+The space follows the Arabic. So the name splits.
+Seas Trading 7
+
+8
+00:00:28.150 --> 00:00:32.700
+Measure it: is the 7 left of Seas?
+Test output: Expected: true · Received: false
+
+9
+00:00:32.950 --> 00:00:37.100
+<bdi> · 1 tag
+Isolate the name. The same check passes.
+7 Seas Trading · Same check: passes ✓
+
+10
+00:00:37.350 --> 00:00:40.900
+Translation review covers the words. Not the direction.
+Green, not finished.
+
+11
+00:00:41.050 --> 00:00:43.000
+A green scan is a floor. Direction needs its own test.
+Seas Trading 7 ✗ → 7 Seas Trading ✓ <bdi>
+
+12
+00:00:43.100 --> 00:00:49.300
+A green scan is a floor. Direction needs its own test.
+2 green ticks · 0 violations · Amal found it in 10 minutes
+Isolate what users type: Names · References · Amounts + <bdi> · Then measure the position in a test.
+Ask: how does a name starting with a digit look in Arabic?

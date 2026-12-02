@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.900
+Finance reconciliation: Published fee 10.82 · Fee charged 10.81
+One cent short. For five weeks. Tests: green.
+
+2
+00:00:04.050 --> 00:00:08.400
+Your turn. What is the fee?
+International transfer · 3,090 QAR
+The rule: 0.35%, rounded half up
+
+3
+00:00:08.550 --> 00:00:12.400
+Exactly half a cent. Half up means 10.82.
+3,090 × 0.0035 = 10.815
+
+4
+00:00:12.550 --> 00:00:15.900
+The code charged 10.81.
+What the screen shows: 10.815
+
+5
+00:00:16.050 --> 00:00:20.900
+Stored just under half a cent. So it rounds down.
+What is stored · as a binary float: 10.81499999999999950262
+
+6
+00:00:21.050 --> 00:00:24.400
+One line. It passed review.
+Fee code · simplified: round(float(amount) * 0.0035, 2)
+Passed review ✓ · Tests: green ✓
+
+7
+00:00:24.550 --> 00:00:29.900
+Most amounts never trigger it. The defect stays silent.
+407 of 25,000 whole-riyal amounts get a wrong fee · about 1 in 61
+
+8
+00:00:30.050 --> 00:00:33.900
+The tests checked the minimum fee and the cap.
+Minimum fee ✓ · 0.35% band: never tested · Cap ✓
+all 407 are here
+
+9
+00:00:34.050 --> 00:00:37.400
+Five weeks later, Finance found it. Not a test.
+Tests green: Week 1-5 ✓ · Finance: -0.01
+
+10
+00:00:37.550 --> 00:00:41.400
+Every escaped bug becomes a regression test.
+3,090 → 10.82 · 2,870 → 10.05 · 2,990 → 10.47 · 3,110 → 10.89
+With the bug: 4 fail · Fixed: 4 pass
+
+11
+00:00:41.550 --> 00:00:44.400
+A defect stays silent until the right input arrives.
+Shown 10.815 · Stored 10.81499999999999950262
+407 of 25,000 whole-riyal amounts · about 1 in 61
+
+12
+00:00:44.500 --> 00:00:49.800
+Every escaped bug → a regression test for the class of input.
+Ask: which inputs did our tests never try?

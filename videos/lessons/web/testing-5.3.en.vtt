@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.300
+Every test passed.
+The account was debited twice.
+
+2
+00:00:04.450 --> 00:00:08.700
+Two days before release: a double tap.
+All passed · Sev1 · debited twice
+
+3
+00:00:08.850 --> 00:00:13.300
+Why? Each tap made a new key.
+Tap → New key → Transfer
+idempotency key
+
+4
+00:00:13.450 --> 00:00:16.900
+And the Send button stayed enabled.
+Sev1 · debited twice
+
+5
+00:00:17.050 --> 00:00:20.900
+Green means: nothing we asked about broke.
+Asked and answered
+
+6
+00:00:21.050 --> 00:00:24.900
+No script had asked this one:
+What if she taps twice? · No script
+
+7
+00:00:25.050 --> 00:00:31.500
+Not luck. A charter:
+Explore the Send transfer form with … repeated taps … to discover … whether money can move twice.
+
+8
+00:00:31.650 --> 00:00:36.900
+Exploratory testing, time-boxed: 90 minutes.
+Setup 10 · Testing 60 · Bug investigation 20
+10 + 60 + 20 = 90 · Notes
+
+9
+00:00:37.050 --> 00:00:40.900
+The find becomes a regression test. Use both.
+15-minute debrief
+
+10
+00:00:41.150 --> 00:00:44.900
+Scripts check what you already know.
+Suite: green · 2 taps → 2 transfers · debited twice
+90-minute session: Setup 10 · Testing 60 · Bug investigation 20 + 15-minute debrief
+
+11
+00:00:45.000 --> 00:00:49.600
+Explore on purpose: Charter · Time box · Notes · Debrief → then a regression test. Use both.
+Ask: what has no script asked yet?

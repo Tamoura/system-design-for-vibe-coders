@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.700
+Nada · Transfers API
+Security scan: no findings ✓
+But Bob can read Alice's transfer.
+
+2
+00:00:04.000 --> 00:00:07.900
+Bilal: Did you ever ask for Alice's transfer with Bob's token?
+Nada: No.
+
+3
+00:00:08.050 --> 00:00:11.500
+The scanner cannot know whose it is.
+tr-0001
+Team: Alice's · Scanner: ?
+
+4
+00:00:11.650 --> 00:00:17.300
+So write down who may do what.
+Authorisation matrix
+Requirement: customers see and use only their own money
+
+5
+00:00:17.450 --> 00:00:21.500
+Bug on. 25 checks. How many catch it?
+Seeded bug: ON · +1 route check
+
+6
+00:00:21.650 --> 00:00:25.700
+The weak test passes. Bug still on.
+Alice reads her own transfer ✓
+
+7
+00:00:25.850 --> 00:00:30.700
+Only 2 checks catch it.
+Bob → Alice's transfer ✗ · Alice → Bob's transfer ✗ (expected 403)
+2 failed, 23 passed
+
+8
+00:00:30.850 --> 00:00:34.900
+Both greens were true. Neither looked here.
+Scan: no findings ✓ · still true
+Scanners give leads, not verdicts.
+
+9
+00:00:35.050 --> 00:00:38.500
+Ownership is a business rule. Only a two-user test can fail.
+
+10
+00:00:38.650 --> 00:00:43.000
+A green scan does not know who owns what.
+Security scan: no findings ✓ · Weak test: passes ✓
+Matrix, bug on: 2 failed, 23 passed ✗
+
+11
+00:00:43.100 --> 00:00:47.600
+Add an authorisation matrix: Answers from the requirement, not the code · Every cell · Always a second user
+Ask: did we request Alice's transfer with Bob's token?

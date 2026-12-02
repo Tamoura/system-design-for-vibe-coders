@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.300
+Najm Bank · Nightly backup: success ✓
+The backup was empty.
+
+2
+00:00:03.450 --> 00:00:05.600
+Yet every check was green.
+Backup copy: File exists ✓ · Size above 0 ✓
+
+3
+00:00:05.700 --> 00:00:08.300
+Backup copy: File exists ✓ · Size above 0 ✓ · Integrity check: ok ✓
+
+4
+00:00:08.500 --> 00:00:13.100
+Live ledger · 500 rows
+How many of the 500 rows came back?
+Restore drill: ? / 500
+
+5
+00:00:13.250 --> 00:00:16.900
+None. 0 / 500
+The restore drill's answer: no such table: ledger
+
+6
+00:00:17.050 --> 00:00:19.300
+So where were the 500 rows?
+
+7
+00:00:19.450 --> 00:00:25.300
+Recent commits were waiting in a side file.
+Main file · Side file: 500 rows
+
+8
+00:00:25.450 --> 00:00:30.300
+The copy took only the main file.
+left behind: 500 rows
+
+9
+00:00:30.450 --> 00:00:33.700
+Integrity is not completeness.
+Integrity: file not damaged ✓
+Completeness: 0 / 500 rows ✗
+
+10
+00:00:33.800 --> 00:00:35.900
+A bigger database may pass by luck.
+
+11
+00:00:36.050 --> 00:00:39.900
+Use the database's own backup. Then restore it.
+Expected 500 = Restored 500 ✓
+
+12
+00:00:40.300 --> 00:00:42.300
+A backup is not a backup until it has been restored.
+
+13
+00:00:42.400 --> 00:00:44.600
+3 checks ✓ ✓ ✓ → 0 / 500 rows ✗
+Why: the rows sat in a side file the copy never took.
+
+14
+00:00:44.700 --> 00:00:49.400
+Use the database's own backup, then drill it: Restore into a clean place · Compare rows and totals with the source · Record recovery point and recovery time
+Ask: when did we last restore it?

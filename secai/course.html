@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="secai-source" content="fdef58a3517697e2">
+<meta name="secai-source" content="4185225eca762272">
 <meta name="description" content="Secure AI &amp; Application Security: Zero to Hero — a free, bilingual course: threat modelling, web, identity, API, cloud and supply-chain security, and securing LLM apps and AI agents, with a quiz in every lesson and a 60-question practice exam.">
 <title>Secure AI &amp; Application Security: Zero to Hero — Complete Course</title>
 <style>
@@ -172,6 +172,13 @@ footer{max-width:60rem;margin:0 auto;padding:2rem 1rem 3rem;border-top:1px solid
   border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
 .trailer figcaption{margin-top:.5rem;font-size:.8rem;color:var(--muted,#5c6470)}
 @media print{.trailer{display:none}}
+
+/* Lesson video (scripts/lesson-video.mjs) */
+.lesson-video{margin:1.2rem 0 1.8rem;max-width:400px}
+.lesson-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:14px;background:#131519;
+  border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
+.lesson-video figcaption{margin-bottom:.5rem;font-size:.9rem;color:var(--muted,#5c6470)}
+@media print{.lesson-video{display:none}}
 
 .bok{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:.2rem .45rem;border-radius:6px;border:1px solid currentColor;opacity:.8;unicode-bidi:isolate}
 
@@ -522,6 +529,7 @@ footer{max-width:60rem;margin:0 auto;padding:2rem 1rem 3rem;border-top:1px solid
 <p class="crumb"><a href="#contents">Module 0 — Orientation</a></p>
 <h1><span class="num">0.1</span> What application and AI security is: assets, attackers and risk</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Govern</bdi></span> · <span class="prereq">Before this: none</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write an asset register for an application you own, with an owner and a confidentiality, integrity or availability impact rating on every row, plus two risk statements that each name a control. <em>Study time: reading about 20 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -928,6 +936,7 @@ prompt = ASSIST_RULES + &quot;\n\nCustomer message:\n&quot; + customer_message
 <p class="crumb"><a href="#contents">Module 0 — Orientation</a></p>
 <h1><span class="num">0.2</span> How breaches really happen: the attack chain and the usual suspects</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Phase <bdi dir="ltr">Design, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l0-1">0.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> map a real breach, or an attack on your own lab app, onto the stages of the attack chain and name for each stage a control that breaks it and the signal that would reveal it. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -1347,6 +1356,7 @@ app.get(&#39;/api/accounts/:id&#39;, requireLogin, async (req, res) =&gt; {
 <p class="crumb"><a href="#contents">Module 0 — Orientation</a></p>
 <h1><span class="num">0.3</span> Meet Najm Bank's security team, and how to use this course</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Govern</bdi></span> · <span class="prereq">Before this: <a href="#l0-1">0.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> build a security map for three systems you know that names the right person to call and the course lesson for each concern, and run a local practice lab under written rules of engagement. <em>Study time: reading about 20 min, hands-on about 160 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -1907,6 +1917,7 @@ app.get(&#39;/api/accounts/:id&#39;, requireLogin, async (req, res) =&gt; {
 <p class="crumb"><a href="#contents">Module 1 — Thinking like a defender</a></p>
 <h1><span class="num">1.1</span> Threat modelling: data flows, trust boundaries and STRIDE</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Design</bdi></span> · <span class="prereq">Before this: <a href="#l0-1">0.1</a>, <a href="#l0-2">0.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> draw a data flow diagram with every trust boundary marked and apply STRIDE to it until each element has its threats and a mitigation. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2285,6 +2296,7 @@ def freeze_card_tool(args: dict, session) -&gt; str:
 <p class="crumb"><a href="#contents">Module 1 — Thinking like a defender</a></p>
 <h1><span class="num">1.2</span> Security principles: least privilege, defence in depth, secure defaults, zero trust</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> turn a project&#39;s credentials into a granted-versus-needed table and rewrite an access check to fail closed, with a test that proves access is denied when the check breaks. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2646,6 +2658,7 @@ def can_view_invoice(user, invoice) -&gt; bool:
 <p class="crumb"><a href="#contents">Module 1 — Thinking like a defender</a></p>
 <h1><span class="num">1.3</span> Rating and prioritising risk: likelihood, impact and CVSS</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> re-rank a dependency audit&#39;s findings using CVSS, KEV, EPSS and reachability, and justify each move in one line. <em>Study time: reading about 20 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2987,6 +3000,7 @@ def priority(f) -&gt; str:
 <p class="crumb"><a href="#contents">Module 2 — Web application security</a></p>
 <h1><span class="num">2.1</span> Injection: SQL, command and template injection</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Test</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> show a SQL injection in a small local app, fix it with a parameterised query and add a unit test that fails on the old code and passes on the new. <em>Study time: reading about 20 min, hands-on about 6 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -3329,6 +3343,7 @@ cursor.execute(sql, (cid,))
 <p class="crumb"><a href="#contents">Module 2 — Web application security</a></p>
 <h1><span class="num">2.2</span> Browser attacks: XSS, CSRF, and the headers that stop them</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Test</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> audit an app&#39;s security headers against a baseline, and prove with a working page that a textContent fix and a nonce-based CSP each stop an injected script. <em>Study time: reading about 20 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -3703,6 +3718,7 @@ const clean = DOMPurify.sanitize(invoice.notes, {
 <p class="crumb"><a href="#contents">Module 2 — Web application security</a></p>
 <h1><span class="num">2.3</span> Server-side traps: SSRF, file uploads, path traversal and deserialisation</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l2-1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> find SSRF, path traversal, unsafe deserialisation and upload risks in a codebase you own, and write tests showing a safe fetcher refusing each hostile URL with a logged reason. <em>Study time: reading about 20 min, hands-on about 7 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4076,6 +4092,7 @@ prefs = PrefsSchema.model_validate_json(request.cookies[&quot;prefs&quot;])
 <p class="crumb"><a href="#contents">Module 3 — Identity and access</a></p>
 <h1><span class="num">3.1</span> Authentication: passwords, MFA, passkeys and sessions</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-2">1.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> test login, sign-up and password reset for account enumeration, and store passwords with Argon2id plus a test that proves rehashing when parameters change. <em>Study time: reading about 20 min, hands-on about 7 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4434,6 +4451,7 @@ app.post(&quot;/login&quot;, async (req, res, next) =&gt; {
 <p class="crumb"><a href="#contents">Module 3 — Identity and access</a></p>
 <h1><span class="num">3.2</span> OAuth 2.0, OpenID Connect and token pitfalls</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l3-1">3.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a token-verification function whose tests reject seven bad tokens, from alg none to an unknown kid, each for the right reason. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4863,6 +4881,7 @@ def verify_access_token(token: str) -&gt; dict:
 <p class="crumb"><a href="#contents">Module 3 — Identity and access</a></p>
 <h1><span class="num">3.3</span> Authorisation: broken access control, IDOR and multi-tenancy</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Test</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l3-1">3.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write an access-control matrix for an app and enforce tenant isolation with PostgreSQL row-level security, proven by queries that cannot see or insert another company&#39;s rows. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5328,6 +5347,7 @@ CREATE POLICY company_isolation ON invoices
 <p class="crumb"><a href="#contents">Module 4 — APIs, mobile and abuse</a></p>
 <h1><span class="num">4.1</span> The OWASP API Security Top 10 in practice</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Test</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l3-3">3.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> find an object-level authorisation flaw by replaying a request with a second account&#39;s token, fix it on the server and add a two-user test that proves the fix. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5704,6 +5724,7 @@ Two-user test:   tests/authz/cards_limits.spec.ts (passing)
 <p class="crumb"><a href="#contents">Module 4 — APIs, mobile and abuse</a></p>
 <h1><span class="num">4.2</span> Abuse, bots, rate limits and business-logic flaws</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l3-1">3.1</a>, <a href="#l4-1">4.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> reproduce a race-condition overdraft with concurrent requests and fix it with an atomic conditional update and an idempotency key, proven over ten runs. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6047,6 +6068,7 @@ CREATE UNIQUE INDEX transfers_idem ON transfers (customer_id, idempotency_key);
 <p class="crumb"><a href="#contents">Module 4 — APIs, mobile and abuse</a></p>
 <h1><span class="num">4.3</span> Mobile app security: what you can and cannot trust on the device</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Test</bdi></span> · <span class="prereq">Before this: <a href="#l3-2">3.2</a>, <a href="#l4-1">4.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> triage a mobile build&#39;s embedded strings and scanner findings by MASVS category, and decide for every secret whether to rotate it, restrict it or remove it. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6424,6 +6446,7 @@ await api.post(&quot;/v2/device/verify&quot;, { challenge, signature });
 <p class="crumb"><a href="#contents">Module 5 — Data, cryptography and secrets</a></p>
 <h1><span class="num">5.1</span> Cryptography for builders: TLS, hashing, encryption and keys</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l3-1">3.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> choose the right cryptographic tool for ten common data items and say where each key lives, then migrate fast password hashes to Argon2id at login with a test. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6781,6 +6804,7 @@ if abs(time.time() - int(ts)) &gt; 300 or not hmac.compare_digest(expected, rece
 <p class="crumb"><a href="#contents">Module 5 — Data, cryptography and secrets</a></p>
 <h1><span class="num">5.2</span> Secrets management: keys, tokens and where they leak</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l3-2">3.2</a>, <a href="#l5-1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> inventory a project&#39;s secrets with owners and scope, and add a secret scanner to pre-commit and CI that blocks a planted fake key. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7166,6 +7190,7 @@ RUN --mount=type=secret,id=npmrc,target=/root/.npmrc npm ci
 <p class="crumb"><a href="#contents">Module 5 — Data, cryptography and secrets</a></p>
 <h1><span class="num">5.3</span> Protecting personal data: minimisation, logging and privacy engineering</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l5-1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> map every copy of the personal data in a feature, and add redacted structured logging with a test that fails if a card number or Authorization header reaches the log. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7527,6 +7552,7 @@ log.info(&quot;assist_request&quot;, extra={
 <p class="crumb"><a href="#contents">Module 6 — Secure development and supply chain</a></p>
 <h1><span class="num">6.1</span> A secure development life cycle: requirements, review and testing (SAST, DAST, SCA)</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Test</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-3">1.3</a>, <a href="#l2-1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write security acceptance criteria that someone else can turn into pass/fail tests, and triage SAST and SCA findings with a one-line reason each. <em>Study time: reading about 15 min, hands-on about 7 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7932,6 +7958,7 @@ cur.execute(
 <p class="crumb"><a href="#contents">Module 6 — Secure development and supply chain</a></p>
 <h1><span class="num">6.2</span> The software supply chain: dependencies, SBOMs, SLSA and signing</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Deploy</bdi></span> · <span class="prereq">Before this: <a href="#l5-2">5.2</a>, <a href="#l6-1">6.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> generate and read an SBOM for your own project and harden a CI workflow with SHA-pinned actions, least-privilege permissions and OIDC, explaining the threat each change addresses. <em>Study time: reading about 20 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8330,6 +8357,7 @@ steps:
 <p class="crumb"><a href="#contents">Module 6 — Secure development and supply chain</a></p>
 <h1><span class="num">6.3</span> Securing AI-generated code: what coding agents get wrong</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Test</bdi></span> · <span class="prereq">Before this: <a href="#l6-1">6.1</a>, <a href="#l6-2">6.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> review AI-generated endpoints against a security checklist, and write a rules file and Semgrep rules that flag the insecure version but not the fixed one. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8737,6 +8765,7 @@ def export_invoice(invoice_id):
 <p class="crumb"><a href="#contents">Module 7 — Cloud and infrastructure</a></p>
 <h1><span class="num">7.1</span> Cloud security: shared responsibility, IAM and misconfiguration</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Deploy</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l2-3">2.3</a>, <a href="#l5-2">5.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a shared responsibility table for three cloud systems and cut a wildcard storage role down to least privilege, confirming that read and delete are denied. <em>Study time: reading about 20 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9071,6 +9100,7 @@ def export_invoice(invoice_id):
 <p class="crumb"><a href="#contents">Module 7 — Cloud and infrastructure</a></p>
 <h1><span class="num">7.2</span> Containers, Kubernetes and infrastructure as code</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Build, Deploy</bdi></span> · <span class="prereq">Before this: <a href="#l6-2">6.2</a>, <a href="#l7-1">7.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> harden a Dockerfile to a pinned, non-root, secret-free image and enforce the Restricted pod profile and a default-deny network policy on a local cluster. <em>Study time: reading about 20 min, hands-on about 6 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9441,6 +9471,7 @@ resource &quot;aws_s3_bucket_server_side_encryption_configuration&quot; &quot;in
 <p class="crumb"><a href="#contents">Module 7 — Cloud and infrastructure</a></p>
 <h1><span class="num">7.3</span> Networks and the edge: segmentation, WAFs and DDoS</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Phase <bdi dir="ltr">Design, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l4-2">4.2</a>, <a href="#l7-1">7.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> draw a zone-and-flow matrix that lists every outbound destination, and tune a WAF in front of a lab app to block a true positive while removing a false positive with a narrow exclusion. <em>Study time: reading about 15 min, hands-on about 7 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9841,6 +9872,7 @@ spec:
 <p class="crumb"><a href="#contents">Module 8 — How AI systems get attacked</a></p>
 <h1><span class="num">8.1</span> The AI attack surface: OWASP Top 10 for LLM Applications and MITRE ATLAS</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Design</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-3">1.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> draw the data flow of an LLM feature, tag every boundary-crossing threat with an OWASP LLM ID and an ATLAS technique, and state whether the lethal trifecta is present. <em>Study time: reading about 20 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10253,6 +10285,7 @@ def freeze_card(session, card_id):
 <p class="crumb"><a href="#contents">Module 8 — How AI systems get attacked</a></p>
 <h1><span class="num">8.2</span> Prompt injection and jailbreaks, direct and indirect</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Design, Test</bdi></span> · <span class="prereq">Before this: <a href="#l8-1">8.1</a>, <a href="#l2-1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> measure how often a planted canary instruction hijacks a summariser before and after spotlighting, and redesign an assistant&#39;s tools so no component holds all three legs of the lethal trifecta. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10692,6 +10725,7 @@ def on_tool_call(session, call):
 <p class="crumb"><a href="#contents">Module 8 — How AI systems get attacked</a></p>
 <h1><span class="num">8.3</span> Attacks on data and models: poisoning, evasion, extraction and inference</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Build, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l8-1">8.1</a>, <a href="#l5-3">5.3</a>, <a href="#l6-2">6.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> classify an AI attack as poisoning, evasion, extraction or inference, and measure in a lab how label flipping lowers a classifier&#39;s recall with and without a defence. <em>Study time: reading about 20 min, hands-on about 6 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11045,6 +11079,7 @@ weights = load_file(&quot;model.safetensors&quot;)   # tensors only, no code exe
 <p class="crumb"><a href="#contents">Module 9 — Securing LLM apps and agents</a></p>
 <h1><span class="num">9.1</span> Guardrails and output handling: never trust model output</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a>, <a href="#l2-2">2.2</a>, <a href="#l8-2">8.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> render model output safely and validate an agent action against a strict schema, with tests that reject malformed and malicious outputs and accept valid ones. <em>Study time: reading about 20 min, hands-on about 7 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11382,6 +11417,7 @@ action = AssistAction.model_validate_json(model_output)   # raises on anything e
 <p class="crumb"><a href="#contents">Module 9 — Securing LLM apps and agents</a></p>
 <h1><span class="num">9.2</span> Agents and tools: excessive agency, least-privilege tools and MCP</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l3-2">3.2</a>, <a href="#l3-3">3.3</a>, <a href="#l8-2">8.2</a>, <a href="#l9-1">9.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> tier an agent&#39;s tools and build a mock banking tool that refuses, and logs, a model&#39;s request to act on another customer&#39;s card. <em>Study time: reading about 20 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11760,6 +11796,7 @@ def freeze_card(session, card_last4: str) -&gt; dict:
 <p class="crumb"><a href="#contents">Module 9 — Securing LLM apps and agents</a></p>
 <h1><span class="num">9.3</span> Securing retrieval (RAG): data boundaries and access control</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Design, Build</bdi></span> · <span class="prereq">Before this: <a href="#l3-3">3.3</a>, <a href="#l5-3">5.3</a>, <a href="#l8-2">8.2</a>, <a href="#l9-1">9.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> implement permission pre-filtering in a RAG pipeline and prove with persona-by-document tests that no forbidden chunk is ever returned. <em>Study time: reading about 15 min, hands-on about 6 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -12114,6 +12151,7 @@ hits = index.query(
 <p class="crumb"><a href="#contents">Module 9 — Securing LLM apps and agents</a></p>
 <h1><span class="num">9.4</span> AI red-teaming and security evaluation</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Test, Operate</bdi></span> · <span class="prereq">Before this: <a href="#l1-3">1.3</a>, <a href="#l8-1">8.1</a>, <a href="#l8-2">8.2</a>, <a href="#l9-1">9.1</a>, <a href="#l9-2">9.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write red-team test cases with deterministic oracles, run an open-source scanner against a lab app, and report attack success rates with severity. <em>Study time: reading about 15 min, hands-on about 7 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -12522,6 +12560,7 @@ hits = index.query(
 <p class="crumb"><a href="#contents">Module 10 — Detection and response</a></p>
 <h1><span class="num">10.1</span> Logging, monitoring and detection engineering</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Operate</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l5-3">5.3</a>, <a href="#l9-1">9.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> list the security events a service should log and write a detection rule kept in git with a positive and a negative test. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -12915,6 +12954,7 @@ level: high
 <p class="crumb"><a href="#contents">Module 10 — Detection and response</a></p>
 <h1><span class="num">10.2</span> Incident response: prepare, detect, contain, recover, learn</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Respond</bdi></span> · <span class="prereq">Before this: <a href="#l1-3">1.3</a>, <a href="#l10-1">10.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a severity matrix and contact sheet, and run a timed tabletop exercise that produces a decision log and owned gaps. <em>Study time: reading about 20 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -13286,6 +13326,7 @@ def retrieve(query, session):
 <p class="crumb"><a href="#contents">Module 10 — Detection and response</a></p>
 <h1><span class="num">10.3</span> Vulnerability management, disclosure and bug bounties</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Operate, Respond</bdi></span> · <span class="prereq">Before this: <a href="#l1-3">1.3</a>, <a href="#l6-2">6.2</a>, <a href="#l10-2">10.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a security.txt and a vulnerability disclosure policy, and rank scanner findings with EPSS and KEV, explaining why the top three outrank the highest CVSS score. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -13637,6 +13678,7 @@ Canonical: https://najmbank.example/.well-known/security.txt
 <p class="crumb"><a href="#contents">Module 11 — Governance and leadership</a></p>
 <h1><span class="num">11.1</span> Frameworks: NIST CSF 2.0, ISO/IEC 27001, NIST SSDF and OWASP SAMM</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Govern</bdi></span> · <span class="prereq">Before this: <a href="#l1-3">1.3</a>, <a href="#l6-1">6.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> map an application&#39;s controls to the NIST CSF 2.0 Functions and score your team&#39;s SAMM practices with evidence and risk-based targets. <em>Study time: reading about 15 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -14001,6 +14043,7 @@ Canonical: https://najmbank.example/.well-known/security.txt
 <p class="crumb"><a href="#contents">Module 11 — Governance and leadership</a></p>
 <h1><span class="num">11.2</span> Regulation that touches security: GDPR, PDPPL, the EU AI Act and financial-sector rules</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Govern, Respond</bdi></span> · <span class="prereq">Before this: <a href="#l5-3">5.3</a>, <a href="#l10-2">10.2</a>, <a href="#l11-1">11.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> list which data protection and AI regimes plausibly apply to an application, each with a named decision owner, and work an incident&#39;s notification clocks to their due times. <em>Study time: reading about 20 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -14402,6 +14445,7 @@ def due_times(incident_aware_at: datetime,
 <p class="crumb"><a href="#contents">Module 11 — Governance and leadership</a></p>
 <h1><span class="num">11.3</span> Building a security programme and culture: champions, metrics and budgets</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Govern</bdi></span> · <span class="prereq">Before this: <a href="#l10-3">10.3</a>, <a href="#l11-1">11.1</a>, <a href="#l11-2">11.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> define security metrics with a formula, data source, owner and an anti-gaming pair, and write a one-page budget case with three options. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -14809,6 +14853,7 @@ GROUP BY team, severity;
 <p class="crumb"><a href="#contents">Module 12 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">12.1</span> Capstone: secure Najm Assist from threat model to incident drill</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Design, Build, Test, Deploy, Operate, Respond, Govern</bdi></span> · <span class="prereq">Before this: Modules 0–11</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> threat-model an AI assistant end to end and prove with tests that its card and dispute tools enforce session-bound identity and confirmation, run an incident drill on it, and assemble the security case file that argues it is secure enough. <em>Study time: reading about 20 min, hands-on about 13 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -15237,6 +15282,7 @@ def freeze_card(args, session):
 <p class="crumb"><a href="#contents">Module 12 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">12.2</span> The security career: roles, certifications and portfolio</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Govern</bdi></span> · <span class="prereq">Before this: <a href="#l12-1">12.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> build a skills-gap table for a security role you choose, based on five current job adverts, and produce one portfolio piece in which every finding ends with a fix and a test. <em>Study time: reading about 20 min, hands-on about 9 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -15677,6 +15723,7 @@ def get_invoice(invoice_id):
 <p class="crumb"><a href="#contents">Module 12 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">12.3</span> Practice exam: 60 scenario questions</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Phase <bdi dir="ltr">Plan, Design, Build, Test, Deploy, Operate, Respond, Govern</bdi></span> · <span class="prereq">Before this: Modules 0–11</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> answer 60 scenario questions in 90 minutes and turn every wrong or guessed answer into an error-log row that names the trap and the section to re-read. <em>Study time: reading about 70 min, hands-on about 5 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>

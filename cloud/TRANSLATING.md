@@ -29,7 +29,7 @@ Not published. Every translator follows this.
 | SLI / SLO / error budget | مؤشر مستوى الخدمة (SLI) / هدف مستوى الخدمة (SLO) / ميزانية الأخطاء (error budget) |
 | on-call / incident / postmortem | المناوبة (on-call) / الحادثة (incident) / مراجعة ما بعد الحادثة (postmortem) |
 | autoscaling | التوسّع التلقائي (autoscaling) |
-| page (on-call) / ticket / dashboard | الاستدعاء (page) / تذكرة عمل (ticket) / لوحة متابعة (dashboard); «استدعاء» otherwise only for API, tool or function calls |
+| page (on-call) / ticket / dashboard | الاستدعاء (page) / تذكرة عمل (ticket) / لوحة متابعة (dashboard); «استدعاء» otherwise only for API, tool or function calls, and for the ML/IR recall metric (see the accuracy / precision / recall row; write «معدل الاستدعاء (recall)» next to pages or calls) |
 | lead time for changes | زمن إنجاز التغييرات (lead time for changes); never «مهلة» |
 | timeout / deadline | المهلة (timeout; expiry: انتهاء المهلة) / الموعد النهائي (deadline); never «المهل الزمنية» |
 | TTL | مدة البقاء (TTL); never «مدة الصلاحية» |
@@ -40,6 +40,7 @@ Not published. Every translator follows this.
 | scrape / scrape interval | يجمع (scrapes) / فترة الجمع (scrape interval) |
 | pilot | التجربة التشغيلية (pilot); «pilot light» (DR) stays الشعلة التجريبية |
 | false positive / false alarm | النتيجة الإيجابية الكاذبة (plural: الإيجابيات الكاذبة) / الإنذار الكاذب (false alarm) |
+| accuracy / precision / recall (ML/IR metrics) | الصحة الإجمالية (accuracy) / الدقة (precision) / الاستدعاء (recall); recall@k: الاستدعاء عند k (recall@k). الاستدعاء is required for the recall metric: gloss it «الاستدعاء (recall)» at first use per lesson; never «الشمول», «الاسترجاع» (= retrieval), «التذكّر» or «الاكتمال» for recall. A function or tool call stays استدعاء (استدعاء الأداة / استدعاء الدالة), and in this course الاستدعاء also means an on-call page: where the recall metric sits in the same paragraph, table or list as tool/function calls (or pages), write «معدل الاستدعاء (recall)» so the senses cannot blur. «الشمول» in non-metric senses (inclusion, comprehensiveness, coverage of scope) stays unchanged. |
 | capstone | المشروع الختامي (capstone) |
 | book titles | keep the English title in italics, e.g. *The Site Reliability Workbook*; do not translate it |
 | disaster recovery / RTO / RPO | التعافي من الكوارث (disaster recovery) / RTO / RPO |

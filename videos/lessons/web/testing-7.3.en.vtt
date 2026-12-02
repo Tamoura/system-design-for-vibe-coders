@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.900
+Asked in Arabic. No answer.
+كيف أجمد بطاقتي؟ (How do I freeze my card?)
+Najm Assist: — declined
+
+2
+00:00:05.400 --> 00:00:08.900
+No crash. No wrong answer. No answer at all.
+كيف أجمد بطاقتي؟ (How do I freeze my card?)
+Najm Assist: — declined
+
+3
+00:00:09.050 --> 00:00:12.900
+Yet the dashboard looks fine.
+Golden set · overall pass rate: 18/24 · 75%
+Attack test: 1/1 ✓ · attacks bounce off
+
+4
+00:00:13.050 --> 00:00:17.400
+Same 3 questions. English and Arabic.
+1. Daily transfer limit? · ما هو الحد اليومي للتحويلات؟
+2. Freeze my card? · كيف أجمد بطاقتي؟
+3. Transfer cut-off time? · ما هو وقت الإغلاق للتحويلات؟
+
+5
+00:00:17.550 --> 00:00:21.400
+English: 3 of 3. Arabic: your guess?
+3 · 2 · 0
+
+6
+00:00:21.750 --> 00:00:26.400
+Arabic: 0 of 3. Every one declined.
+18/24 never showed this
+
+7
+00:00:26.550 --> 00:00:31.900
+Why? The retriever ignores non-Latin words.
+English: Answered ✓ · Arabic: Assist declines
+Sample system · real embeddings may differ
+
+8
+00:00:32.300 --> 00:00:35.900
+Safe, but unequal service
+English: 3 of 3 ✓ ✓ ✓ · Arabic: 0 of 3 — — —
+
+9
+00:00:36.050 --> 00:00:40.900
+Averages hide unequal service.
+Overall 18/24 · Same 3 questions, sliced by language
+English: 3 of 3 ✓ ✓ ✓ · Arabic: 0 of 3 — — —
+
+10
+00:00:41.000 --> 00:00:46.800
+Remedy: Report slices, with confidence intervals · Language slices every release
+Ask: who is served worse than the average?

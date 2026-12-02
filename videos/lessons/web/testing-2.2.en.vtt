@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.400
+Friday release: 300 / 300 green
+300 green tests. The total is wrong.
+Daily total: 0.10 + 0.10 + 0.10 QAR = 0.30000000000000004
+
+2
+00:00:04.950 --> 00:00:11.400
+Every one of them swapped the database for a stand-in.
+300 unit tests · dict: stand-in
+0 / 300: asked the database
+
+3
+00:00:11.550 --> 00:00:16.400
+In QA, the real database added three transfers.
+Amount column · REAL
+Daily total: 0.30000000000000004 ≠ Expected: 0.30
+
+4
+00:00:16.550 --> 00:00:21.400
+A mock agrees with your assumptions.
+Mocked connection · stubbed total: Your assumption: 0.30 ✓ PASS
+
+5
+00:00:21.550 --> 00:00:25.900
+Only the real database can disagree.
+Real database · REAL column: 0.30000000000000004 ✗ FAIL
+
+6
+00:00:26.050 --> 00:00:30.400
+Whole minor units in an INTEGER column add exactly.
+10 + 10 + 10 = 30 → 0.30 QAR ✓ PASS
+
+7
+00:00:30.550 --> 00:00:35.400
+The mocked test passed with the bug and without it.
+Mocked connection: REAL column ✓ PASS / INTEGER column ✓ PASS
+Real database: REAL column ✗ FAIL 0.30000000000000004 / INTEGER column ✓ PASS 0.30
+
+8
+00:00:35.800 --> 00:00:36.900
+A mock agrees with your assumptions.
+
+9
+00:00:37.000 --> 00:00:38.900
+A mock agrees with your assumptions.
+Only a real neighbour can disagree.
+
+10
+00:00:39.000 --> 00:00:49.300
+300 green tests · none asked the database
+Remedy: an integration test. Check the join against the real database.
+Ask: where is the real boundary?

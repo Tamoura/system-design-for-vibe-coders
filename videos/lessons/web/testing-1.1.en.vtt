@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.700
+Nada · first week: “Tested. Works.” ✓
+Her checks pass on broken code too.
+
+2
+00:00:03.900 --> 00:00:07.300
+Rashid asks: “If it were broken, what would you have seen differently?”
+
+3
+00:00:07.450 --> 00:00:10.900
+Try it on one fee.
+Policy: 3,090 × 0.35 % = 10.815
+rounded half up: 10.82
+
+4
+00:00:11.050 --> 00:00:13.900
+Bug on: the code now returns 10.81.
+Policy 10.82 · Code 10.81
+0.01 low
+
+5
+00:00:14.050 --> 00:00:18.100
+Three checks. Which one turns red?
+1. Any non-zero fee
+2. Between 10.00 and 100.00
+3. Equals 10.82
+
+6
+00:00:18.250 --> 00:00:21.100
+Check 1 expects nothing. Green.
+assert fee("3090", "QAR", "international")
+expected: — · ✓ PASS
+
+7
+00:00:21.250 --> 00:00:24.900
+Check 2: 10.81 is in range. Green.
+10.00 · 10.81 · 100.00 · ✓ PASS
+Cheap, but catches fewer bugs.
+
+8
+00:00:25.050 --> 00:00:28.300
+Check 3 expects 10.82, from the policy. Red.
+expected 10.82 · actual 10.81 · ✗ FAIL
+
+9
+00:00:28.450 --> 00:00:32.100
+With this bug or without it: two stay green.
+Correct 10.82: ✓ ✓ ✓
+Buggy 10.81: ✓ ✓ ✗
+
+10
+00:00:32.250 --> 00:00:35.100
+The difference is the oracle: where “expected” comes from.
+Policy 10.82
+
+11
+00:00:35.250 --> 00:00:40.700
+An agent can write code and test together.
+Circular oracle
+It keeps passing when the code is wrong.
+
+12
+00:00:40.900 --> 00:00:44.500
+No oracle, no verdict.
+Oracle: where “expected” comes from
+Buggy code returns 10.81
+1. Any non-zero fee · no oracle · ✓ PASS
+2. Between 10.00 and 100.00 · partial oracle · ✓ PASS
+3. Equals 10.82 · oracle: 3,090 × 0.35 % = 10.815 → 10.82 · ✗ FAIL
+
+13
+00:00:44.600 --> 00:00:49.200
+Take “expected” from outside the code: a specification, a calculation or a person.
+Ask: which bug turns this red?

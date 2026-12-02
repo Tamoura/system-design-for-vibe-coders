@@ -102,15 +102,15 @@
         ],
         "ar": [
           "في التوليد: شدّد موجّه النظام (system prompt) بشأن نقل الأرقام في الإجابات",
-          "في الاسترجاع: استعلامات موسومة وتتبّع الشمول (recall@k) وMRR",
+          "في الاسترجاع: استعلامات موسومة وتتبّع الاستدعاء عند k (recall@k) وMRR",
           "في أخذ العيّنات: اضبط درجة الحرارة (temperature) على 0 واعتمد تشغيلًا نظيفًا واحدًا",
-          "في المجموعة المرجعية (golden set): احذف الحالة حتى يستقر جوابها"
+          "في المجموعة المرجعية (golden set): احذف الحالة منها حتى يستقر جوابها تمامًا"
         ]
       },
       "a": 1,
       "why": {
         "en": "With the context fixed the generator answers correctly at every seed, so the defect is upstream: the retriever ranked other documents ahead of the limits document, which never reached the model, and recall@k and MRR on labelled queries measure exactly that. Blaming the model or its sampling is tempting, but the fixed-context test rules both out.",
-        "ar": "ما دام المولِّد يجيب صحيحًا مع السياق المثبَّت في كل البذور، فالعيب سابق عليه: رتّب المسترجِع (retriever) وثائق أخرى قبل وثيقة الحدود فلم تصل إلى النموذج، والشمول (recall@k) وMRR على استعلامات موسومة يقيسان ذلك تمامًا. أما لوم النموذج أو أخذ العيّنات فمغرٍ، لكن اختبار السياق المثبَّت يستبعد الاثنين."
+        "ar": "ما دام المولِّد يجيب صحيحًا مع السياق المثبَّت في كل البذور، فالعيب سابق عليه: رتّب المسترجِع (retriever) وثائق أخرى قبل وثيقة الحدود فلم تصل إلى النموذج، والاستدعاء عند k (recall@k) وMRR على استعلامات موسومة يقيسان ذلك تمامًا. أما لوم النموذج أو أخذ العيّنات فمغرٍ، لكن اختبار السياق المثبَّت يستبعد الاثنين."
       }
     }
   ],

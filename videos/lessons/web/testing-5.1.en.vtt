@@ -1,0 +1,67 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.700
+The risk score ranked a crash mid-transfer below a notification's wording.
+6 · Notification text
+5 · Crash recovery
+
+2
+00:00:04.850 --> 00:00:09.100
+Risk = likelihood × impact. 9 areas, scored and sorted.
+Risk-based testing · Transfers
+15, 12, 12, 10, 9, 9, 6, 5, 2 · Crash recovery: 8 / 9
+
+3
+00:00:09.250 --> 00:00:13.100
+Second from the bottom. The squad asks for light testing.
+6 Notification text · 5 Crash recovery · 2 Statement PDF layout
+The squad: Light?
+
+4
+00:00:13.250 --> 00:00:17.700
+By score alone, the rule agrees: 5 is Light.
+Score bands: 10+ Deep · 7+ Standard · 3+ Light · below 3: Smoke
+Crash recovery: Light (by score alone)
+
+5
+00:00:17.850 --> 00:00:22.100
+Same depth as a notification's wording.
+Light: a few unit tests plus API smoke tests
+
+6
+00:00:22.250 --> 00:00:26.700
+Rare × catastrophic comes out as 5.
+Notification text: 3 × 2 = 6
+Crash recovery: 1 × 5 = 5 (rare × catastrophic)
+
+7
+00:00:26.850 --> 00:00:29.700
+Multiplication hides rare disasters.
+1 × 5 = 5
+
+8
+00:00:29.850 --> 00:00:34.300
+One clause in the strategy's rule says no.
+if score >= 10 or impact == 5: return "Deep"
+A catastrophic impact is never “light”.
+
+9
+00:00:34.450 --> 00:00:38.100
+Score still 5. Still 8th of 9. Depth: Deep.
+or impact == 5
+
+10
+00:00:38.250 --> 00:00:41.900
+Deep: 4 by score, 1 by override.
+4 + 1 = 5: Duplicate submit · Cut-off · Limits · Authorisation · Crash recovery
+
+11
+00:00:42.250 --> 00:00:45.500
+Risk = likelihood × impact. A catastrophic impact is never light.
+6 Notification text: Light · 5 Recovery after a crash mid-transfer: Deep · 2 Statement PDF layout: Smoke
+
+12
+00:00:45.600 --> 00:00:49.600
+Impact 5 → Deep, whatever the score (or impact == 5)
+Ask: which five things must never break?

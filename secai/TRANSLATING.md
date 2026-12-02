@@ -65,7 +65,7 @@ Not published. Every translator follows this.
 | deadline / timeout | الموعد النهائي / المهلة (expiry: انتهاء المهلة) |
 | TTL | مدة البقاء (TTL) |
 | backoff / rollback | التأخير الأسي / التراجع |
-| accuracy / precision / recall | الصحة الإجمالية / الدقة / الشمول (recall) |
+| accuracy / precision / recall / recall@k | الصحة الإجمالية / الدقة / الاستدعاء (recall) / الاستدعاء عند k (recall@k). الاستدعاء for the recall metric is required (never الشمول, الاسترجاع, الاكتمال or bare English), glossed «الاستدعاء (recall)» at first use per lesson. Where the metric sits in the same paragraph, table or list as tool or function calls (استدعاء الأداة / استدعاء الدالة), write «معدل الاستدعاء (recall)» so the two senses cannot blur. الشمول in its non-metric senses (inclusion, التنوع والشمول, comprehensiveness, coverage of scope, financial inclusion) stays unchanged |
 | tool call | استدعاء الأداة (plural: استدعاءات الأدوات) |
 | false positive / false negative | النتيجة الإيجابية الكاذبة (الإيجابيات الكاذبة) / النتيجة السلبية الكاذبة (السلبيات الكاذبة) |
 | postmortem | مراجعة ما بعد الحادثة (the document: تقرير مراجعة ما بعد الحادثة) |

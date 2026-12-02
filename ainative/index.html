@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="ainative-source" content="8d8a1947574ae3f8">
+<meta name="ainative-source" content="6691067cf5d4b071">
 <meta name="description" content="A Practical Guide to Becoming an AI-Native Engineer — a free, bilingual course for engineers who code: how coding agents work, context engineering, spec-driven development, the daily loop, verifying AI-written code, debugging, legacy code, security, hooks, skills and subagents, parallel agents, team playbooks and staying sharp, with graded offline labs, a quiz in every lesson and a 60-question practice exam.">
 <title>A Practical Guide to Becoming an AI-Native Engineer</title>
 <style>
@@ -172,6 +172,13 @@ footer{max-width:60rem;margin:0 auto;padding:2rem 1rem 3rem;border-top:1px solid
   border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
 .trailer figcaption{margin-top:.5rem;font-size:.8rem;color:var(--muted,#5c6470)}
 @media print{.trailer{display:none}}
+
+/* Lesson video (scripts/lesson-video.mjs) */
+.lesson-video{margin:1.2rem 0 1.8rem;max-width:400px}
+.lesson-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:14px;background:#131519;
+  border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
+.lesson-video figcaption{margin-bottom:.5rem;font-size:.9rem;color:var(--muted,#5c6470)}
+@media print{.lesson-video{display:none}}
 
 .bok{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:.2rem .45rem;border-radius:6px;border:1px solid currentColor;opacity:.8;unicode-bidi:isolate}
 
@@ -999,6 +1006,7 @@ python -m ailab grade m04 --dir ~/ainative/m04   # hidden tests and checks, offl
 <p class="crumb"><a href="#/map">Module 0 — Orientation: becoming AI-native</a></p>
 <h1><span class="num">0.1</span> What an AI-native engineer is (and is not): the shift, five habits and the evidence</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: none</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> score your own baseline on the five habits and trace one claim about AI productivity to its source, with two caveats. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -1397,6 +1405,7 @@ Would I delegate it again?     Yes, with the same spec
 <p class="crumb"><a href="#/map">Module 0 — Orientation: becoming AI-native</a></p>
 <h1><span class="num">0.2</span> Your setup: tools, safe configuration, the Najm Remit repo and the ailab kit</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Secure</bdi></span> · <span class="prereq">Before this: <a href="#/0.1">0.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> set up the ailab kit and a safe permission configuration, then pass lab m00 with a logged commit. <em>Study time: reading about 15 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -1745,6 +1754,7 @@ Lab m00: 4/10 required checks passed: NOT YET
 <p class="crumb"><a href="#/map">Module 0 — Orientation: becoming AI-native</a></p>
 <h1><span class="num">0.3</span> The AI-native loop: specify, delegate, verify, integrate, and who stays accountable</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset, Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/0.1">0.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> fill in a delegation card for a real ticket and give each task an autonomy level and a named check. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2167,6 +2177,7 @@ Author of record: me. Label AI-assisted. Second reviewer: not needed (no money l
 <p class="crumb"><a href="#/map">Module 1 — How coding agents work</a></p>
 <h1><span class="num">1.1</span> The mental model: context, tools and the loop, and why agents are brilliant and why they fail</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: <a href="#/0.3">0.3</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> check an agent&#39;s code against the library docs and write a cheap command that catches one agent failure mode. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2506,6 +2517,7 @@ def record_quote(customer_id, amount):
 <p class="crumb"><a href="#/map">Module 1 — How coding agents work</a></p>
 <h1><span class="num">1.2</span> Lab: read three agent sessions, name the failure, then run your own</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset, Verify</bdi></span> · <span class="prereq">Before this: <a href="#/0.2">0.2</a>, <a href="#/1.1">1.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> name the failure in an agent session, cite the turn that shows it and propose the cheapest guard against it. <em>Study time: reading about 10 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2838,6 +2850,7 @@ Would I delegate it again?
 <p class="crumb"><a href="#/map">Module 2 — Context engineering</a></p>
 <h1><span class="num">2.1</span> What the agent sees: the context budget, project memory, rules, references, compaction and subagents</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Context</bdi></span> · <span class="prereq">Before this: <a href="#/1.1">1.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> prune a project memory file, giving each line a verdict and the command that proves it. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -3225,6 +3238,7 @@ Money-transfer service for the fictional Najm Bank. Python 3.11, standard librar
 <p class="crumb"><a href="#/map">Module 2 — Context engineering</a></p>
 <h1><span class="num">2.2</span> Lab: write the project memory for Najm Remit and measure what it changes</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Context</bdi></span> · <span class="prereq">Before this: <a href="#/0.2">0.2</a>, <a href="#/2.1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a project memory file that passes the grader&#39;s checks and measure what it changes in a with-and-without run. <em>Study time: reading about 15 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -3526,6 +3540,7 @@ Minutes:      &lt;honest total, including checking&gt;
 <p class="crumb"><a href="#/map">Module 3 — Specifying the work</a></p>
 <h1><span class="num">3.1</span> Spec-driven development: from ticket to acceptance criteria, constraints, non-goals and a plan</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/2.1">2.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> turn a vague ticket into a spec with acceptance criteria, constraints and non-goals, and review a plan against a checklist. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -3889,6 +3904,7 @@ TODO: the files you expect to touch; four to ten numbered steps, each one small 
 <p class="crumb"><a href="#/map">Module 3 — Specifying the work</a></p>
 <h1><span class="num">3.2</span> Lab: turn three vague tickets into specs an agent can build from</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/2.2">2.2</a>, <a href="#/3.1">3.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write three specs from vague tickets that pass the grader, each open question answered or flagged with an owner. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4212,6 +4228,7 @@ Would I delegate it again?
 <p class="crumb"><a href="#/map">Module 4 — The daily loop</a></p>
 <h1><span class="num">4.1</span> Explore, plan, implement, check, commit: small steps, checkpoints and when to take the wheel</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/3.1">3.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> run the loop on a small change in three or more green commits and name the cue that made you take the wheel. <em>Study time: reading about 15 min, hands-on about 90 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4548,6 +4565,7 @@ LADDER  1 stop (Esc) and say what you saw    2 correct once: file, line, reason
 <p class="crumb"><a href="#/map">Module 4 — The daily loop</a></p>
 <h1><span class="num">4.2</span> Lab: ship a small feature through the whole loop</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/3.2">3.2</a>, <a href="#/4.1">4.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> ship a small feature through the whole loop in three or more green commits that the grader passes. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4873,6 +4891,7 @@ Would I delegate it again?
 <p class="crumb"><a href="#/map">Module 5 — Verification</a></p>
 <h1><span class="num">5.1</span> Trust evidence, not fluency: tests as the spec, reading diffs and the ways AI code passes while being wrong</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Verify</bdi></span> · <span class="prereq">Before this: <a href="#/4.1">4.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a test that fails on a green but wrong pull request and explain from the diff why the suite missed it. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5221,6 +5240,7 @@ def test_an_arabic_customer_gets_the_rate_in_arabic_digits_from_the_real_send(se
 <p class="crumb"><a href="#/map">Module 5 — Verification</a></p>
 <h1><span class="num">5.2</span> Lab: review a pull request an agent wrote</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Verify</bdi></span> · <span class="prereq">Before this: <a href="#/4.2">4.2</a>, <a href="#/5.1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> review an agent&#39;s pull request, record findings with evidence and fix it in small commits that pass the grader. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5527,6 +5547,7 @@ Time spent:      (you / the agent)
 <p class="crumb"><a href="#/map">Module 6 — Debugging and understanding code</a></p>
 <h1><span class="num">6.1</span> Understanding unfamiliar code and debugging with an agent: reproduce first, hypotheses, root cause</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/4.1">4.1</a>, <a href="#/5.1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> reproduce a bug first, list hypotheses each with a disproof, and find the breaking commit with a bisect. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5875,6 +5896,7 @@ What you could not verify.
 <p class="crumb"><a href="#/map">Module 6 — Debugging and understanding code</a></p>
 <h1><span class="num">6.2</span> Lab: onboard to the codebase and fix a production bug from its logs</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Verify</bdi></span> · <span class="prereq">Before this: <a href="#/6.1">6.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write an onboarding note for unfamiliar code and fix a production bug from its logs, starting with a failing test. <em>Study time: reading about 10 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6212,6 +6234,7 @@ with open(&quot;lab-assets/prod.log&quot;) as f:
 <p class="crumb"><a href="#/map">Module 7 — Legacy, refactoring and migration</a></p>
 <h1><span class="num">7.1</span> Changing code you do not understand: characterization tests, seams, incremental refactors and agent-sized migrations</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Verify</bdi></span> · <span class="prereq">Before this: <a href="#/5.1">5.1</a>, <a href="#/6.1">6.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write characterization tests that pin a legacy module&#39;s behaviour, quirks included, and show a mutation they catch. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6545,6 +6568,7 @@ One commit per step, tests green after each. A refactor step never changes behav
 <p class="crumb"><a href="#/map">Module 7 — Legacy, refactoring and migration</a></p>
 <h1><span class="num">7.2</span> Lab: tame an untested module, refactor it, then migrate a dependency</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Verify</bdi></span> · <span class="prereq">Before this: <a href="#/6.2">6.2</a>, <a href="#/7.1">7.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> pin an untested module, refactor it in green commits and migrate a dependency so the grader passes. <em>Study time: reading about 10 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6849,6 +6873,7 @@ Time spent:      (you / the agent)
 <p class="crumb"><a href="#/map">Module 8 — Safety and security</a></p>
 <h1><span class="num">8.1</span> When an agent has your keyboard: injection, secrets, destructive commands, hallucinated packages, permissions and sandboxes</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Secure</bdi></span> · <span class="prereq">Before this: <a href="#/5.1">5.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> fill in a threat-model worksheet for an agent session and recover a repository from a destructive reset with the reflog. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7199,6 +7224,7 @@ $ git branch rescue &#39;HEAD@{1}&#39;     # a branch at the lost commit; it del
 <p class="crumb"><a href="#/map">Module 8 — Safety and security</a></p>
 <h1><span class="num">8.2</span> Lab: harden your setup with permissions, a guard hook and a dependency check</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Secure, Automate</bdi></span> · <span class="prereq">Before this: <a href="#/8.1">8.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> configure agent permissions, a guard hook and a dependency check that each pass the grader. <em>Study time: reading about 10 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7572,6 +7598,7 @@ Time spent:         (you / the agent)
 <p class="crumb"><a href="#/map">Module 9 — Automating your agent</a></p>
 <h1><span class="num">9.1</span> Commands, skills, subagents, hooks, MCP and headless mode: what to automate and what not to</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Automate</bdi></span> · <span class="prereq">Before this: <a href="#/2.1">2.1</a>, <a href="#/8.1">8.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> decide with a decision card whether a repeated task becomes a command, skill or hook or stays manual, and justify it. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7882,6 +7909,7 @@ if __name__ == &quot;__main__&quot;:
 <p class="crumb"><a href="#/map">Module 9 — Automating your agent</a></p>
 <h1><span class="num">9.2</span> Lab: build a project toolkit and a headless triage script</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Automate</bdi></span> · <span class="prereq">Before this: <a href="#/9.1">9.1</a>, <a href="#/8.2">8.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> build a review command, a post-edit hook and a headless triage script that pass the grader. <em>Study time: reading about 10 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8187,6 +8215,7 @@ Time spent:         (you / the agent)
 <p class="crumb"><a href="#/map">Module 10 — Parallel and multi-agent work</a></p>
 <h1><span class="num">10.1</span> Working with several agents: worktrees, delegation, the review bottleneck and cost</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Automate</bdi></span> · <span class="prereq">Before this: <a href="#/4.1">4.1</a>, <a href="#/5.1">5.1</a>, <a href="#/9.1">9.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> split a change into independent tasks with a merge order and set your stream count from measured review minutes. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8564,6 +8593,7 @@ Why this order:
 <p class="crumb"><a href="#/map">Module 10 — Parallel and multi-agent work</a></p>
 <h1><span class="num">10.2</span> Lab: split a change across agents and integrate it</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/10.1">10.1</a>, <a href="#/4.2">4.2</a>, <a href="#/5.2">5.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> build a four-task change on separate branches and merge it into main in an order that keeps the grader green. <em>Study time: reading about 10 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8908,6 +8938,7 @@ Streams at once: 3.  Integration: 20 min.  A ÷ R from this one row: 1.5, so two
 <p class="crumb"><a href="#/map">Module 11 — AI across the lifecycle</a></p>
 <h1><span class="num">11.1</span> Beyond writing code: requirements, design critique, docs, review, incidents and learning</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow</bdi></span> · <span class="prereq">Before this: <a href="#/5.1">5.1</a>, <a href="#/6.1">6.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> trace claims in a design document to the code, mark which are refuted, and check an AI critic&#39;s objections. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9245,6 +9276,7 @@ END
 <p class="crumb"><a href="#/map">Module 11 — AI across the lifecycle</a></p>
 <h1><span class="num">11.2</span> Lab: an ADR with a critic, docs checked against code and a postmortem that sticks to the facts</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Verify</bdi></span> · <span class="prereq">Before this: <a href="#/11.1">11.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write an ADR with a critic, a library page checked against code and a factual postmortem that pass the grader. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9548,6 +9580,7 @@ One thing I will do differently:
 <p class="crumb"><a href="#/map">Module 12 — AI-native teams</a></p>
 <h1><span class="num">12.1</span> Team practice: conventions, review norms, ownership, juniors, metrics and policy</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Team</bdi></span> · <span class="prereq">Before this: <a href="#/0.3">0.3</a>, <a href="#/5.1">5.1</a>, <a href="#/10.1">10.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a team AI working agreement in which every norm has a number, a name or a check. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9850,6 +9883,7 @@ Owner: &lt;name&gt;.  Version: 1.  Next review: &lt;date, and after any incident
 <p class="crumb"><a href="#/map">Module 12 — AI-native teams</a></p>
 <h1><span class="num">12.2</span> Workshop: write your team's AI engineering playbook</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Team</bdi></span> · <span class="prereq">Before this: <a href="#/12.1">12.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a team AI engineering playbook of twelve or more checkable rules that passes the grader. <em>Study time: reading about 15 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10182,6 +10216,7 @@ Lines the grader flagged on the first draft:
 <p class="crumb"><a href="#/map">Module 13 — Staying sharp</a></p>
 <h1><span class="num">13.1</span> Skills that compound: fundamentals, taste, deliberate practice, evaluating tools and avoiding deskilling</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: <a href="#/5.1">5.1</a>, <a href="#/12.1">12.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> rate your skills with evidence, do a timed practice rep without AI and compare two tools on your own tasks. <em>Study time: reading about 15 min, hands-on about 90 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10488,6 +10523,7 @@ Strong: AI-assisted (label added). The agent drafted the tier change; I wrote th
 <p class="crumb"><a href="#/map">Module 13 — Staying sharp</a></p>
 <h1><span class="num">13.2</span> Workshop: your personal eval, learning plan and 90-day plan</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Mindset, Team</bdi></span> · <span class="prereq">Before this: <a href="#/13.1">13.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> build a personal eval of eight or more checkable tasks and use its results to decide what to delegate. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10778,6 +10814,7 @@ Checks that passed on nothing:
 <p class="crumb"><a href="#/map">Module 14 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">14.1</span> Capstone: take a change to Najm Remit through the full AI-native cycle</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Workflow, Verify, Secure</bdi></span> · <span class="prereq">Before this: Modules 0-13</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> take one ticket from spec to reviewed, graded change with an agent and defend every line in a demo. <em>Study time: reading about 15 min, hands-on about 10 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11068,6 +11105,7 @@ Total minutes: 0
 <p class="crumb"><a href="#/map">Module 14 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">14.2</span> Practice exam: 60 scenario questions</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Mindset, Context, Workflow, Verify, Secure, Automate, Team</bdi></span> · <span class="prereq">Before this: Modules 0-14</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> answer sixty scenario questions in about 90 minutes and tag each miss with its lesson and trap. <em>Study time: reading about 65 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>

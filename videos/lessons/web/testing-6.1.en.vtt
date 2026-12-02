@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.900
+Coding agent: “All tests pass.”
+23 passed, 1 skipped
+But one test did not run.
+
+2
+00:00:04.050 --> 00:00:08.300
+Green run. Safe to approve?
+“A skipped test is not a failing one.”
+
+3
+00:00:08.450 --> 00:00:12.500
+24 tests. 23 green. One grey.
+Yesterday: passed ✓ · Today: skipped –
+
+4
+00:00:12.650 --> 00:00:17.300
+Open it.
+test_a_user_cannot_read_someone_elses_transfer
+Rule: users read only their own transfers.
++ skipped · reason: “flaky in CI”
+
+5
+00:00:17.450 --> 00:00:21.900
+Without that line, the test is red.
+✗ 1 failed
+Now: any user can read any transfer.
+
+6
+00:00:22.050 --> 00:00:26.900
+Put it back. Grey tile, green run.
+23 passed, 1 skipped
+The bug is still there.
+
+7
+00:00:27.050 --> 00:00:30.500
+Green, with a broken lock on the door.
+23 passed, 1 skipped
+Any user can read any transfer.
+
+8
+00:00:30.650 --> 00:00:34.500
+If this were wrong, which test would be red?
+This one. Skipped.
+
+9
+00:00:34.650 --> 00:00:38.300
+The report can be true, and useless.
+“All tests pass.” · A claim, not evidence
+Evidence?
+
+10
+00:00:38.450 --> 00:00:39.800
+“Tests pass” is a claim, not evidence.
+24 = 23 passed + 1 skipped
+The 1 skipped is the test that caught the bug.
+
+11
+00:00:39.900 --> 00:00:48.800
+Before you approve: Run the suite yourself, on a clean checkout · Read the skip count · See what changed in the tests
+A skipped test needs a written reason and a second reviewer.
+Ask: if this were wrong, which test would be red?

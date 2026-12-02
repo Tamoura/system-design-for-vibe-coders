@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.300
+Canary · new version: 200 requests. 0 errors.
+That proves nothing.
+
+2
+00:00:03.450 --> 00:00:08.300
+It even looks cleaner than stable.
+Errors: Stable version 0.10% · Canary 0 ✓
+p95: Stable version 310 ms · Canary 300 ms ✓
+
+3
+00:00:08.650 --> 00:00:14.500
+Maha · verdict owner: How many requests is this verdict based on?
+Stable · 40,000 | Canary · 200
+1 square = 200 requests
+
+4
+00:00:14.650 --> 00:00:20.100
+Zero errors seen? The true rate could still reach about:
+3 ÷ 200 = 1.5%
+Rule of three · rough 95% upper bound
+
+5
+00:00:20.250 --> 00:00:25.700
+Up to 1.5%. Fifteen times the stable rate.
+Stable: 0.10% · measured
+seen: 0 errors · Canary: up to 1.5% · 15×
+
+6
+00:00:25.850 --> 00:00:30.900
+Delete one line and the check says promote.
+Enough requests? not checked · Errors · pass ✓ · p95 · pass ✓
+Verdict: promote
+
+7
+00:00:31.050 --> 00:00:35.900
+The first line: too few requests? Wait.
+if requests < 1500: return "wait"
+200 / 1,500 · Verdict: wait
+
+8
+00:00:36.050 --> 00:00:40.900
+1,500 clean requests: bound falls to about 0.2%.
+3 ÷ 1,500 = 0.2%
+Stable: 0.10% · measured · Canary: up to 0.2%
+
+9
+00:00:41.150 --> 00:00:44.500
+A quiet canary has proved nothing.
+0 errors in 200 requests → could be up to 1.5%
+Rule of three: about 3/n, a rough 95% bound. Real tools use proper statistics.
+
+10
+00:00:44.600 --> 00:00:49.200
+Set a minimum sample before any verdict: 1,500 requests → bound about 0.2% · Below it: wait
+Ask: how many requests is this verdict based on?

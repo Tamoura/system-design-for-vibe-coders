@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="testing-source" content="c7992ce00f620637">
+<meta name="testing-source" content="b9d243e2a0d9c068">
 <meta name="description" content="Software Testing: Zero to Hero in the AI Era — a free, bilingual course: test design, unit, integration, API and end-to-end testing, performance, security, reliability and data testing, CI/CD, exploratory testing and BDD, verifying AI-generated code, AI testing assistants, and testing LLM apps, RAG and agents, with a quiz in every lesson and a 60-question practice exam.">
 <title>Software Testing: Zero to Hero in the AI Era — Complete Course</title>
 <style>
@@ -172,6 +172,13 @@ footer{max-width:60rem;margin:0 auto;padding:2rem 1rem 3rem;border-top:1px solid
   border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
 .trailer figcaption{margin-top:.5rem;font-size:.8rem;color:var(--muted,#5c6470)}
 @media print{.trailer{display:none}}
+
+/* Lesson video (scripts/lesson-video.mjs) */
+.lesson-video{margin:1.2rem 0 1.8rem;max-width:400px}
+.lesson-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:14px;background:#131519;
+  border:1px solid var(--line,#e4e0d8);box-shadow:0 10px 30px rgba(20,20,30,.12)}
+.lesson-video figcaption{margin-bottom:.5rem;font-size:.9rem;color:var(--muted,#5c6470)}
+@media print{.lesson-video{display:none}}
 
 .bok{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:.2rem .45rem;border-radius:6px;border:1px solid currentColor;opacity:.8;unicode-bidi:isolate}
 
@@ -454,6 +461,10 @@ footer{max-width:60rem;margin:0 auto;padding:2rem 1rem 3rem;border-top:1px solid
 <p class="crumb"><a href="#contents">Module 0 — Orientation</a></p>
 <h1><span class="num">0.1</span> What software testing is, and what it is not: quality, risk and the AI-era shift</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: none</span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-0.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-0.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-0.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a quality profile and a ranked list of failure modes for a feature you know, with each risk tied to an observation that would reveal it. <em>Study time: reading about 15 min, hands-on about 60 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -867,6 +878,10 @@ def test_silence_is_admitted():
 <p class="crumb"><a href="#contents">Module 0 — Orientation</a></p>
 <h1><span class="num">0.2</span> How software fails: errors, defects, failures, famous disasters and the economics of finding bugs early</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: <a href="#l0-1">0.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-0.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-0.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-0.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> trace a seeded bug in the sample from failure to root cause with a five-whys chain, and turn it into a regression test that fails with the bug on and passes without it. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -1234,6 +1249,7 @@ def test_every_half_cent_fee_rounds_up(amount, expected):
 <p class="crumb"><a href="#contents">Module 0 — Orientation</a></p>
 <h1><span class="num">0.3</span> Meet Najm Bank's Quality Engineering team, and how to use this course</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: <a href="#l0-1">0.1</a>, <a href="#l0-2">0.2</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> set up the Najm sample lab, run the starter suite to 24 passing tests, and write one test that catches a seeded bug the starter suite misses. <em>Study time: reading about 15 min, hands-on about 90 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -1682,6 +1698,10 @@ def test_international_fee_rounds_half_a_cent_up():
 <p class="crumb"><a href="#contents">Module 1 — Testing foundations</a></p>
 <h1><span class="num">1.1</span> The tester's mindset, the seven principles and the test process</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Mindset</bdi></span> · <span class="prereq">Before this: <a href="#l0-1">0.1</a>, <a href="#l0-2">0.2</a>, <a href="#l0-3">0.3</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-1.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-1.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-1.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write tests whose expected values come from outside the code, show which seeded bugs they catch, and write a one-page completion report that recommends release or not from that evidence. <em>Study time: reading about 15 min, hands-on about 75 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2076,6 +2096,10 @@ for seed in range(1, 5):
 <p class="crumb"><a href="#contents">Module 1 — Testing foundations</a></p>
 <h1><span class="num">1.2</span> Test design techniques: equivalence partitions, boundaries, decision tables, state transitions and pairwise</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Design</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-1.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-1.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-1.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write boundary tests for the transfer limits that fail under the seeded limit bug while mid-range cases pass, generate state-transition tests for every state-event cell, and prove a pairwise set&#39;s coverage with your own checker. <em>Study time: reading about 15 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2546,6 +2570,10 @@ def test_odd_recipient_text_is_a_clean_422_never_a_500(client, recipient):
 <p class="crumb"><a href="#contents">Module 1 — Testing foundations</a></p>
 <h1><span class="num">1.3</span> Requirements, test cases and bug reports: from acceptance criteria to a defect someone can fix</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Design, Mindset</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-2">1.2</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-1.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-1.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-1.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write Given/When/Then acceptance criteria with concrete numbers, file a reproducible bug report for a real failure, and rate the severity and priority of a list of bugs with a reason for each. <em>Study time: reading about 15 min, hands-on about 90 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -2905,6 +2933,10 @@ Severity:   S1 to S4, proposed by the tester
 <p class="crumb"><a href="#contents">Module 2 — Testing code</a></p>
 <h1><span class="num">2.1</span> Unit testing and TDD: arrange-act-assert, test doubles and fast feedback</h1>
 <p class="meta"><span class="lvl lvl-b">🟢 Beginner</span> · <span class="bok">Focus <bdi dir="ltr">Unit</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l1-2">1.2</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-2.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-2.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-2.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write named, parametrised unit tests with stubs, spies and an injected clock, and show that a one-character change to a rule turns exactly one of them red. <em>Study time: reading about 15 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -3430,6 +3462,10 @@ it(&quot;rejects fractions and negatives instead of guessing&quot;, () =&gt; {
 <p class="crumb"><a href="#contents">Module 2 — Testing code</a></p>
 <h1><span class="num">2.2</span> Integration testing: databases, queues, test data and contract tests</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Integration</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-2.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-2.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-2.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> test a repository against a real database, write a JSON Schema contract check that fails on a drifted response, and show a database constraint closing a double-submit race. <em>Study time: reading about 10 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4027,6 +4063,10 @@ def test_the_in_memory_service_survives_a_double_submit(monkeypatch):
 <p class="crumb"><a href="#contents">Module 2 — Testing code</a></p>
 <h1><span class="num">2.3</span> Are your tests any good? Coverage, mutation testing, property-based testing and flaky tests</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Unit, Strategy</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a>, <a href="#l2-2">2.2</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-2.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-2.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-2.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> measure a suite with branch coverage and mutation testing, classify every surviving mutant, and write a property-based test that catches the seeded cut-off bug. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -4603,6 +4643,10 @@ PASSED test_rr.py::test_fails_on_the_first_attempt_only
 <p class="crumb"><a href="#contents">Module 3 — Testing interfaces</a></p>
 <h1><span class="num">3.1</span> API testing: REST, schemas, status codes, authentication and negative cases</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Integration, Security</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l2-1">2.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-3.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-3.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-3.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write API tests for status codes, schemas, authentication and access to another customer&#39;s account, and show the schema test failing when the response shape drifts. <em>Study time: reading about 15 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5107,6 +5151,10 @@ newman run najm.postman_collection.json -e local.postman_environment.json --repo
 <p class="crumb"><a href="#contents">Module 3 — Testing interfaces</a></p>
 <h1><span class="num">3.2</span> Web UI and end-to-end testing with Playwright: locators, waiting, page objects and stable suites</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">UI</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a>, <a href="#l3-1">3.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-3.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-3.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-3.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> rewrite a flaky Playwright test with role locators and web-first assertions, and prove it stable with <code>--repeat-each=10</code> and parallel workers. <em>Study time: reading about 15 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -5598,6 +5646,10 @@ for (const [name, url] of [[&#39;English&#39;, &#39;/app&#39;], [&#39;Arabic&#39
 <p class="crumb"><a href="#contents">Module 3 — Testing interfaces</a></p>
 <h1><span class="num">3.3</span> Mobile, accessibility, cross-browser and localisation testing, including Arabic right-to-left</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">UI, Design</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l3-2">3.2</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-3.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-3.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-3.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> audit one screen in English and Arabic against named WCAG criteria, recording what the automated scan missed, and write tests that fail when right-to-left layout or an Arabic plural form is removed. <em>Study time: reading about 15 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6141,6 +6193,10 @@ print(f&quot;{len(every)} combinations, {len(chosen)} pairwise cases&quot;)
 <p class="crumb"><a href="#contents">Module 4 — Testing the qualities</a></p>
 <h1><span class="num">4.1</span> Performance testing: load, stress, soak and spike, percentiles and SLOs</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Performance</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a>, <a href="#l3-1">3.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-4.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-4.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-4.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> predict a service&#39;s maximum rate with Little&#39;s Law, find its knee by measurement, and write a latency test that fails when you inject a 20 ms slowdown. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -6556,6 +6612,10 @@ E       assert 51 == 6
 <p class="crumb"><a href="#contents">Module 4 — Testing the qualities</a></p>
 <h1><span class="num">4.2</span> Security testing for testers: OWASP, SAST, DAST, dependency scanning, fuzzing and authorisation tests</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Security</bdi></span> · <span class="prereq">Before this: <a href="#l3-1">3.1</a>, <a href="#l4-1">4.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-4.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-4.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-4.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> extend an authorisation matrix, fix and pin a fuzz-test finding, and build rate-limit tests, showing each one fail against the matching seeded or injected weakness. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7010,6 +7070,10 @@ Ran 1 rule on 1 file: 1 finding.
 <p class="crumb"><a href="#contents">Module 4 — Testing the qualities</a></p>
 <h1><span class="num">4.3</span> Reliability and data testing: resilience experiments, backups, migrations and data quality</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Reliability, Integration</bdi></span> · <span class="prereq">Before this: <a href="#l2-2">2.2</a>, <a href="#l4-1">4.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-4.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-4.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-4.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> time a restore drill and check the newest restored record is under 15 minutes old, and rehearse a batched data migration that reconciles every row and stops on a bad one. <em>Study time: reading about 10 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7540,6 +7604,10 @@ def test_each_check_can_fail(name):                # a check that cannot fail pr
 <p class="crumb"><a href="#contents">Module 5 — Strategy and delivery</a></p>
 <h1><span class="num">5.1</span> Test strategy and planning: risk-based testing, the test pyramid and quality metrics</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Strategy</bdi></span> · <span class="prereq">Before this: <a href="#l1-1">1.1</a>, <a href="#l2-3">2.3</a>, <a href="#l3-2">3.2</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-5.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-5.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-5.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> score feature areas by risk to set how deeply each is tested, and show with measured coverage and bug-catch numbers why a coverage target alone misleads. <em>Study time: reading about 15 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -7916,6 +7984,10 @@ def requirement(request, record_property):
 <p class="crumb"><a href="#contents">Module 5 — Strategy and delivery</a></p>
 <h1><span class="num">5.2</span> Testing in CI/CD and in production: fast pipelines, flaky-test policy, feature flags, canaries and synthetic monitoring</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Delivery, Reliability</bdi></span> · <span class="prereq">Before this: <a href="#l2-3">2.3</a>, <a href="#l3-2">3.2</a>, <a href="#l5-1">5.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-5.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-5.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-5.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> shard a test suite deterministically, run a quarantine job for a flaky test, and build a shadow-traffic comparison that flags a seeded fee difference. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8388,6 +8460,10 @@ test(&#39;a synthetic customer can send 1.00 QAR&#39;, async ({ page }) =&gt; {
 <p class="crumb"><a href="#contents">Module 5 — Strategy and delivery</a></p>
 <h1><span class="num">5.3</span> Exploratory testing, agile teams and BDD: working with developers, product owners and users</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">Strategy, Design</bdi></span> · <span class="prereq">Before this: <a href="#l1-3">1.3</a>, <a href="#l5-1">5.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-5.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-5.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-5.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> run a time-boxed exploratory session from a charter and report its findings, and write BDD scenarios for the 15:00 cut-off that fail under the seeded time-zone bug. <em>Study time: reading about 15 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -8817,6 +8893,10 @@ FAILED tests/test_transfer_limits.py::test_a_transfer_is_checked_against_the_lim
 <p class="crumb"><a href="#contents">Module 6 — Testing in the AI era: code and tools</a></p>
 <h1><span class="num">6.1</span> Verifying AI-generated code: how coding agents fail and a reviewer's checklist</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">AI, Unit</bdi></span> · <span class="prereq">Before this: <a href="#l1-2">1.2</a>, <a href="#l2-3">2.3</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-6.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-6.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-6.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> review AI-generated code with your own tests, type checks and a linter, find the bugs its &quot;tests pass&quot; report hid, and build a gate that blocks invented or brand-new dependencies. <em>Study time: reading about 15 min, hands-on about 120 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9223,6 +9303,10 @@ def fee(amount, currency: str, kind: str) -&gt; Decimal:
 <p class="crumb"><a href="#contents">Module 6 — Testing in the AI era: code and tools</a></p>
 <h1><span class="num">6.2</span> Tests as the specification for coding agents: test-first workflows, guardrails and mutation as the judge</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">AI, Delivery</bdi></span> · <span class="prereq">Before this: <a href="#l2-3">2.3</a>, <a href="#l6-1">6.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-6.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-6.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-6.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write the spec table and property tests an agent&#39;s code must pass, reach an 80% mutation score with every survivor triaged, and build a gate that blocks deleted, skipped or weakened tests. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -9725,6 +9809,10 @@ jobs:
 <p class="crumb"><a href="#contents">Module 6 — Testing in the AI era: code and tools</a></p>
 <h1><span class="num">6.3</span> AI as your testing assistant: test ideas, generated tests and data, agentic test runners, self-healing locators and triage</h1>
 <p class="meta"><span class="lvl lvl-i">🟡 Intermediate</span> · <span class="bok">Focus <bdi dir="ltr">AI, Strategy</bdi></span> · <span class="prereq">Before this: <a href="#l2-3">2.3</a>, <a href="#l3-2">3.2</a>, <a href="#l6-1">6.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-6.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-6.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-6.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> check an assistant&#39;s generated test data against the real code, compare assistants by the seeded bugs their tests catch, and build a guard that blocks unreviewed self-healing test changes. <em>Study time: reading about 15 min, hands-on about 150 min (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10154,6 +10242,10 @@ caught                    4/9        3/9        9/9
 <p class="crumb"><a href="#contents">Module 7 — Testing AI systems</a></p>
 <h1><span class="num">7.1</span> Evals: testing LLM applications with datasets, graders, LLM-as-judge, non-determinism and CI gates</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">AI, Delivery</bdi></span> · <span class="prereq">Before this: <a href="#l2-3">2.3</a>, <a href="#l5-1">5.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-7.1.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-7.1.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-7.1.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> build a golden-set eval with a baseline gate that fails on the right category, and decide whether to trust an LLM judge from its agreement (kappa) with your own labels. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -10663,6 +10755,10 @@ tests:
 <p class="crumb"><a href="#contents">Module 7 — Testing AI systems</a></p>
 <h1><span class="num">7.2</span> Testing RAG, tool use and agents: retrieval metrics, groundedness, trajectories and sandboxes</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">AI, Integration</bdi></span> · <span class="prereq">Before this: <a href="#l2-1">2.1</a>, <a href="#l7-1">7.1</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-7.2.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-7.2.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-7.2.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> measure retrieval with recall and precision at k, and write agent tests that fail when a tool skips confirmation or acts on an account the customer does not own. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11132,6 +11228,10 @@ done
 <p class="crumb"><a href="#contents">Module 7 — Testing AI systems</a></p>
 <h1><span class="num">7.3</span> Safety, robustness, fairness and monitoring: red-teaming, metamorphic tests, drift and turning incidents into tests</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">AI, Security</bdi></span> · <span class="prereq">Before this: <a href="#l7-1">7.1</a>, <a href="#l7-2">7.2</a></span></p>
+<figure class="lesson-video">
+  <figcaption><strong>▶ Watch first</strong> · 1 minute · no sound needed</figcaption>
+  <video controls preload="none" playsinline poster="../videos/lessons/web/testing-7.3.en.jpg" aria-label="Lesson video"><source src="../videos/lessons/web/testing-7.3.en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="../videos/lessons/web/testing-7.3.en.vtt"></video>
+</figure>
 <section class="sec sec-lead"><p><strong>After this you can</strong> write a balanced red-team set with over-refusal cases, report attack-success and over-refusal rates, and add a drift alert that fires on a shifted input mix. <em>Study time: reading about 15 min, hands-on about 3 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11614,6 +11714,7 @@ PSI 0.123; identical data 0.000
 <p class="crumb"><a href="#contents">Module 8 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">8.1</span> Capstone: the quality strategy and automated suite for a new Najm feature, including an AI feature</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Strategy, AI</bdi></span> · <span class="prereq">Before this: Modules 0–7</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> deliver a risk-scored quality strategy and an automated suite for a new feature in which each planted bug turns a pull request red at the gate you predicted. <em>Study time: reading about 15 min, hands-on about 20 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -11956,6 +12057,7 @@ jobs:
 <p class="crumb"><a href="#contents">Module 8 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">8.2</span> The testing career: roles, certifications, interviews and a portfolio</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Career</bdi></span> · <span class="prereq">Before this: <a href="#l8-1">8.1</a></span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> link each rung of a testing skills ladder to evidence you produced, build a portfolio project with evidence-backed CV bullets, and hold a scored mock interview. <em>Study time: reading about 15 min, hands-on about 6 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>
@@ -12290,6 +12392,7 @@ NAJM_BUGS=float_fee pytest tests/test_interview_review.py    # 1 failed, 1 passe
 <p class="crumb"><a href="#contents">Module 8 — Hero: capstone and practice exam</a></p>
 <h1><span class="num">8.3</span> Practice exam: 60 scenario questions</h1>
 <p class="meta"><span class="lvl lvl-a">🔴 Advanced</span> · <span class="bok">Focus <bdi dir="ltr">Strategy</bdi></span> · <span class="prereq">Before this: Modules 0–8</span></p>
+
 <section class="sec sec-lead"><p><strong>After this you can</strong> sit a 60-question scenario exam in about 90 minutes and turn your misses into a study plan by focus tag and lesson. <em>Study time: reading about 60 min, hands-on about 4 h (estimate).</em></p>
 </section>
 <section class="sec sec-tldr"><h2>⚡ In 60 seconds</h2>

@@ -1,0 +1,64 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.200
+Pull request · Nada
+72 new tests · all green
+Coverage of the function: 100%
+They caught nothing.
+
+2
+00:00:04.350 --> 00:00:07.700
+Every line and branch of the transfer check ran.
+Lines run: 100%
+
+3
+00:00:07.850 --> 00:00:13.700
+Rashid switches on 5 known bugs, one at a time.
+72 / 72 pass
+0 of 5 known bugs caught
+
+4
+00:00:13.850 --> 00:00:19.200
+Why? Every test checks only this:
+assert check_transfer(...) is not None (simplified)
+Right result ✓ · Wrong result ✓ · Any error ✓
+
+5
+00:00:19.350 --> 00:00:23.200
+Coverage shows what ran, not what was checked.
+Ran: 100% · Checked: ?
+
+6
+00:00:23.350 --> 00:00:27.700
+Same 100%. Which suite is better?
+Lines run: 72 tests 100% = 32 tests, boundaries checked 100%
+
+7
+00:00:27.850 --> 00:00:34.700
+Plant 60 small bugs. Count what each suite catches.
+Mutation testing: > → >=
+Planted bugs caught: 28/60 · 47% ≠ 52/60 · 87%
+Fewer tests. Far more bugs noticed.
+
+8
+00:00:34.850 --> 00:00:38.200
+And the 5 known bugs?
+Known bugs caught: 0 of 5 · 3 of 5
+
+9
+00:00:38.500 --> 00:00:42.700
+“Raise coverage to 100%”
+A coding agent can hit it in minutes, with tests that verify nothing.
+
+10
+00:00:42.900 --> 00:00:45.400
+Coverage shows what ran, not what was checked.
+Lines run: 100% = 100%
+Planted bugs caught: 28/60 ≠ 52/60
+Known bugs caught: 0 of 5 · 3 of 5
+
+11
+00:00:45.500 --> 00:00:49.600
+Plant small bugs. Count the catches. Report coverage. Never make it a target.
+Ask: could this test fail, and what bug would it catch?

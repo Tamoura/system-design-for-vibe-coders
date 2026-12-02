@@ -133,6 +133,9 @@ jobs:
           mkdir -p _site/videos/renders _site/vibe/videos/renders
           cp videos/renders/*.mp4 videos/renders/*.jpg _site/videos/renders/
           cp videos/renders/vibe.mp4 videos/renders/vibe.jpg _site/vibe/videos/renders/
+          # Lesson videos (scripts/build-lesson-videos.mjs --web): the "Watch first" player on lesson pages
+          mkdir -p _site/videos/lessons/web
+          cp videos/lessons/web/*.mp4 videos/lessons/web/*.jpg videos/lessons/web/*.vtt _site/videos/lessons/web/
           # The vibe course (bilingual pages + downloads) → /vibe/
           cp index.html index.en.html index.ar.html assessment.html assessment.ar.html _site/vibe/
           cp dist/course-en.pdf dist/course-ar.pdf _site/vibe/

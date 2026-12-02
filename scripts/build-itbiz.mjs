@@ -25,6 +25,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { marked, Tokenizer } from 'marked';
 import { siteNotice } from './site-notice.mjs';
+import { lessonVideoHtml, LESSON_VIDEO_CSS } from './lesson-video.mjs';
 import puppeteer from 'puppeteer';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -144,6 +145,7 @@ const SOURCE_FILES = [
   ...LANGS.flatMap((lang) => [`itbiz/${T[lang].readme}`, ...filesFor(lang).map((f) => `itbiz/modules/${f}`)]),
   'scripts/build-itbiz.mjs',
   'scripts/saas.css', 'scripts/site-notice.mjs',
+  'scripts/lesson-video.mjs', 'videos/lessons/web/itbiz.json',
 ];
 for (const f of SOURCE_FILES) {
   if (!fs.existsSync(path.join(ROOT, f))) {
@@ -444,6 +446,7 @@ function buildLang(lang) {
     return `<p class="crumb"><a href="#/map">${t.module} ${esc(l.mod.key)} — ${esc(l.mod.title)}</a></p>
 <h1><span class="num">${esc(l.num)}</span> ${esc(l.title)}</h1>
 <p class="meta"><span class="lvl lvl-${LEVEL_KEYS[l.level]}">${lvlLabel(l.level)}</span>${l.bok ? ` · <span class="bok">${t.bokWord} <bdi dir="${/[\u0600-\u06FF]/.test(l.bok) ? 'rtl' : 'ltr'}">${esc(l.bok)}</bdi></span>` : ''}${prereq}</p>
+${lessonVideoHtml('itbiz', l.num, lang)}
 ${l.html}`;
   }
 
@@ -495,7 +498,7 @@ ${rows.map((r) => `<tr data-q="${esc(r.cells.join(' ').toLowerCase())}">${r.cell
   });
   document.querySelectorAll('[data-keep-hash]').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});
   try{localStorage.setItem('itbiz-lang','${lang}');}catch(e){}`;
-  const css = fs.readFileSync(path.join(ROOT, 'scripts/saas.css'), 'utf8');
+  const css = fs.readFileSync(path.join(ROOT, 'scripts/saas.css'), 'utf8') + LESSON_VIDEO_CSS;
   const head = (title, desc, extraCss = '') => `<!doctype html>
 <html lang="${lang}" dir="${t.dir}">
 <head>
