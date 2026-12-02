@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.900
+Assistant: “14 tests. Comprehensive coverage.”
+They catch only 3 of 9 planted bugs.
+
+2
+00:00:04.050 --> 00:00:07.300
+Within a minute, Nada has 14 tests.
+Assistant's suite · 14 tests: 14 / 14 pass
+
+3
+00:00:07.450 --> 00:00:11.100
+Bilal asks one question:
+Bilal: What do they catch?
+Nada cannot say.
+
+4
+00:00:11.250 --> 00:00:14.500
+So they switch on 9 planted bugs, one at a time.
+
+5
+00:00:14.650 --> 00:00:18.100
+Caught: all green without the bug, red with it.
+
+6
+00:00:18.250 --> 00:00:21.300
+Bug on. Still all green. It walks past.
+
+7
+00:00:21.450 --> 00:00:25.900
+14 green tests. 3 of 9 bugs caught.
+all pass · 3/9
+
+8
+00:00:26.050 --> 00:00:30.600
+And the 24-test starter suite nobody called comprehensive?
+
+9
+00:00:30.750 --> 00:00:33.900
+It catches 4. And not the same ones.
+Assistant: 3/9 · Starter: 4/9
+
+10
+00:00:34.050 --> 00:00:39.300
+The assistant caught 2 the starter missed, and missed 3 it caught.
+Missed by both
+
+11
+00:00:39.450 --> 00:00:42.300
+Count catches, not tests.
+14 tests → 3 of 9 · 24 tests → 4 of 9
+
+12
+00:00:42.400 --> 00:00:47.400
+Review generated tests: Run · Mutate · Read · Delete
+Ask: what do they catch?
