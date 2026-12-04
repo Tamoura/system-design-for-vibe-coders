@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.300
+Customer: Please delete my data.
+One yes today, and the bank cannot.
+
+2
+00:00:03.450 --> 00:00:08.500
+In a store, delete works person by person.
+Chat store ✓ · Logs ✓ · Quality samples ✓ · Eval sets ✓
+
+3
+00:00:08.650 --> 00:00:13.700
+If one proposal goes ahead: a fifth place.
+Model weights · after fine-tuning
+No delete button
+
+4
+00:00:13.850 --> 00:00:20.500
+Today, the vendor pitches Faisal, the product manager.
+Fine-tune a model on the full transcripts
+“understands Najm's customers” · Faisal likes it
+
+5
+00:00:20.650 --> 00:00:25.300
+Say yes, and delete is decided today.
+Full transcripts → Model weights · Not on request day
+
+6
+00:00:25.450 --> 00:00:34.500
+Sara, the Data Protection Officer, asks:
+If a customer asks the bank to delete their data, can the bank remove it from a fine-tuned model?
+
+7
+00:00:34.700 --> 00:00:39.700
+Sara: 5 questions · Faisal: 0 answers
+A product failure, not a legal one.
+Rejected in product spec v2.0
+
+8
+00:00:39.850 --> 00:00:41.500
+Keep personal data where you can delete it.
+Chat store ✓ · Logs ✓ · Quality samples ✓ · Eval sets ✓ | Model weights: No delete button
+
+9
+00:00:41.600 --> 00:00:49.600
+Decided at design, not on request day: Stores you can query and delete · If you fine-tune: de-identified or synthetic examples · Test erasure across every store before launch
+Ask: if one customer says “delete my data”, can we, everywhere?
