@@ -1,0 +1,51 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.700
+Same question, asked twice. Two different answers.
+Demo: 20 / 20
+
+2
+00:00:03.850 --> 00:00:08.300
+Two answers. One leaves out a condition.
+Answer 1: ✓ Condition · Answer 2: Condition not mentioned
+
+3
+00:00:08.450 --> 00:00:12.300
+The same assistant scored 20 of 20 in its demo.
+Prepared questions: 20 / 20
+
+4
+00:00:12.450 --> 00:00:16.300
+Then 10 real customers typed their own questions.
+Customer session
+
+5
+00:00:16.450 --> 00:00:20.100
+Another got a confident answer mixing two fee schedules.
+Schedule A · Schedule B · Confident
+
+6
+00:00:20.250 --> 00:00:25.500
+Prepared questions hide variability.
+Also test: Real users' own inputs · The same inputs, repeated
+
+7
+00:00:25.650 --> 00:00:31.900
+Nothing was broken. The model is probabilistic.
+Fee calculator: After the fix: right every time · AI model: Same input, outputs can differ
+
+8
+00:00:32.050 --> 00:00:37.900
+“Does it work?” stops being a yes/no question.
+Spec: The assistant answers fee questions correctly. → Rates on a golden set
+
+9
+00:00:38.100 --> 00:00:39.600
+A perfect demo is not a pass. Quality is a rate.
+20 / 20 prepared questions · 10 real customers · 1 question × 2: 2 answers · 1 leaves out a condition
+
+10
+00:00:39.700 --> 00:00:48.800
+Write into the spec: Golden set: about 200 real customer questions · A stricter bar for fee amounts · Hand over to a human when sources don't cover it
+Ask: how often is it right on the cases that matter, and what happens when it is wrong?

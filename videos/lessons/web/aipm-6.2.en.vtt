@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.300
+Faisal's screen: 4.6 / 5 · AI judge · average score
+4.6 out of 5. The judge can't tell good from bad.
+
+2
+00:00:04.850 --> 00:00:09.100
+Every prompt change needs a full re-run.
+230 test cases · Two reviewers: about 30 a day
+
+3
+00:00:09.450 --> 00:00:12.900
+Faisal's fix: a large model as judge.
+Judge prompt: Rate each memo from 1 to 5 for quality.
+
+4
+00:00:14.850 --> 00:00:16.900
+Average score: 4.6 out of 5.
+Working prompt · Ship?
+
+5
+00:00:17.250 --> 00:00:20.400
+Then: a prompt broken on purpose.
+Same judge · Working · 4.6
+
+6
+00:00:20.650 --> 00:00:22.900
+What will the judge give it now?
+
+7
+00:00:24.250 --> 00:00:26.400
+4.4. The needle barely moved.
+Working · 4.6 · Broken · 4.4
+
+8
+00:00:26.850 --> 00:00:30.900
+A score that barely moves measures nothing.
+4.6 − 4.4 = 0.2
+
+9
+00:00:31.350 --> 00:00:34.400
+The team nearly shipped on its word.
+4.6 / 5 · AI judge · average score
+
+10
+00:00:34.750 --> 00:00:38.400
+The remedy: a narrower judge.
+One criterion · Evidence first · PASS / FAIL
+
+11
+00:00:38.750 --> 00:00:43.400
+A high score proves nothing until the judge rejects bad work.
+Working · 4.6 · Broken on purpose · 4.4 · Gap: 0.2 on a 5-point scale
+
+12
+00:00:43.500 --> 00:00:48.800
+Make the judge trustworthy: One criterion per call · Evidence first, then PASS/FAIL · Calibrate against expert labels
+Ask: what does this judge give a broken version?

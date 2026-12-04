@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.000
+Product review: which model is cheaper?
+Bill today · Large model · $99,000 | If we switch · Small model · $8,250
+The obvious answer costs almost twice as much per solved problem.
+
+2
+00:00:05.350 --> 00:00:09.700
+First instinct: switch to the cheapest model.
+Large model: Several times the business case
+Small model: Bill over 90% lower ✓
+
+3
+00:00:09.950 --> 00:00:14.500
+Then the contact centre's co-funder asked:
+What do we pay for each customer problem actually solved?
+
+4
+00:00:14.750 --> 00:00:20.900
+Now add the rows the bill leaves out.
+Resolution rate: 65% · 50%
+Handoff rate: 25% · 40%
+Each handoff to a human agent: $4
+
+5
+00:00:21.150 --> 00:00:26.500
+The bar nobody put on the slide.
+Per conversation · large model
+Model $0.066 · Human handoff $1.00 (25% × $4)
+≈ 15× the model cost
+
+6
+00:00:26.750 --> 00:00:31.100
+Small model: the bill bar shrinks, the handoff bar grows.
+Per conversation · small model
+Model $0.0055 · Human handoff $1.60 (40% × $4)
+
+7
+00:00:31.350 --> 00:00:37.100
+Now divide by what actually got solved.
+Large model: $1.066 ÷ 65% resolved = $1.64
+Small model: $1.6055 ÷ 50% resolved = $3.21
+
+8
+00:00:37.350 --> 00:00:41.900
+The cheapest model turns out to be the most expensive.
+Cost per resolved conversation: $1.64 · $3.21
+Almost twice as much
+
+9
+00:00:42.150 --> 00:00:45.600
+Manage cost per resolved conversation, not the model bill.
+Large model: $1.64 (Bill $99,000 · resolution rate 65%)
+Small model: $3.21 ✗ (Projected bill $8,250 · resolution rate 50%)
+Per resolved conversation · assumes $4 per handoff
+
+10
+00:00:45.700 --> 00:00:49.800
+Before you switch models: Count the handoffs · Divide by resolution rate · Lower bill, higher cost per resolved conversation? Rejected
+Ask: what do we pay per problem actually solved?
