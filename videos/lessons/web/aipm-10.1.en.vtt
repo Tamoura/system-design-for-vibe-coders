@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.500
+Grounding score · fee questions: 92%
+Faisal: “We'll fix it later.”
+
+2
+00:00:01.650 --> 00:00:05.300
+92% is not a pass.
+Grounding score · fee questions: 92% · Launch bar: 95%
+Faisal: “We'll fix it later.”
+
+3
+00:00:05.800 --> 00:00:06.400
+3 points short.
+
+4
+00:00:06.450 --> 00:00:10.300
+3 points short. What do you do?
+Launch now, fix later · Lower the bar to 90%
+
+5
+00:00:10.500 --> 00:00:14.600
+Both break the link between spec and launch gate.
+✗ Launch now, fix later · ✗ Lower the bar to 90%
+
+6
+00:00:14.800 --> 00:00:16.600
+There is another move.
+
+7
+00:00:16.800 --> 00:00:20.400
+First, read the misses by hand.
+Error analysis
+
+8
+00:00:20.600 --> 00:00:24.800
+Most misses sit in one fee type.
+One type of international transfer fee
+
+9
+00:00:25.000 --> 00:00:27.100
+Take that fee type out of scope.
+
+10
+00:00:27.100 --> 00:00:28.700
+Take that fee type out of scope.
+The assistant: Let me connect you. → A person
+
+11
+00:00:28.750 --> 00:00:30.600
+Take that fee type out of scope.
+The assistant: Let me connect you. → A person
+✓ Narrow the scope
+
+12
+00:00:30.800 --> 00:00:35.600
+The scope moved. The bar did not.
+Launch bar: 95% · unchanged
+Launch the rest, if all other bars are met
+
+13
+00:00:35.950 --> 00:00:37.450
+✓ Narrowing scope is a product decision.
+
+14
+00:00:37.500 --> 00:00:39.800
+✓ Narrowing scope is a product decision.
+✗ Quietly lowering the bar is not.
+
+15
+00:00:40.050 --> 00:00:42.200
+Miss the bar? Narrow the scope. Never lower it quietly.
+Grounding score · fee questions: 92% · Launch bar: 95% · unchanged
+
+16
+00:00:42.300 --> 00:00:48.900
+Miss the bar? Narrow the scope. Never lower it quietly.
+1 Read the misses · 2 Remove the failing type · 3 Launch the rest (if all other bars are met)
+Ask: which slice is failing, and can a person take it?
