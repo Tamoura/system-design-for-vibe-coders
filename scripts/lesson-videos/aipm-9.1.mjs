@@ -33,6 +33,8 @@ export function composition(v, lang) {
   const L = rtl ? ltrIso : esc;
   const font = rtl ? `"Plex Arabic", "Inter", sans-serif` : `"Inter", sans-serif`;
   const S = rtl ? "right" : "left", E = rtl ? "left" : "right"; // start and end sides
+  const QM = rtl ? "؟" : "?"; // standalone question marks follow the script
+  const qf = rtl ? `"Plex Arabic", "Inter", sans-serif` : `"Inter", sans-serif`;
   const dir = rtl ? -1 : 1; // +x points to the end side
   const SO = rtl ? "100%" : "0", EO = rtl ? "0" : "100%"; // transform origins at the start and end sides
   // Whole words only (never letters). A parenthesised English gloss stays one word.
@@ -46,7 +48,7 @@ export function composition(v, lang) {
   const heads = HEADS.map(([k]) => `<h2 class="head" id="${k}">${mark(c[k])}</h2>`).join("\n        ");
   const bars = [8, 7, 6, 5, 4, 3, 2, 1].map((k) => {
     const end = k === 1 ? `<span class="cp" id="cp1"><i class="cpb"></i><span>${esc(c.chip1)}</span></span>` : k === 2 ? `<span class="cp" id="cp2"><i class="cpb"></i><span>${esc(c.chip2)}</span></span>` : k === 7 ? `<span class="tt" id="tt"><i class="cpb"></i><span>${esc(c.trust)}</span></span><i id="crack"></i>` : "";
-    return `<div class="bar" id="b${k}" style="top:${(8 - k) * STEP}px"><i class="wipe" id="wp${k}"></i><span class="lb" id="lb${k}">${esc(c["l" + k])}<i class="strk" id="sk${k}"></i></span><span class="qs" id="qs${k}">?</span>${end}</div>`;
+    return `<div class="bar" id="b${k}" style="top:${(8 - k) * STEP}px"><i class="wipe" id="wp${k}"></i><span class="lb" id="lb${k}">${esc(c["l" + k])}</span><span class="qs" id="qs${k}">${QM}</span>${end}</div>`;
   }).join("\n          ");
   const slide = (i, inner) => `<div class="sl" id="s${i + 1}" style="${S}:${(i % 2) * 480}px; top:${Math.floor(i / 2) * 309}px">${inner}<i class="stk tk" id="tk${i + 1}">${TICK}</i></div>`;
   const banks = [0, 1, 2, 3].map((i) => { const x = SX + B3X + 87.5 + i * 175; return `<i class="bank" id="bk${i}" style="${S}:${x - 55}px"></i><i class="bl" id="bln${i}" style="${S}:${x - 2}px"></i>`; }).join("");
@@ -88,7 +90,7 @@ export function composition(v, lang) {
       #h11 { font-size: 58px; ${rtl ? "" : "top: 176px;"} }
       .head bdi { font-family: "Inter", sans-serif; }
       .abs { position: absolute; opacity: 0; }
-      .tk { font-style: normal; font-family: "Inter", sans-serif; font-weight: 800; display: inline-block; }
+      .tk { font-style: normal; font-family: ${qf}; font-weight: 800; display: inline-block; }
       /* 1 - the deck card: 23 use cases, board in 6 weeks, and the hook */
       #big { position: absolute; left: 120px; top: 250px; width: 840px; height: 525px; }
       .sheet { position: absolute; inset: 0; border-radius: 28px; border: 4px solid var(--line); background: #171a1f; display: block; }
@@ -115,7 +117,7 @@ export function composition(v, lang) {
       /* 3 - Rania's question, and every bank on the same model */
       #who { ${S}: 334px; top: ${rtl ? 232 : 244}px; font-size: ${rtl ? 44 : 44}px; line-height: 1.3; font-weight: 600; color: var(--c); white-space: nowrap; }
       #bub { left: 72px; right: 72px; top: 336px; padding: ${rtl ? "14px 36px 28px" : "26px 36px 30px"}; border-radius: 36px; border-end-start-radius: 6px; background: var(--panel); border: 4px solid var(--c); font-size: ${rtl ? 56 : 56}px; line-height: ${rtl ? 1.45 : 1.2}; font-weight: 800; letter-spacing: ${rtl ? 0 : "-0.02em"}; text-wrap: balance; transform-origin: ${SO} 100%; }
-      #qchip { ${E}: 72px; top: 92px; width: 62px; height: 62px; border-radius: 50%; border: 4px solid var(--c); color: var(--c); font-family: "Inter", sans-serif; font-size: 40px; line-height: 54px; font-weight: 800; text-align: center; }
+      #qchip { ${E}: 72px; top: 92px; width: 62px; height: 62px; border-radius: 50%; border: 4px solid var(--c); color: var(--c); font-family: ${qf}; font-size: 40px; line-height: 54px; font-weight: 800; text-align: center; }
       .bank { position: absolute; top: 826px; width: 110px; height: 70px; border: 4px solid var(--grey); border-top: 0; display: block; opacity: 0; }
       .bank::before { content: ""; position: absolute; left: -18px; right: -18px; top: -8px; height: 8px; border-radius: 4px; background: var(--grey); }
       .bl { position: absolute; top: 896px; width: 4px; height: ${ST + 7 * STEP + B3Y - 896}px; background: var(--grey); display: block; opacity: 0; transform-origin: 50% 0; }
@@ -125,10 +127,9 @@ export function composition(v, lang) {
       #b1 { border-color: var(--c); background: rgba(var(--c-rgb), 0.42); }
       .wipe { position: absolute; inset: 0; background: #30343c; transform-origin: ${SO} 50%; transform: scaleX(0); display: block; }
       .lb { position: absolute; ${S}: 14px; top: 0; height: ${BH - 4}px; font-size: ${rtl ? 31 : 30}px; line-height: ${rtl ? BH - 12 : BH - 5}px; font-weight: 600; white-space: nowrap; opacity: 0; }
-      .strk { position: absolute; left: -5px; right: -5px; top: ${rtl ? 23 : 20}px; height: 3px; border-radius: 2px; background: var(--grey); transform-origin: ${SO} 50%; transform: scaleX(0); display: block; }
-      .qs { position: absolute; ${E}: 5px; top: 3px; width: 38px; height: 34px; border-radius: 8px; background: #3a404a; color: var(--muted); font-family: "Inter", sans-serif; font-size: 30px; line-height: 34px; font-weight: 800; text-align: center; opacity: 0; }
-      .cp, .tt { position: absolute; ${E}: 5px; top: ${rtl ? -4 : 3}px; height: ${rtl ? 48 : 34}px; padding: 0 12px; border-radius: 8px; font-size: ${rtl ? 31 : 30}px; line-height: ${rtl ? 40 : 33}px; font-weight: ${rtl ? 600 : 800}; white-space: nowrap; opacity: 0; transform-origin: ${EO} 50%; }
-      .cpb { position: absolute; inset: ${rtl ? "7px 0" : "0"}; border-radius: 8px; display: block; }
+      .qs { position: absolute; ${E}: 5px; top: 3px; width: 38px; height: 34px; border-radius: 8px; background: #3a404a; color: var(--muted); font-family: ${qf}; font-size: 30px; line-height: ${rtl ? 38 : 34}px; font-weight: 800; text-align: center; opacity: 0; }
+      .cp, .tt { position: absolute; ${E}: 5px; top: ${rtl ? -4 : 3}px; height: ${rtl ? 48 : 34}px; padding: 0 12px; border-radius: 8px; font-size: ${rtl ? 31 : 30}px; line-height: ${rtl ? 36 : 33}px; font-weight: ${rtl ? 600 : 800}; white-space: nowrap; opacity: 0; transform-origin: ${EO} 50%; }
+      .cpb { position: absolute; inset: ${rtl ? "5px 0" : "0"}; border-radius: 8px; display: block; }
       .cp > span, .tt > span { position: relative; }
       .cp { color: var(--bad); } .cp .cpb { background: var(--bbg); border: 2px solid var(--bad); }
       .tt { color: #131519; } .tt .cpb { background: var(--bad); }
@@ -148,7 +149,7 @@ export function composition(v, lang) {
       #badge .bb { font-size: ${rtl ? 44 : 44}px; line-height: 1.2; font-weight: 800; }
       /* 5-6 - the guess box in the lower zone */
       #gbox { left: 400px; top: 870px; width: 280px; height: 280px; border-radius: 36px; border: 6px dashed #5a606b; }
-      #gq { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-family: "Inter", sans-serif; font-size: 190px; line-height: 268px; font-weight: 800; color: var(--muted); }
+      #gq { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-family: ${qf}; font-size: 190px; line-height: 268px; font-weight: 800; color: var(--muted); }
       /* 6-9 - the rival's copy, in the lower zone */
       #rival { position: absolute; ${S}: ${SX}px; top: 846px; width: ${SW}px; height: 270px; opacity: 0; }
       #rm { position: absolute; ${S}: 0; top: 0; display: flex; align-items: center; gap: 14px; font-size: ${rtl ? 40 : 40}px; line-height: 1.3; font-weight: 600; color: var(--muted); white-space: nowrap; }
@@ -163,7 +164,7 @@ export function composition(v, lang) {
       #qc { left: 300px; top: 820px; width: 480px; height: 132px; border-radius: 22px; border: 3px solid #5a606b; background: var(--panel); display: flex; align-items: center; justify-content: center; text-align: center; padding: ${rtl ? "0 20px 10px" : "0 20px"}; font-size: ${rtl ? 46 : 40}px; line-height: 1.25; font-weight: 600; text-wrap: balance; z-index: 3; }
       .slot { top: 968px; width: 456px; height: 190px; border-radius: 26px; }
       #sl1 { ${S}: 72px; border: 5px solid #5a606b; } #sl2 { ${S}: 552px; border: 5px dashed var(--bad); background: var(--bbg); }
-      #sq { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-family: "Inter", sans-serif; font-size: 120px; line-height: 180px; font-weight: 800; color: var(--bad); }
+      #sq { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-family: ${qf}; font-size: 120px; line-height: 180px; font-weight: 800; color: var(--bad); }
       #ctk { ${S}: ${72 + 456 - 46}px; top: ${968 - 22}px; width: 68px; height: 68px; border-radius: 50%; background: var(--good); z-index: 4; display: block; }
       #ctk i { position: absolute; left: 24px; top: 11px; width: 20px; height: 36px; border: solid #131519; border-width: 0 7px 7px 0; transform: rotate(45deg); display: block; }
       /* 11 - the final frame: the whole lesson */
@@ -188,7 +189,7 @@ export function composition(v, lang) {
         <div class="bg-glow" id="bgGlow"></div>
         <div class="brand"><span class="brand-dot"></span><span>TAMOURA · COURSE LIBRARY</span></div>
         <div class="tag" id="tag">${esc(c.tag)}</div>
-        <div class="abs" id="qchip">?</div>
+        <div class="abs" id="qchip">${QM}</div>
 
         ${heads}
 
@@ -226,7 +227,7 @@ export function composition(v, lang) {
         <div class="abs" id="badge"><span class="ba">${esc(c.badgeA)}</span><bdi dir="ltr" class="bN">${esc(c.badgeN)}</bdi><span class="bb">${esc(c.badgeB)}</span></div>
         <i class="abs" id="vdot"></i>
 
-        <div class="abs" id="gbox"><div id="gq">?</div></div>
+        <div class="abs" id="gbox"><div id="gq">${QM}</div></div>
 
         <div id="rival">
           <div id="rm"><i></i><span>${esc(c.rival)}</span></div>
@@ -236,7 +237,7 @@ export function composition(v, lang) {
 
         <div class="abs" id="qc"><span>${esc(c.claim)}</span></div>
         <div class="abs slot" id="sl1"></div>
-        <div class="abs slot" id="sl2"><div id="sq">?</div></div>
+        <div class="abs slot" id="sl2"><div id="sq">${QM}</div></div>
         <i class="abs" id="ctk"><i></i></i>
 
         <div id="final">
@@ -258,7 +259,7 @@ export function composition(v, lang) {
       </div>
     </div>
     <script>
-      const D = ${D}, HEADS = ${JSON.stringify(HEADS)}, DIR = ${dir};
+      const D = ${D}, HEADS = ${JSON.stringify(HEADS)}, DIR = ${dir}, QM = ${JSON.stringify(QM)};
       const GOOD = "#6cc4a0", BAD = "#ff6b5e", GREY = "#8a909b", INK = "#ece9e3";
       const G_BG = "#1f4f3e", G_BD = "#6cc4a0", D_BG = "#2f8163", D_BD = "#a5ecd0", X_BG = "#30343c", X_BD = "#5a606b";
       const DEEP = ${JSON.stringify(DEEP)};
@@ -299,7 +300,7 @@ export function composition(v, lang) {
       hide("#sQ", 8.2, 0.2);
       show("#who", 8.5, { x: DIR * -20, y: 0 }, 0.3);
       tl.fromTo("#bub", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.4)" }, 8.6);
-      tl.fromTo("#bub .bw", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.25, ease: inn, stagger: ${(1.95 / 13).toFixed(3)} }, 8.8);
+      tl.fromTo("#bub .bw", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.25, ease: inn, stagger: ${(1.95 / 12).toFixed(3)} }, 8.8);
       tl.fromTo("#b1", { opacity: 0, x: DIR * ${B3X + 500}, y: ${B3Y} }, { opacity: 1, x: DIR * ${B3X}, y: ${B3Y}, duration: 0.45, ease: inn }, 10.0);
       [0, 1, 2, 3].forEach((i) => {
         tl.fromTo("#bk" + i, { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.3, ease: inn }, 10.4 + i * 0.4);
@@ -317,7 +318,7 @@ export function composition(v, lang) {
       [1, 2, 3, 4].forEach((i) => {
         const t = 13.8 + (i - 1) * 0.15;
         tl.to("#tk" + i, { scaleX: 0, duration: 0.1, ease: "power1.in" }, t);
-        tl.set("#tk" + i, { textContent: "?", backgroundColor: GREY }, t + 0.1);
+        tl.set("#tk" + i, { textContent: QM, backgroundColor: GREY }, t + 0.1);
         tl.to("#tk" + i, { scaleX: 1, duration: 0.18, ease: "back.out(2)" }, t + 0.11);
         tl.to("#s" + i, { borderColor: "#30343c", duration: 0.25 }, t);
       });
@@ -339,7 +340,7 @@ export function composition(v, lang) {
       tl.fromTo("#gbox", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 18.2);
       [18.8, 19.8].forEach((t0) => { for (let k = 8; k >= 1; k--) pulse("#qs" + k, t0 + (8 - k) * 0.09, 1.3); });
       pulse("#gq", 19.4, 1.12); pulse("#gq", 20.3, 1.12);
-      // 6 - the answer: the bottom two. Their chips land, their colour drains, a strike runs through each label.
+      // 6 - the answer: the bottom two. Their chips land and their colour drains; the labels stay legible.
       for (let k = 3; k <= 8; k++) hide("#qs" + k, 21.0, 0.3);
       tl.to(["#lb1", "#lb2"], { opacity: 1, duration: 0.3 }, 21.0);
       [[1, 21.6], [2, 22.4]].forEach(([k, t]) => {
@@ -347,8 +348,7 @@ export function composition(v, lang) {
         tl.fromTo("#cp" + k, { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.25, ease: "back.out(1.8)" }, t + 0.12);
         tl.fromTo("#wp" + k, { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power1.inOut" }, t + 0.1);
         tl.to("#b" + k, { borderColor: X_BD, duration: 0.5 }, t + 0.1);
-        tl.to("#lb" + k, { color: GREY, duration: 0.5 }, t + 0.1);
-        tl.fromTo("#sk" + k, { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power1.inOut" }, t + 0.2);
+        tl.to("#lb" + k, { color: "#c9cdd4", duration: 0.5 }, t + 0.1);
       });
       tl.fromTo("#brR", { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.3, ease: inn }, 23.0);
       tl.to("#gq", { opacity: 0, scale: 0.5, duration: 0.12 }, 23.0);
@@ -370,12 +370,12 @@ export function composition(v, lang) {
       tl.fromTo("#brG", { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.4, ease: inn }, 28.8);
       tl.fromTo("#n6", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 29.0);
       // 8 - the trust sting: slow to build, lost in a day
-      tl.fromTo("#b7", { scale: 1 }, { scale: 1.03, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.inOut" }, 31.4);
-      tl.fromTo("#tt", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.3, ease: "back.out(1.6)" }, 31.6);
-      tl.to("#b7", { x: 4, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut" }, 31.65);
-      tl.set("#b7", { x: 0 }, 31.97);
-      tl.fromTo("#crack", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 31.7);
-      tl.to("#crack", { opacity: 0, duration: 0.2 }, 32.2);
+      tl.fromTo("#b7", { scale: 1 }, { scale: 1.03, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.inOut" }, 30.0);
+      tl.fromTo("#tt", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.3, ease: "back.out(1.6)" }, 30.2);
+      tl.to("#b7", { x: 4, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut" }, 30.25);
+      tl.set("#b7", { x: 0 }, 30.57);
+      tl.fromTo("#crack", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 30.3);
+      tl.to("#crack", { opacity: 0, duration: 0.2 }, 30.8);
       // 9 - the wrapper: nearly all the value in the bottom two, and the rival's copy fills in
       for (let k = 3; k <= 8; k++) {
         tl.set("#b" + k, { borderStyle: "dashed" }, 33.4);
@@ -431,11 +431,15 @@ export function srt(v, lang) {
     [8.6, 13.3, `${c.who}\n${c.q}`],
     [13.75, 15.9, `${c.h4}\n${c.stamp1}`],
     [16.6, 17.8, badge],
-    [17.85, 20.9, `${c.h5}\n${badge}`],
-    [21.0, 24.9, `${c.h5} ${c.ans}\n${c.l1}: ${c.chip1}\n${c.l2}: ${c.chip2}\n${c.rival}`],
-    [25.25, 31.5, `${c.h7}\n${upper}\n${c.six}`],
-    [31.6, 33.1, `${c.l7}: ${c.trust}`],
-    [33.45, 37.9, `${c.h9}\n${c.rival}: ${c.stamp2}`],
+    [17.85, 21.5, `${c.h5}\n${badge}`],
+    [21.6, 23.0, `${c.h5}\n${c.l1}: ${c.chip1}\n${c.l2}: ${c.chip2}`],
+    [23.05, 23.75, `${c.h5} ${c.ans}`],
+    [23.8, 24.9, `${c.h5} ${c.ans}\n${c.rival}`],
+    [25.25, 28.9, `${c.h7}\n${upper}`],
+    [29.0, 30.1, `${c.h7}\n${upper}\n${c.six}`],
+    [30.2, 33.1, `${c.h7}\n${c.l7}: ${c.trust}`],
+    [33.45, 35.5, c.h9],
+    [35.6, 37.9, `${c.h9}\n${c.rival}: ${c.stamp2}`],
     [38.2, 39.15, c.claim],
     [39.25, 41.6, `${c.h10}\n${c.claim}`],
     [42.0, 42.95, c.h11],
@@ -451,4 +455,4 @@ export function srt(v, lang) {
 export const coverAt = 2.8;
 
 // Voice-over segments: the narration in the JSON has one line per segment (seconds, silent cut).
-export const SEGMENTS = [0, 4.2, 8.2, 13.4, 16.0, 20.8, 25.0, 31.4, 33.2, 38.0, 41.7, D];
+export const SEGMENTS = [0, 4.2, 8.2, 13.4, 16.0, 20.8, 25.0, 30.0, 33.2, 38.0, 41.7, D];

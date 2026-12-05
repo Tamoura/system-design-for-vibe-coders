@@ -7,7 +7,7 @@ const D = 49.0;
 // beat 6 (the sting) uses its own large block; h10 is the final frame's rule and stays to the end.
 const HEADS = [
   ["h2", 5.05, 9.1], ["h3", 9.2, 14.3], ["h4", 14.4, 19.2], ["h5", 19.3, 22.2],
-  ["h7", 26.0, 30.4], ["h8", 30.5, 34.0], ["h9", 34.1, 39.5], ["h10", 39.6, null],
+  ["h7", 26.0, 29.8], ["h8", 29.9, 33.4], ["h9", 33.5, 39.5], ["h10", 39.6, null],
 ];
 const TICK = "✓", CROSS = "✗";
 // The slide card and what hangs under it share one wrapper; these are its top edge and scale per beat.
@@ -94,6 +94,8 @@ export function composition(v, lang) {
       #card { position: relative; border-radius: 28px; background: var(--panel); border: 4px solid #4a505b; padding: 26px 32px 60px; }
       #edge { position: absolute; left: 30px; right: 30px; top: -4px; height: 8px; border-radius: 4px; background: var(--c); opacity: 0.75; display: block; }
       .cap { display: inline-block; font-size: 30px; line-height: 1.35; font-weight: 600; color: var(--muted); padding: ${rtl ? "0 18px 6px" : "2px 16px"}; border-radius: 10px; border: 2px solid #3a3f49; background: #131519; }
+      #capWrap { position: relative; display: block; }
+      #cap2 { position: absolute; ${S}: 0; top: 0; white-space: nowrap; opacity: 0; color: var(--c); border-color: rgba(var(--c-rgb), 0.6); }
       #oldBlock { margin-top: 20px; transform-origin: ${rtl ? "100%" : "0"} 0; }
       #rowA { font-size: 42px; line-height: ${rtl ? 1.5 : 1.25}; font-weight: 600; opacity: 0; text-wrap: balance; }
       #rowB { position: relative; display: inline-block; margin-top: ${rtl ? 0 : 10}px; font-size: ${rtl ? 100 : 116}px; line-height: ${rtl ? 1.45 : 1.15}; font-weight: 800; letter-spacing: ${rtl ? 0 : "-0.03em"}; color: var(--c); white-space: nowrap; opacity: 0; }
@@ -151,8 +153,8 @@ export function composition(v, lang) {
       #findMini span { ${rtl ? "padding-bottom: 8px;" : ""} }
       #findMini .tk { font-size: 44px; color: var(--bad); }
       #card2 { left: 72px; right: 72px; top: 944px; padding: 20px 28px 22px; border-radius: 22px; background: var(--panel); border: 3px solid #4a505b; }
-      #vpill { position: relative; width: 320px; height: 44px; border-radius: 22px; background: #5a606b; }
-      #vstrike { position: absolute; left: -16px; right: -16px; top: 19px; height: 7px; border-radius: 4px; background: var(--bad); transform-origin: ${rtl ? "100%" : "0"} 50%; display: block; }
+      #vpill { position: relative; width: 400px; height: 44px; border-radius: 22px; background: #8a909b; color: #131519; font-size: 26px; line-height: ${rtl ? 36 : 44}px; font-weight: 600; text-align: center; white-space: nowrap; }
+      #vstrike { position: absolute; left: -16px; right: -16px; top: 20px; height: 4px; border-radius: 2px; background: var(--bad); transform-origin: ${rtl ? "100%" : "0"} 50%; display: block; }
       #ncap { font-size: 34px; line-height: 1.35; font-weight: 600; color: var(--muted); margin-top: 8px; opacity: 0; }
       .nrow { display: flex; justify-content: space-between; align-items: center; height: 72px; padding: 0 24px; border-radius: 14px; background: #15171c; border: 2px solid var(--line); font-size: ${rtl ? 36 : 38}px; font-weight: 600; margin-top: 10px; opacity: 0; }
       .nrow span { ${rtl ? "padding-bottom: 8px;" : ""} }
@@ -203,7 +205,7 @@ export function composition(v, lang) {
         <div id="sw">
           <div id="card">
             <i id="edge"></i>
-            <div class="cap mono">${esc(c.cap)}</div>
+            <div id="capWrap"><div class="cap mono" id="cap1">${esc(c.cap)}</div><div class="cap mono" id="cap2">${esc(c.capNew)}</div></div>
             <div id="oldBlock">
               <div id="rowA">${T(c.rowA)}</div>
               <div id="rowB">${T(c.rowB)}<i id="strk"></i></div>
@@ -230,7 +232,7 @@ export function composition(v, lang) {
         </div>
         <div class="abs" id="findMini"><span>${esc(c.findMini)}</span><i class="tk">${CROSS}</i></div>
         <div class="abs" id="card2">
-          <div id="vpill"><i id="vstrike"></i></div>
+          <div id="vpill">${esc(c.modelNow)}<i id="vstrike"></i></div>
           <div id="ncap">${esc(c.newerCap)}</div>
           <div class="nrow" id="nr1"><span>${esc(c.newer1)}</span><i class="up" id="tri1"></i></div>
           <div class="nrow" id="nr2"><span>${esc(c.newer2)}</span><i class="dn" id="tri2"></i></div>
@@ -328,20 +330,20 @@ export function composition(v, lang) {
       show("#findMini", 14.45, { y: 30 }, 0.3);
       show("#card2", 14.8, { y: 30 }, 0.35);
       tl.fromTo("#vstrike", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: io }, 15.2);
-      tl.to("#vpill", { opacity: 0.5, duration: 0.3 }, 15.8);
-      show("#ncap", 16.4, { y: 12 }, 0.3);
-      show("#nr1", 16.9, { y: 16 }, 0.3);
-      tl.fromTo("#tri1", { y: 12 }, { y: 0, duration: 0.4, ease: inn }, 17.0);
-      show("#nr2", 17.6, { y: 16 }, 0.3);
-      tl.fromTo("#tri2", { y: -12 }, { y: 0, duration: 0.4, ease: inn }, 17.7);
+      tl.to("#vpill", { opacity: 0.75, duration: 0.3 }, 15.8);
+      show("#ncap", 15.9, { y: 12 }, 0.3);
+      show("#nr1", 16.3, { y: 16 }, 0.3);
+      tl.fromTo("#tri1", { y: 12 }, { y: 0, duration: 0.4, ease: inn }, 16.4);
+      show("#nr2", 17.0, { y: 16 }, 0.3);
+      tl.fromTo("#tri2", { y: -12 }, { y: 0, duration: 0.4, ease: inn }, 17.1);
 
       // 5 - the proof: three stamps on the whole card
       tl.to(["#cal", "#findMini", "#card2"], { opacity: 0, scale: 0.9, duration: 0.35, ease: out }, 19.0);
       tl.to("#sw", { y: ${P.b5}, scale: 1, duration: 0.45, ease: io }, 19.05);
-      tl.set("#tally", { display: "flex" }, 19.5);
-      tl.to("#tally", { opacity: 1, duration: 0.3 }, 19.55);
+      tl.set("#tally", { display: "flex" }, 19.4);
+      tl.to("#tally", { opacity: 1, duration: 0.3 }, 19.45);
       [[-6, 0], [4, 12], [-3, -4]].forEach(([r, y], i) => {
-        const t = 20.0 + i * 0.5;
+        const t = 19.7 + i * 0.4;
         tl.fromTo("#stp" + i, { opacity: 0, scale: 1.5, rotation: r, y: y }, { opacity: 1, scale: 1, rotation: r, y: y, duration: 0.2, ease: "power3.in" }, t);
         tl.fromTo("#card", { x: 0 }, { x: 6, duration: 0.04, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, t + 0.2);
         tl.to("#ty" + i, { backgroundColor: "#ff6b5e", borderColor: "#ff6b5e", duration: 0.15 }, t + 0.2);
@@ -367,37 +369,39 @@ export function composition(v, lang) {
       tl.to("#oldSmall", { opacity: 1, duration: 0.25 }, 27.33);
       tl.to("#card", { borderColor: "${v.color}", duration: 0.3 }, 27.33);
       tl.to("#edge", { opacity: 0, duration: 0.3 }, 27.33);
+      tl.to("#cap1", { opacity: 0, duration: 0.25 }, 27.33);
+      tl.to("#cap2", { opacity: 1, duration: 0.25 }, 27.33);
       tl.fromTo(".nw", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.25, ease: inn, stagger: ${(1.35 / (NW - 1)).toFixed(3)} }, 27.4);
 
       // 8 - how we will know: 80 historical corporate files
-      tl.to("#sw", { y: ${P.b8}, duration: 0.4, ease: io }, 30.4);
-      tl.set("#gridBlock", { display: "flex" }, 30.8);
-      tl.to("#gridBlock", { opacity: 1, duration: 0.2 }, 30.8);
+      tl.to("#sw", { y: ${P.b8}, duration: 0.4, ease: io }, 29.8);
+      tl.set("#gridBlock", { display: "flex" }, 30.2);
+      tl.to("#gridBlock", { opacity: 1, duration: 0.2 }, 30.2);
       for (let i = 0; i < ${ROWS * COLS}; i++) {
-        tl.to("#sq" + i, { backgroundColor: "${v.color}", duration: 0.12 }, 31.0 + (i % ${COLS}) * 0.09 + Math.floor(i / ${COLS}) * 0.008);
+        tl.to("#sq" + i, { backgroundColor: "${v.color}", duration: 0.12 }, 30.4 + (i % ${COLS}) * 0.09 + Math.floor(i / ${COLS}) * 0.008);
       }
       const n80 = { v: 0 }, g80 = document.querySelector("#g80");
-      tl.fromTo(n80, { v: 0 }, { v: 80, duration: 1.0, ease: "none", onUpdate: () => { g80.textContent = String(Math.round(n80.v)); } }, 31.0);
-      show("#spike", 32.4, { y: 16 }, 0.3);
+      tl.fromTo(n80, { v: 0 }, { v: 80, duration: 1.0, ease: "none", onUpdate: () => { g80.textContent = String(Math.round(n80.v)); } }, 30.4);
+      show("#spike", 31.8, { y: 16 }, 0.3);
 
       // 9 - scope flexes, and the plan gets the new line
-      hide("#gridBlock", 34.0, 0.22);
-      tl.set("#gridBlock", { display: "none" }, 34.24);
-      tl.to("#newLine", { opacity: 0, duration: 0.18, ease: out }, 34.0);
-      tl.set("#newLine", { fontSize: ${NF[1]} }, 34.2);
-      tl.to("#newLine", { opacity: 1, duration: 0.25, ease: inn }, 34.22);
-      tl.to("#sw", { y: ${P.b9}, duration: 0.4, ease: io }, 34.0);
-      tl.set("#spikeChip", { display: "inline-block" }, 34.25);
-      tl.fromTo("#spikeChip", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 34.26);
-      tl.set("#rowsBlock", { display: "flex" }, 34.5);
-      show("#sr1", 34.6, { x: ${rtl ? 30 : -30}, y: 0 }, 0.35);
-      show("#sr2", 35.6, { x: ${rtl ? 30 : -30}, y: 0 }, 0.35);
-      show("#sr3", 36.6, { y: 12 }, 0.3);
-      tl.fromTo("#doc", { opacity: 0, y: 360 }, { opacity: 1, y: 0, duration: 0.4, ease: inn, immediateRender: false }, 37.6);
-      tl.set("#docOld", { textDecoration: "line-through", color: "#8a909b" }, 37.85);
-      tl.to("#docOld", { opacity: 0, duration: 0.2 }, 38.0);
-      tl.fromTo("#docNew", { opacity: 0, y: -240, scale: 1.12 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: io }, 37.9);
-      tl.to("#docRow", { backgroundColor: "rgba(${rgb(v.color)}, 0.5)", duration: 0.2, yoyo: true, repeat: 1, immediateRender: false }, 38.4);
+      hide("#gridBlock", 33.4, 0.22);
+      tl.set("#gridBlock", { display: "none" }, 33.64);
+      tl.to("#newLine", { opacity: 0, duration: 0.18, ease: out }, 33.4);
+      tl.set("#newLine", { fontSize: ${NF[1]} }, 33.6);
+      tl.to("#newLine", { opacity: 1, duration: 0.25, ease: inn }, 33.62);
+      tl.to("#sw", { y: ${P.b9}, duration: 0.4, ease: io }, 33.4);
+      tl.set("#spikeChip", { display: "inline-block" }, 33.65);
+      tl.fromTo("#spikeChip", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 33.66);
+      tl.set("#rowsBlock", { display: "flex" }, 33.9);
+      show("#sr1", 34.0, { x: ${rtl ? 30 : -30}, y: 0 }, 0.35);
+      show("#sr2", 34.8, { x: ${rtl ? 30 : -30}, y: 0 }, 0.35);
+      show("#sr3", 35.6, { y: 12 }, 0.3);
+      tl.fromTo("#doc", { opacity: 0, y: 360 }, { opacity: 1, y: 0, duration: 0.4, ease: inn, immediateRender: false }, 36.4);
+      tl.set("#docOld", { textDecoration: "line-through", color: "#8a909b" }, 36.65);
+      tl.to("#docOld", { opacity: 0, duration: 0.2 }, 36.8);
+      tl.fromTo("#docNew", { opacity: 0, y: -240, scale: 1.12 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: io }, 36.7);
+      tl.to("#docRow", { backgroundColor: "rgba(${rgb(v.color)}, 0.5)", duration: 0.2, yoyo: true, repeat: 1, immediateRender: false }, 37.2);
 
       // 10 - the final frame: built by 42.4 s, then still
       hide(["#sw", "#doc"], 39.6, 0.25);
@@ -423,7 +427,7 @@ export function srt(v, lang) {
   const ts = (s) => { const ms = Math.round(s * 1000); const p = (n, w = 2) => String(n).padStart(w, "0"); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };
   const nl = plain(c.newLine);
   const extra = {
-    h2: (t) => `${t}\n${c.docLabel}: ${c.oldLine}`,
+    h2: (t) => `${t}\n${c.docLabel} – ${c.oldLine}`,
     h3: (t) => `${t}\n${c.findCap}: ${c.find1} ${TICK} · ${c.find2} ${CROSS}`,
     h4: (t) => `${t}\n${c.newerCap} ${c.newer1} ▲ · ${c.newer2} ▼`,
     h5: (t) => `${t}\n${c.stamps.join(" · ")}`,
@@ -431,11 +435,11 @@ export function srt(v, lang) {
     h8: (t) => `${t}\n${c.spike}`,
     h9: (t) => `${t}\n${c.row1}\n${c.row2}\n${c.fallback}`,
   };
-  const cues = [[0.1, 4.9, `${c.cap}: ${c.rowA}\n${c.rowB}\n${c.chipZero}`]];
+  const cues = [[0.1, 4.9, `${c.cap} – ${c.rowA}\n${c.rowB}\n${c.chipZero}`]];
   for (const [k, a, b] of HEADS) {
     if (k === "h7") cues.push([22.4, 25.5, `${c.sting1}\n${c.sting2}`]);
     if (k === "h10") {
-      cues.push([a + 0.05, 42.3, `${c[k]}\n${c.cap}: ${c.oldLine}\n${c.chipZero} · ${c.chipWrong}`]);
+      cues.push([a + 0.05, 42.3, `${c[k]}\n${c.cap} – ${c.oldLine}\n${c.chipZero} · ${c.chipWrong}`]);
       cues.push([42.4, D - 0.2, `${c[k]}\n${c.capNew}: ${nl}\n${c.row1} · ${c.row2}\n${c.ask}`]);
       continue;
     }
@@ -451,4 +455,4 @@ export function srt(v, lang) {
 export const coverAt = 3.8;
 
 // Voice-over segments: the narration in the JSON has one line per segment (seconds, silent cut).
-export const SEGMENTS = [0, 5, 8.8, 14.2, 19, 22.2, 25.6, 30.4, 34, 39.6, 44.2, 49];
+export const SEGMENTS = [0, 2, 5, 8.8, 14.2, 19, 22.2, 25.6, 29.8, 33.4, 39.6, 44.2, 49];
