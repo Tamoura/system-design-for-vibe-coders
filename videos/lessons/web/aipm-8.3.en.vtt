@@ -1,0 +1,70 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.900
+Wrong fee. For 3 weeks. Every dashboard: green.
+Latency · normal | Errors · 0 | Containment · up ▲
+Customer's screenshot: old fee ✗
+
+2
+00:00:04.050 --> 00:00:07.100
+Layla · incident review
+“How would we have known sooner?”
+Latency · normal | Errors · 0 | Containment · up ▲
+
+3
+00:00:07.350 --> 00:00:11.500
+March. The bank changes its card replacement fee.
+Published policy page: old fee → new fee
+
+4
+00:00:11.750 --> 00:00:16.100
+No bug. The assistant read an old copy.
+Published policy page: new fee ≠ Copy in the retrieval index: old fee
+not linked
+
+5
+00:00:16.350 --> 00:00:21.500
+For 3 weeks, the assistant tells customers the old fee.
+Knowledge drift
+Week 1 · Week 2 · Week 3
+Complaints · a customer's screenshot
+
+6
+00:00:21.750 --> 00:00:26.500
+Containment: up. Every wrong answer still counted as contained.
+Contained = ended without a human
+contained ✓ · old fee ✗
+
+7
+00:00:26.750 --> 00:00:30.900
+Health metrics cannot see wrong answers.
+Did it answer? ✓ ✓ ✓
+Is the answer still true? no metric
+
+8
+00:00:31.150 --> 00:00:35.700
+One control: link the page's publishing to the index.
+Page changed → Auto re-index → Targeted re-test ✓
+Copy in the retrieval index: new fee
+
+9
+00:00:35.950 --> 00:00:40.100
+3 weeks, or 24 hours?
+No check · 3 weeks unnoticed
+Source-freshness check · trigger: 24 h
+
+10
+00:00:40.350 --> 00:00:41.300
+Health metrics cannot see wrong answers.
+Latency · normal | Errors · 0 | Containment · up ▲ · old fee ✗
+No check · 3 weeks unnoticed
+Source-freshness check · trigger: 24 h
+
+11
+00:00:41.400 --> 00:00:48.800
+Health metrics cannot see wrong answers.
+No check · 3 weeks unnoticed
+Source-freshness check · trigger: 24 h
+One control: Page changed → Auto re-index → Targeted re-test
+Ask: how would we have known sooner?

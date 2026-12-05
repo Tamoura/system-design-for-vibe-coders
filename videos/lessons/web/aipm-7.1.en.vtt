@@ -1,0 +1,75 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.300
+Faisal: “The evals passed. We launch Thursday.”
+4 questions. 0 answers.
+
+2
+00:00:04.500 --> 00:00:07.500
+Rania asks four questions.
+What stops it discussing loan eligibility?
+
+3
+00:00:07.600 --> 00:00:09.700
+Wrong fees at 2 a.m.: who is paged?
+Answers: 0 / 4
+
+4
+00:00:09.800 --> 00:00:11.900
+How do we turn it off without an app release?
+
+5
+00:00:12.000 --> 00:00:14.900
+What does the contact centre tell customers?
+Answers: 0 / 4
+
+6
+00:00:15.050 --> 00:00:17.700
+The launch moves by three weeks.
+Thursday · +3 weeks
+
+7
+00:00:17.850 --> 00:00:21.300
+The launch checklist: 16 blocking items.
+Quality · Guardrails · Governance · Operations and support · Rollout plan
+
+8
+00:00:21.450 --> 00:00:23.300
+The evals passed. How many turn green?
+
+9
+00:00:23.400 --> 00:00:25.100
+The evals passed. How many turn green?
+Quality only: 2 of 16.
+
+10
+00:00:25.250 --> 00:00:28.100
+The other 14 need different evidence.
+
+11
+00:00:28.250 --> 00:00:31.100
+At the go/no-go review: 15 green, 1 amber.
+15 / 16
+
+12
+00:00:31.250 --> 00:00:36.500
+The amber item: a filter blocks a fair question.
+Test prompt: “What's the fee for a loan top-up?”
+False block
+
+13
+00:00:36.650 --> 00:00:39.700
+15 of 16 green. Still no launch.
+No-go this week
+
+14
+00:00:40.150 --> 00:00:44.000
+Launch readiness is evidence, not optimism.
+Evals passed: only 2 of 16 items
+1 amber: no-go. Re-test, then go at 5%.
+
+15
+00:00:44.100 --> 00:00:49.200
+Go only when: Every blocking item: owner + evidence · Kill switch tested · Support ready
+Ask: at 2 a.m., who is paged? How do we stop it?

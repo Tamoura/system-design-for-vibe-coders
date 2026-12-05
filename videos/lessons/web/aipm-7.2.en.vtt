@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.900
+A good product. One headline would make it look broken.
+“AI approves your invoice finance instantly.”
+
+2
+00:00:05.050 --> 00:00:08.900
+Khalid likes it. Rania does not.
+Faisal's draft: “AI approves your invoice finance instantly.”
+Read it as three customers.
+
+3
+00:00:09.050 --> 00:00:13.500
+“Instantly”? Some requests go to review.
+Customer 1 · new buyer's invoice: Usually goes to review
+
+4
+00:00:13.650 --> 00:00:17.700
+“Approves”? Some customers are declined.
+Customer 2 · Declined
+A credit officer reviews every decline
+
+5
+00:00:17.850 --> 00:00:22.500
+“AI approves” puts an automated credit decision in the headline.
+Customer 3: “Is a computer deciding?”
+
+6
+00:00:22.650 --> 00:00:27.100
+The product is good. The promise would make it look bad.
+Product ✓ (Minutes, not days) · Promise ✗
+
+7
+00:00:27.250 --> 00:00:32.500
+Rewrite the promise, not the product.
+Approved headline: “Turn eligible invoices into cash, with a decision in minutes.”
+
+8
+00:00:32.650 --> 00:00:37.900
+Each claim points to evidence.
+Claims register
+“a decision in minutes” · Evidence: Pilot: share of eligible requests decided within the stated time ✓
+
+9
+00:00:38.050 --> 00:00:41.900
+Model changes? Check every claim again.
+5 claims · 3 phrases banned
+New model
+
+10
+00:00:42.100 --> 00:00:45.900
+The promise is the yardstick customers judge the product by.
+Approved headline: “Turn eligible invoices into cash, with a decision in minutes.”
+5 claims, each linked to pilot metrics
+3 phrases banned: “instant” · “guaranteed” · “AI approves”
+
+11
+00:00:46.000 --> 00:00:49.800
+Claims register: evidence for every claim, re-checked when the model changes.
+Ask: What evidence backs each word of this headline?
