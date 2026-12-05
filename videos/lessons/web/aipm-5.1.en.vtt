@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.100
+Example · AI draft of a credit memo
+Revenue: QAR 15.1m — BAD
+It matches a real document. Still a bad output.
+
+2
+00:00:03.500 --> 00:00:07.500
+Faisal's spec says:
+Acceptance criterion: “Memo is accurate and complete.”
+Revenue: QAR 15.1m — Pass or fail?
+
+3
+00:00:07.900 --> 00:00:11.400
+Against the management accounts: it matches.
+Management accounts: QAR 15.1m · Match · Pass
+
+4
+00:00:11.700 --> 00:00:15.600
+Against the audited accounts: it does not.
+Audited accounts: QAR 14.2m · No match
+Pass | Fail
+
+5
+00:00:15.900 --> 00:00:19.000
+Same line. Two verdicts. QAR 0.9m apart.
+15.1 − 14.2 = 0.9
+
+6
+00:00:19.400 --> 00:00:20.600
+Accurate against what?
+Dana · lead data scientist
+
+7
+00:00:20.600 --> 00:00:23.100
+Accurate against what?
+“Accurate” cannot say pass or fail.
+
+8
+00:00:23.500 --> 00:00:26.400
+One behaviour example can decide.
+Behaviour example · 1 of 20
+Revenue: QAR 15.1m · no source — BAD · Fail
+
+9
+00:00:26.400 --> 00:00:28.600
+One behaviour example can decide.
+Why: silent choice between conflicting sources
+
+10
+00:00:28.900 --> 00:00:31.600
+Good: both figures, each source, a flag.
+Revenue: QAR 14.2m · audited accounts
+Revenue: QAR 15.1m · management accounts
+Flag for the relationship manager: the sources differ
+
+11
+00:00:31.600 --> 00:00:33.800
+Good: both figures, each source, a flag.
+Flag for the relationship manager: the sources differ
+GOOD · Pass
+
+12
+00:00:34.400 --> 00:00:37.700
+Rania: “For AI features, the spec is the test.”
+
+13
+00:00:38.200 --> 00:00:40.000
+If an engineer can't tell pass from fail, the requirement isn't finished.
+Revenue: QAR 15.1m · no source
+Management accounts: Match · Audited accounts: No match
+
+14
+00:00:40.000 --> 00:00:47.800
+Replace the adjective with:
+Behaviour example: input, good, bad, why
+Quality bar: every figure carries a source link
+Must-never item: a figure not traceable to a source document
+Ask: accurate against what?
