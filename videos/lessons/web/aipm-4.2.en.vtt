@@ -1,0 +1,112 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.200
+It read perfectly.
+
+2
+00:00:01.200 --> 00:00:01.800
+It read perfectly.
+Wrong facility's covenant.
+
+3
+00:00:01.800 --> 00:00:04.700
+It read perfectly. Wrong facility's covenant.
+Memo: Facility A · Covenant: Facility B
+
+4
+00:00:05.200 --> 00:00:07.000
+A relationship manager pasted it unchecked.
+
+5
+00:00:07.000 --> 00:00:08.900
+A relationship manager pasted it unchecked.
+RM 1: Trusts too much
+
+6
+00:00:09.800 --> 00:00:12.800
+RM 2: “If I have to check every number, it saves me nothing.”
+
+7
+00:00:12.800 --> 00:00:14.400
+“If I have to check every number, it saves me nothing.”
+RM 2: Trusts too little
+
+8
+00:00:14.700 --> 00:00:16.900
+A better model alone fixes neither.
+Better model
+
+9
+00:00:16.900 --> 00:00:18.400
+A better model alone fixes neither.
+Both are design problems.
+
+10
+00:00:18.700 --> 00:00:22.400
+Checking one claim: a 5-minute search.
+Without citation · 5 min
+
+11
+00:00:22.700 --> 00:00:24.900
+Put the source beside every claim.
+Source clause: Facility B
+
+12
+00:00:24.900 --> 00:00:25.600
+Put the source beside every claim.
+Memo: Facility A ≠ Source clause: Facility B
+
+13
+00:00:25.600 --> 00:00:27.400
+Put the source beside every claim.
+Without citation · 5 min / With citation · a glance
+
+14
+00:00:27.700 --> 00:00:28.500
+One fix for both.
+
+15
+00:00:28.500 --> 00:00:30.100
+One fix for both.
+RM 1: Mismatch in plain view
+
+16
+00:00:30.100 --> 00:00:31.900
+One fix for both.
+RM 1: Mismatch in plain view · RM 2: Checking takes a glance
+
+17
+00:00:32.200 --> 00:00:34.000
+Export stays blocked until every quote is confirmed.
+Export: Blocked
+
+18
+00:00:34.000 --> 00:00:35.550
+Export stays blocked until every quote is confirmed.
+Replace from source: Covenant: Facility A
+
+19
+00:00:35.550 --> 00:00:36.900
+Export stays blocked until every quote is confirmed.
+Export ✓
+
+20
+00:00:37.200 --> 00:00:38.600
+Fluency is not accuracy.
+
+21
+00:00:38.600 --> 00:00:40.400
+Fluency is not accuracy.
+Citations make errors cheap to catch.
+
+22
+00:00:40.700 --> 00:00:43.000
+Design for calibrated trust, not maximum trust.
+Reliance should match what the system can actually do.
+
+23
+00:00:43.000 --> 00:00:49.300
+5-minute search → a glance
+Make checking cheap: A source beside every claim · No export until quotes are confirmed
+Ask: how long does it take to check one claim?

@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.500
+Faisal · AI product manager
+It's his product. He can't approve it.
+
+2
+00:00:03.650 --> 00:00:07.900
+Rania shows him 6 launch decisions.
+Credit Memo Copilot · pilot launch: 1 Quality bar · 2 Evaluation · 3 Risk tier and controls · 4 Data use · 5 Recommend go or no-go · 6 Final go decision
+
+3
+00:00:08.050 --> 00:00:11.500
+A = Accountable. How many are his?
+Faisal | Holds the A
+
+4
+00:00:11.650 --> 00:00:19.900
+Each A lands. Check Faisal's cell.
+1: A Head of Corporate Banking, Faisal R · 2: R/A Dana (data science), Faisal C · 3: R/A Layla (governance), Faisal C · 4: R/A Sara (privacy), Faisal C · 5: A Rania, Faisal R
+His A's: 0
+
+5
+00:00:20.050 --> 00:00:24.100
+The final go? He is only told.
+6: A Head of Corporate Banking, business owner · Faisal I, Informed only · 0 of 6
+
+6
+00:00:24.250 --> 00:00:28.100
+0 of 6. Five other people hold the A's.
+R 2 · C 3 · I 1 · A 0
+
+7
+00:00:28.500 --> 00:00:32.700
+Faisal: So I recommend and the business decides, and Layla can still say no.
+
+8
+00:00:33.000 --> 00:00:37.400
+Rania: Yes. Your job is to make the recommendation impossible to argue with.
+
+9
+00:00:37.650 --> 00:00:41.500
+Four functions can each stop a launch.
+Governance · Privacy · Procurement · Data owners
+
+10
+00:00:41.700 --> 00:00:45.600
+The product manager recommends. Others decide.
+R C C C R I · Accountable: 0 of 6 · Final go: Business owner A · Layla C · Faisal I
+
+11
+00:00:45.600 --> 00:00:49.600
+Week one: find who can stop the launch. Governance · Privacy · Procurement · Data owners
+Make the recommendation impossible to argue with.
+Ask: who holds the A?

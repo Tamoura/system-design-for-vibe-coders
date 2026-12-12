@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.300
+Bank chat assistant: Resolved without a human
+Resolved. She came back.
+
+2
+00:00:04.550 --> 00:00:08.900
+Her chat counts toward a 12% rise.
+Two-week review: Resolved without a human · +12% · first 2 weeks
+
+3
+00:00:09.050 --> 00:00:12.900
+Every tile is good news.
+Replies: faster · Cost per chat: lower
+
+4
+00:00:13.050 --> 00:00:17.400
+Now follow her for 7 days.
+Chat closed · Day 7
+
+5
+00:00:17.550 --> 00:00:21.900
+Same issue. She contacts the bank again.
+Same issue · within 7 days
+
+6
+00:00:22.050 --> 00:00:27.400
+No tile on the dashboard counts her.
+Still counted: resolved
+Back within 7 days · not measured
+
+7
+00:00:27.550 --> 00:00:31.900
+Three good-news tiles. One missing question:
+What must not get worse?
+
+8
+00:00:32.050 --> 00:00:36.400
+Add a guardrail metric that must not get worse.
+Back within 7 days · Guardrail metric · limit
+
+9
+00:00:36.550 --> 00:00:40.900
+Write the rule before you look at results.
+Ship · Hold · Roll back
+Results
+
+10
+00:00:41.050 --> 00:00:45.000
+Measure what AI might make worse, not only what it makes cheaper.
++12% · resolved without a human · first 2 weeks
++12% alone cannot say it is better.
+Guardrail metric: Same issue, back within 7 days?
+
+11
+00:00:45.100 --> 00:00:49.300
+1 success metric (OEC) + guardrails that must not get worse
+Write the rule before you look: Ship · Hold · Roll back
+Ask: what must not get worse?

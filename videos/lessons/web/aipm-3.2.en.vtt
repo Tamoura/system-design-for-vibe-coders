@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.050 --> 00:00:04.700
+Six months of learning. Blind to new fraud.
+Fraud alert: Yes, this was me · No
+
+2
+00:00:04.850 --> 00:00:08.300
+One tap becomes one label.
+Weak label: genuine → Model
+
+3
+00:00:08.450 --> 00:00:12.300
+What it flags gets a label.
+Model → Flagged → Label ✓
+
+4
+00:00:12.450 --> 00:00:15.900
+What teaches it about transactions it never flagged?
+Unflagged
+
+5
+00:00:16.050 --> 00:00:19.500
+No alert. No tap. No label.
+Answer: nothing.
+
+6
+00:00:19.650 --> 00:00:23.500
+A new fraud pattern passes through. Nobody labels it.
+New pattern
+
+7
+00:00:23.650 --> 00:00:28.300
+After six months of “learning”:
+Fraud it already flagged → Very good
+New patterns → Blind
+
+8
+00:00:28.450 --> 00:00:32.300
+A model that chooses its labels learns only what it already sees.
+
+9
+00:00:32.450 --> 00:00:38.100
+The remedy: review a random 0.5% of unflagged transactions.
+Holdout sample · Fraud ops · 1–2 weeks → Strong label
+
+10
+00:00:38.300 --> 00:00:40.300
+A model that chooses its labels learns only what it already sees.
+Flagged → label ✓ · Unflagged → no label ✗
+6 months in: blind to new fraud
+
+11
+00:00:40.400 --> 00:00:48.400
+Labels from outside the model's choices: A reviewed 0.5% random sample of unflagged transactions · Investigator-confirmed fraud and chargebacks
+Ask: who decides which cases get a label, us or the model?

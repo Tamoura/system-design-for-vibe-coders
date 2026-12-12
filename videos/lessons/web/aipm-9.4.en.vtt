@@ -1,0 +1,123 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.900
+A human checks every AI decision.
+Credit officer's queue · Pre-approval · Confirm
+
+2
+00:00:01.000 --> 00:00:04.500
+A human checks every AI decision. For a few seconds each.
+Credit officer's queue · Pre-approval · Confirm
+
+3
+00:00:04.650 --> 00:00:07.300
+The credit officer confirms 99% of pre-approvals.
+99% confirmed
+
+4
+00:00:07.400 --> 00:00:08.900
+The credit officer confirms 99% of pre-approvals.
+99% confirmed · 1% not confirmed
+
+5
+00:00:09.050 --> 00:00:11.300
+On paper, the control is met.
+Human decision on every case
+
+6
+00:00:11.400 --> 00:00:13.900
+On paper, the control is met.
+Human decision on every case
+“The model is excellent.”
+
+7
+00:00:14.050 --> 00:00:16.700
+One question: how long does each review take?
+99% confirmed · ?
+
+8
+00:00:16.800 --> 00:00:18.900
+One question: how long does each review take?
+99% confirmed · a few seconds each
+
+9
+00:00:19.050 --> 00:00:20.900
+Confirming nearly everything, in seconds, signals automation bias.
+Quality score?
+
+10
+00:00:21.000 --> 00:00:23.500
+Confirming nearly everything, in seconds, signals automation bias.
+Warning sign: 99% confirmed + a few seconds each
+
+11
+00:00:23.650 --> 00:00:26.100
+Oversight counts only if the human can disagree.
+Time: a few seconds
+
+12
+00:00:26.200 --> 00:00:27.400
+Oversight counts only if the human can disagree.
+Time: a few seconds · Information ? · Authority ? · Competence ?
+
+13
+00:00:27.500 --> 00:00:28.600
+Oversight counts only if the human can disagree.
+Time: a few seconds · Information ? · Authority ? · Competence ?
+Disagree
+
+14
+00:00:28.700 --> 00:00:29.500
+Oversight counts only if the human can disagree.
+Time: a few seconds · Information ? · Authority ? · Competence ?
+
+15
+00:00:29.650 --> 00:00:31.200
+Could this credit officer really disagree?
+
+16
+00:00:31.300 --> 00:00:32.300
+Could this credit officer really disagree?
+RUBBER STAMP
+
+17
+00:00:32.400 --> 00:00:34.300
+Could this credit officer really disagree?
+RUBBER STAMP · Oversight may be nominal
+
+18
+00:00:34.450 --> 00:00:35.700
+The fix is on the team: design and measure the review.
+
+19
+00:00:35.750 --> 00:00:36.700
+The fix is on the team: design and measure the review.
+Reasons · Uncertainty · Confirm · Disagree
+
+20
+00:00:36.800 --> 00:00:37.500
+The fix is on the team: design and measure the review.
+Override rate
+
+21
+00:00:37.600 --> 00:00:39.300
+The fix is on the team: design and measure the review.
+Override rate · Review time (weekly)
+
+22
+00:00:39.400 --> 00:00:41.900
+The fix is on the team: design and measure the review.
+Override rate · Review time (weekly)
+Meaningful human decision on every case
+
+23
+00:00:42.050 --> 00:00:45.900
+Oversight counts only if the human can disagree.
+99% confirmed + a few seconds each = not meaningful oversight
+
+24
+00:00:46.000 --> 00:00:49.800
+Measure override rate and review time. Show the reasons and the uncertainty.
+Ask: could this person really disagree?
+information · time · competence · authority

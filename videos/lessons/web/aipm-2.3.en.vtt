@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.900
+Pilot sponsor: “We've spent six months on it.”
+Actions it changed: 0
+
+2
+00:00:04.050 --> 00:00:08.900
+A model predicts which SME clients will want a higher limit.
+Pilot · 6 months
+
+3
+00:00:09.050 --> 00:00:12.900
+On paper, it looks healthy.
+Accuracy: “promising” · 2 data scientists · busy
+
+4
+00:00:13.050 --> 00:00:17.900
+Ask the relationship managers (RMs):
+“What would you lose if it were switched off tomorrow?”
+
+5
+00:00:18.050 --> 00:00:20.900
+Their answer: “Nothing.”
+
+6
+00:00:21.050 --> 00:00:25.400
+6 months. RM actions traced to the model: 0.
+RM actions changed: 0 · 0 · 0 · 0 · 0 · 0
+
+7
+00:00:25.550 --> 00:00:29.900
+Accurate, maybe. Used by nobody.
+Model: OFF. Nothing else changes.
+
+8
+00:00:30.100 --> 00:00:33.900
+Pilot sponsor: “We've spent six months on it.”
+already spent: Past spending is a sunk cost.
+
+9
+00:00:34.050 --> 00:00:40.900
+The same two people can cut false fraud alerts.
+Customers complain every week
+Decision: Stop. Reopen if a prediction changes an action
+
+10
+00:00:41.350 --> 00:00:42.900
+Accuracy without a changed action is not value.
+6 months · 2 data scientists · 0 RM actions changed
+
+11
+00:00:43.000 --> 00:00:49.800
+On day one, write kill criteria: Metric · Threshold · Date · + a decision date
+Ask: what would users lose if it were switched off tomorrow?

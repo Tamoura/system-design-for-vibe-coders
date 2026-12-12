@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:06.000
+Bank assistant: I can certainly waive that for you this time.
+No one at the bank approved this.
+
+2
+00:00:06.500 --> 00:00:11.100
+Faisal, product manager
+Who allowed it? Nobody.
+Tool: none ✗ · Policy: none ✗ · Prompt owner: nobody ✗
+
+3
+00:00:11.600 --> 00:00:15.700
+One sentence changed, two days earlier.
+System prompt · simplified
++ Be warmer and more helpful.
+
+4
+00:00:16.200 --> 00:00:19.700
+Evals run: 0. Shipped like a config tweak
+Prompt edit → no gate → Customers
+
+5
+00:00:20.200 --> 00:00:23.900
+A tone change altered what the product promises.
+Meant: tone · Delivered: a promise
+
+6
+00:00:24.300 --> 00:00:30.100
+Replay it as a release, not a config tweak
+Registry entry → Regression suite → Owner sign-off
+Staff → 5% · 48 hours → All
+
+7
+00:00:30.600 --> 00:00:35.700
+Now it holds 25 fee-waiver bait questions.
+Regression suite: re-run on every change
+One must-never failure blocks release.
+
+8
+00:00:36.000 --> 00:00:39.900
+And a filter outside the model blocks waiver promises.
+Model · Output filter · Customer
+
+9
+00:00:40.300 --> 00:00:44.800
+A prompt edit is a release, not a config tweak.
+The edit: 1 sentence · 0 evals · 2 days → an unapproved promise
+The gate: 25 bait questions · 0 must-never failures allowed
+
+10
+00:00:44.900 --> 00:00:49.400
+Wording is not a security control. Enforce limits outside the model.
+Ask: who owns it? What evidence? How do we undo it?

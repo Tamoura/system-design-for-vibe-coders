@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.300
+Faisal · product manager: 10 years of approved memos. Let's fine-tune on them.
+Many cite dropped rules.
+
+2
+00:00:05.450 --> 00:00:08.900
+Every memo on the shelf was approved.
+10 years · ✓ APPROVED
+
+3
+00:00:09.100 --> 00:00:13.300
+Dana · lead data scientist: Which credit policy? Ours changed in 2024.
+
+4
+00:00:13.450 --> 00:00:17.500
+Still approved. But many cite rules no longer used.
+✓ APPROVED · OLD RULES
+
+5
+00:00:17.650 --> 00:00:21.300
+Fine-tuning would bake those rules into the model's weights.
+Model weights
+
+6
+00:00:21.450 --> 00:00:26.100
+The AI's drafts were failing. Not on style.
+Structure and tone ✓ · Facts: invented or outdated ✗
+Knowledge gap
+
+7
+00:00:26.250 --> 00:00:31.100
+Policy changes again. What do we update?
+Model weights: Retrain · Documents, retrieval (RAG): Swap one document
+
+8
+00:00:31.250 --> 00:00:35.700
+It states a covenant. Where did it come from?
+Model weights: No source · Documents: Cites the page ✓
+
+9
+00:00:35.850 --> 00:00:39.500
+The wrong fix wastes months, and can make the product worse.
+
+10
+00:00:39.650 --> 00:00:42.400
+Facts that change go in retrieval, not in model weights.
+
+11
+00:00:42.500 --> 00:00:44.900
+Weights: retrain · no source
+Retrieval: swap the document · cites the page ✓
+
+12
+00:00:45.000 --> 00:00:49.400
+Diagnose the gap first: Wrong facts → retrieval with citations · Wrong style → better prompt; fine-tune if that plateaus
+Ask: when the policy changes, what do we update?
